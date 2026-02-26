@@ -1,0 +1,2721 @@
+00:00:04.357754 VirtualBox VM 7.0.14 r161095 win.amd64 (Jan 15 2024 14:59:30) release log
+00:00:04.357756 Log opened 2025-02-04T07:45:00.685758700Z
+00:00:04.357757 Build Type: release
+00:00:04.357763 OS Product: Windows 10
+00:00:04.357764 OS Release: 10.0.19045
+00:00:04.357767 OS Service Pack: 
+00:00:04.437260 DMI Product Name: Precision Tower 3620
+00:00:04.441622 DMI Product Version: 
+00:00:04.441627 Firmware type: UEFI
+00:00:04.442086 Secure Boot: VERR_PRIVILEGE_NOT_HELD
+00:00:04.442107 Host RAM: 32639MB (31.8GB) total, 25076MB (24.4GB) available
+00:00:04.442110 Executable: C:\Program Files\Oracle\VirtualBox\VirtualBoxVM.exe
+00:00:04.442110 Process ID: 908
+00:00:04.442111 Package type: WINDOWS_64BITS_GENERIC
+00:00:04.443060 Installed Extension Packs:
+00:00:04.443070   Oracle VM VirtualBox Extension Pack (Version: 7.0.14 r161095; VRDE Module: VBoxVRDP; Crypto Module: VBoxPuelCrypto)
+00:00:04.443609 Console: Machine state changed to 'Starting'
+00:00:04.443728 Qt version: 5.15.2
+00:00:04.450798 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:04.475908 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:04.519567 SUP: Opened VMMR0.r0 (C:\Program Files\Oracle\VirtualBox/VMMR0.r0) at 0xXXXXXXXXXXXXXXXX loaded by the native ring-0 loader.
+00:00:04.519588 SUP: windbg> .reload /f C:\Program Files\Oracle\VirtualBox/VMMR0.r0=0xXXXXXXXXXXXXXXXX
+00:00:04.522494 Guest OS type: 'Windows10_64'
+00:00:04.522903 fHMForced=true - No raw-mode support in this build!
+00:00:04.525919 File system of 'E:\IUT\SAE204\VM\PC1SAE204WIN10\Snapshots' (snapshots) is exfat
+00:00:04.525929 File system of 'E:\IUT\SAE204\VM\PC1SAE204WIN10\Snapshots\{93747604-fe93-4dcd-9edf-00935d2d8179}.vdi' is exfat
+00:00:04.529400 Audio: Detected default audio driver type is 'HostAudioWas'
+00:00:04.551497 Shared Clipboard: Service loaded
+00:00:04.551512 Shared Clipboard: Mode: Off
+00:00:04.551555 Shared Clipboard: Service running in normal mode
+00:00:04.571863 Drag and drop service loaded
+00:00:04.571880 Drag and drop mode: Off
+00:00:04.603329 ************************* CFGM dump *************************
+00:00:04.603333 [/] (level 0)
+00:00:04.603335   CpuExecutionCap   <integer> = 0x0000000000000064 (100)
+00:00:04.603337   EnablePAE         <integer> = 0x0000000000000001 (1)
+00:00:04.603338   HMEnabled         <integer> = 0x0000000000000001 (1)
+00:00:04.603338   MemBalloonSize    <integer> = 0x0000000000000000 (0, 0 B)
+00:00:04.603340   Name              <string>  = "PC1SAE204WIN10" (cb=15)
+00:00:04.603340   NumCPUs           <integer> = 0x0000000000000002 (2)
+00:00:04.603341   PageFusionAllowed <integer> = 0x0000000000000000 (0)
+00:00:04.603342   RamHoleSize       <integer> = 0x0000000020000000 (536 870 912, 512.0 MiB)
+00:00:04.603343   RamSize           <integer> = 0x0000000100000000 (4 294 967 296, 4.0 GiB)
+00:00:04.603344   TimerMillies      <integer> = 0x000000000000000a (10)
+00:00:04.603345   UUID              <bytes>   = "85 c5 49 ff 10 8d 8e 45 bb 06 77 8a 1f 88 95 af" (cb=16)
+00:00:04.603349 
+00:00:04.603349 [/CPUM/] (level 1)
+00:00:04.603350   Enable64bit        <integer> = 0x0000000000000001 (1)
+00:00:04.603350   GuestCpuName       <string>  = "host" (cb=5)
+00:00:04.603351   NestedHWVirt       <integer> = 0x0000000000000000 (0)
+00:00:04.603352   PortableCpuIdLevel <integer> = 0x0000000000000000 (0)
+00:00:04.603352   SpecCtrl           <integer> = 0x0000000000000000 (0)
+00:00:04.603353 
+00:00:04.603353 [/CPUM/IsaExts/] (level 2)
+00:00:04.603354 
+00:00:04.603354 [/DBGC/] (level 1)
+00:00:04.603354   GlobalInitScript <string>  = "C:\Users\mendyt\.VirtualBox/dbgc-init" (cb=38)
+00:00:04.603355   HistoryFile      <string>  = "C:\Users\mendyt\.VirtualBox/dbgc-history" (cb=41)
+00:00:04.603356   LocalInitScript  <string>  = "E:\IUT\SAE204\VM\PC1SAE204WIN10/dbgc-init" (cb=42)
+00:00:04.603356 
+00:00:04.603357 [/DBGF/] (level 1)
+00:00:04.603357   Path <string>  = "E:\IUT\SAE204\VM\PC1SAE204WIN10/debug/;E:\IUT\SAE204\VM\PC1SAE204WIN10/;cache*E:\IUT\SAE204\VM\PC1SAE204WIN10/dbgcache/;C:\Users\mendyt\" (cb=137)
+00:00:04.603358 
+00:00:04.603358 [/Devices/] (level 1)
+00:00:04.603359 
+00:00:04.603359 [/Devices/3c501/] (level 2)
+00:00:04.603360 
+00:00:04.603360 [/Devices/8237A/] (level 2)
+00:00:04.603361 
+00:00:04.603361 [/Devices/8237A/0/] (level 3)
+00:00:04.603362   Trusted <integer> = 0x0000000000000001 (1)
+00:00:04.603362 
+00:00:04.603362 [/Devices/GIMDev/] (level 2)
+00:00:04.603363 
+00:00:04.603363 [/Devices/GIMDev/0/] (level 3)
+00:00:04.603364   Trusted <integer> = 0x0000000000000001 (1)
+00:00:04.603364 
+00:00:04.603365 [/Devices/VMMDev/] (level 2)
+00:00:04.603365 
+00:00:04.603365 [/Devices/VMMDev/0/] (level 3)
+00:00:04.603366   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:04.603367   PCIDeviceNo   <integer> = 0x0000000000000004 (4)
+00:00:04.603367   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:04.603368   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:04.603368 
+00:00:04.603369 [/Devices/VMMDev/0/Config/] (level 4)
+00:00:04.603370   GuestCoreDumpDir <string>  = "E:\IUT\SAE204\VM\PC1SAE204WIN10\Snapshots" (cb=42)
+00:00:04.603370 
+00:00:04.603370 [/Devices/VMMDev/0/LUN#0/] (level 4)
+00:00:04.603371   Driver <string>  = "HGCM" (cb=5)
+00:00:04.603372 
+00:00:04.603372 [/Devices/VMMDev/0/LUN#0/Config/] (level 5)
+00:00:04.603373 
+00:00:04.603373 [/Devices/VMMDev/0/LUN#999/] (level 4)
+00:00:04.603374   Driver <string>  = "MainStatus" (cb=11)
+00:00:04.603374 
+00:00:04.603374 [/Devices/VMMDev/0/LUN#999/Config/] (level 5)
+00:00:04.603375   First                <integer> = 0x0000000000000000 (0)
+00:00:04.603376   HasMediumAttachments <integer> = 0x0000000000000000 (0)
+00:00:04.603377   Last                 <integer> = 0x0000000000000000 (0)
+00:00:04.603377   iLedSet              <integer> = 0x0000000000000004 (4)
+00:00:04.603378 
+00:00:04.603378 [/Devices/acpi/] (level 2)
+00:00:04.603379 
+00:00:04.603379 [/Devices/acpi/0/] (level 3)
+00:00:04.603380   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:04.603380   PCIDeviceNo   <integer> = 0x0000000000000007 (7)
+00:00:04.603381   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:04.603381   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:04.603382 
+00:00:04.603382 [/Devices/acpi/0/Config/] (level 4)
+00:00:04.603383   CpuHotPlug          <integer> = 0x0000000000000000 (0)
+00:00:04.603384   FdcEnabled          <integer> = 0x0000000000000000 (0)
+00:00:04.603384   HostBusPciAddress   <integer> = 0x0000000000000000 (0)
+00:00:04.603385   HpetEnabled         <integer> = 0x0000000000000000 (0)
+00:00:04.603385   IOAPIC              <integer> = 0x0000000000000001 (1)
+00:00:04.603386   IocPciAddress       <integer> = 0x0000000000010000 (65 536)
+00:00:04.603387   NumCPUs             <integer> = 0x0000000000000002 (2)
+00:00:04.603387   Parallel0IoPortBase <integer> = 0x0000000000000000 (0)
+00:00:04.603388   Parallel0Irq        <integer> = 0x0000000000000000 (0)
+00:00:04.603388   Parallel1IoPortBase <integer> = 0x0000000000000000 (0)
+00:00:04.603389   Parallel1Irq        <integer> = 0x0000000000000000 (0)
+00:00:04.603389   Serial0IoPortBase   <integer> = 0x0000000000000000 (0)
+00:00:04.603390   Serial0Irq          <integer> = 0x0000000000000000 (0)
+00:00:04.603390   Serial1IoPortBase   <integer> = 0x0000000000000000 (0)
+00:00:04.603391   Serial1Irq          <integer> = 0x0000000000000000 (0)
+00:00:04.603391   ShowCpu             <integer> = 0x0000000000000001 (1)
+00:00:04.603392   ShowRtc             <integer> = 0x0000000000000000 (0)
+00:00:04.603392   SmcEnabled          <integer> = 0x0000000000000000 (0)
+00:00:04.603393 
+00:00:04.603393 [/Devices/acpi/0/LUN#0/] (level 4)
+00:00:04.603394   Driver <string>  = "ACPIHost" (cb=9)
+00:00:04.603394 
+00:00:04.603395 [/Devices/acpi/0/LUN#0/Config/] (level 5)
+00:00:04.603395 
+00:00:04.603396 [/Devices/acpi/0/LUN#1/] (level 4)
+00:00:04.603396   Driver <string>  = "ACPICpu" (cb=8)
+00:00:04.603397 
+00:00:04.603397 [/Devices/acpi/0/LUN#1/Config/] (level 5)
+00:00:04.603398 
+00:00:04.603398 [/Devices/ahci/] (level 2)
+00:00:04.603399 
+00:00:04.603399 [/Devices/ahci/0/] (level 3)
+00:00:04.603400   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:04.603400   PCIDeviceNo   <integer> = 0x000000000000000d (13)
+00:00:04.603401   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:04.603401   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:04.603402 
+00:00:04.603402 [/Devices/ahci/0/Config/] (level 4)
+00:00:04.603403   Bootable  <integer> = 0x0000000000000001 (1)
+00:00:04.603403   PortCount <integer> = 0x0000000000000002 (2)
+00:00:04.603404 
+00:00:04.603404 [/Devices/ahci/0/Config/Port0/] (level 5)
+00:00:04.603405   Hotpluggable <integer> = 0x0000000000000000 (0)
+00:00:04.603405 
+00:00:04.603405 [/Devices/ahci/0/Config/Port1/] (level 5)
+00:00:04.603406   Hotpluggable <integer> = 0x0000000000000000 (0)
+00:00:04.603407 
+00:00:04.603407 [/Devices/ahci/0/LUN#0/] (level 4)
+00:00:04.603408   Driver <string>  = "VD" (cb=3)
+00:00:04.603408 
+00:00:04.603408 [/Devices/ahci/0/LUN#0/Config/] (level 5)
+00:00:04.603410   BlockCache <integer> = 0x0000000000000001 (1)
+00:00:04.603410   Format     <string>  = "VDI" (cb=4)
+00:00:04.603411   Mountable  <integer> = 0x0000000000000000 (0)
+00:00:04.603411   Path       <string>  = "E:\IUT\SAE204\VM\PC1SAE204WIN10\Snapshots\{93747604-fe93-4dcd-9edf-00935d2d8179}.vdi" (cb=85)
+00:00:04.603412   Type       <string>  = "HardDisk" (cb=9)
+00:00:04.603412   UseNewIo   <integer> = 0x0000000000000001 (1)
+00:00:04.603413 
+00:00:04.603413 [/Devices/ahci/0/LUN#0/Config/Parent/] (level 6)
+00:00:04.603414   Format <string>  = "VDI" (cb=4)
+00:00:04.603415   Path   <string>  = "U:\VM\RT\hoarauju\win10_lts\PC1_win10.vdi" (cb=42)
+00:00:04.603415 
+00:00:04.603415 [/Devices/ahci/0/LUN#0/Config/Parent/VDConfig/] (level 7)
+00:00:04.603417   AllocationBlockSize <string>  = "1048576" (cb=8)
+00:00:04.603417 
+00:00:04.603417 [/Devices/ahci/0/LUN#0/Config/Plugins/] (level 6)
+00:00:04.603418 
+00:00:04.603418 [/Devices/ahci/0/LUN#0/Config/Plugins/VDPluginCrypt/] (level 7)
+00:00:04.603419   Path <string>  = "C:\Program Files\Oracle\VirtualBox\ExtensionPacks\Oracle_VM_VirtualBox_Extension_Pack\win.amd64\VDPluginCrypt.DLL" (cb=114)
+00:00:04.603420 
+00:00:04.603420 [/Devices/ahci/0/LUN#0/Config/VDConfig/] (level 6)
+00:00:04.603421   AllocationBlockSize <string>  = "1048576" (cb=8)
+00:00:04.603422 
+00:00:04.603422 [/Devices/ahci/0/LUN#1/] (level 4)
+00:00:04.603423   Driver <string>  = "SCSI" (cb=5)
+00:00:04.603423 
+00:00:04.603423 [/Devices/ahci/0/LUN#1/AttachedDriver/] (level 5)
+00:00:04.603424   Driver <string>  = "VD" (cb=3)
+00:00:04.603424 
+00:00:04.603425 [/Devices/ahci/0/LUN#1/AttachedDriver/Config/] (level 6)
+00:00:04.603426   EmptyDrive <integer> = 0x0000000000000001 (1)
+00:00:04.603426   Mountable  <integer> = 0x0000000000000001 (1)
+00:00:04.603427   Type       <string>  = "DVD" (cb=4)
+00:00:04.603427 
+00:00:04.603427 [/Devices/ahci/0/LUN#999/] (level 4)
+00:00:04.603428   Driver <string>  = "MainStatus" (cb=11)
+00:00:04.603428 
+00:00:04.603429 [/Devices/ahci/0/LUN#999/Config/] (level 5)
+00:00:04.603429   DeviceInstance       <string>  = "ahci/0" (cb=7)
+00:00:04.603430   First                <integer> = 0x0000000000000000 (0)
+00:00:04.603431   HasMediumAttachments <integer> = 0x0000000000000001 (1)
+00:00:04.603431   Last                 <integer> = 0x0000000000000001 (1)
+00:00:04.603432   iLedSet              <integer> = 0x0000000000000002 (2)
+00:00:04.603432 
+00:00:04.603433 [/Devices/apic/] (level 2)
+00:00:04.603433 
+00:00:04.603433 [/Devices/apic/0/] (level 3)
+00:00:04.603434   Trusted <integer> = 0x0000000000000001 (1)
+00:00:04.603435 
+00:00:04.603435 [/Devices/apic/0/Config/] (level 4)
+00:00:04.603436   IOAPIC  <integer> = 0x0000000000000001 (1)
+00:00:04.603436   Mode    <integer> = 0x0000000000000002 (2)
+00:00:04.603437   NumCPUs <integer> = 0x0000000000000002 (2)
+00:00:04.603437 
+00:00:04.603437 [/Devices/dp8390/] (level 2)
+00:00:04.603438 
+00:00:04.603438 [/Devices/e1000/] (level 2)
+00:00:04.603439 
+00:00:04.603439 [/Devices/e1000/0/] (level 3)
+00:00:04.603440   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:04.603440   PCIDeviceNo   <integer> = 0x0000000000000003 (3)
+00:00:04.603441   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:04.603441   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:04.603442 
+00:00:04.603442 [/Devices/e1000/0/Config/] (level 4)
+00:00:04.603443   AdapterType    <integer> = 0x0000000000000000 (0)
+00:00:04.603443   CableConnected <integer> = 0x0000000000000001 (1)
+00:00:04.603444   LineSpeed      <integer> = 0x0000000000000000 (0)
+00:00:04.603444   MAC            <bytes>   = "08 00 27 11 c7 b1" (cb=6)
+00:00:04.603445 
+00:00:04.603445 [/Devices/e1000/0/LUN#0/] (level 4)
+00:00:04.603446   Driver <string>  = "IntNet" (cb=7)
+00:00:04.603447 
+00:00:04.603447 [/Devices/e1000/0/LUN#0/Config/] (level 5)
+00:00:04.603448   IfPolicyPromisc <string>  = "deny" (cb=5)
+00:00:04.603448   Network         <string>  = "net_sw_eth3" (cb=12)
+00:00:04.603449   TrunkType       <integer> = 0x0000000000000002 (2)
+00:00:04.603449 
+00:00:04.603449 [/Devices/e1000/0/LUN#999/] (level 4)
+00:00:04.603450   Driver <string>  = "MainStatus" (cb=11)
+00:00:04.603451 
+00:00:04.603451 [/Devices/e1000/0/LUN#999/Config/] (level 5)
+00:00:04.603452   First                <integer> = 0x0000000000000000 (0)
+00:00:04.603452   HasMediumAttachments <integer> = 0x0000000000000000 (0)
+00:00:04.603453   Last                 <integer> = 0x0000000000000000 (0)
+00:00:04.603453   iLedSet              <integer> = 0x0000000000000003 (3)
+00:00:04.603454 
+00:00:04.603454 [/Devices/hda/] (level 2)
+00:00:04.603455 
+00:00:04.603455 [/Devices/hda/0/] (level 3)
+00:00:04.603456   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:04.603456   PCIDeviceNo   <integer> = 0x0000000000000005 (5)
+00:00:04.603457   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:04.603457   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:04.603458 
+00:00:04.603458 [/Devices/hda/0/AudioConfig/] (level 4)
+00:00:04.603459 
+00:00:04.603459 [/Devices/hda/0/Config/] (level 4)
+00:00:04.603460   DebugEnabled <integer> = 0x0000000000000000 (0)
+00:00:04.603460 
+00:00:04.603460 [/Devices/hda/0/LUN#0/] (level 4)
+00:00:04.603461   Driver <string>  = "AUDIO" (cb=6)
+00:00:04.603461 
+00:00:04.603462 [/Devices/hda/0/LUN#0/AttachedDriver/] (level 5)
+00:00:04.603462   Driver <string>  = "HostAudioWas" (cb=13)
+00:00:04.603463 
+00:00:04.603463 [/Devices/hda/0/LUN#0/AttachedDriver/Config/] (level 6)
+00:00:04.603464   VmName <string>  = "PC1SAE204WIN10" (cb=15)
+00:00:04.603464   VmUuid <string>  = "ff49c585-8d10-458e-bb06-778a1f8895af" (cb=37)
+00:00:04.603465 
+00:00:04.603465 [/Devices/hda/0/LUN#0/Config/] (level 5)
+00:00:04.603466   DriverName    <string>  = "HostAudioWas" (cb=13)
+00:00:04.603466   InputEnabled  <integer> = 0x0000000000000000 (0)
+00:00:04.603467   OutputEnabled <integer> = 0x0000000000000001 (1)
+00:00:04.603467 
+00:00:04.603468 [/Devices/hda/0/LUN#1/] (level 4)
+00:00:04.603468   Driver <string>  = "AUDIO" (cb=6)
+00:00:04.603469 
+00:00:04.603469 [/Devices/hda/0/LUN#2/] (level 4)
+00:00:04.603470   Driver <string>  = "AUDIO" (cb=6)
+00:00:04.603470 
+00:00:04.603470 [/Devices/i8254/] (level 2)
+00:00:04.603471 
+00:00:04.603471 [/Devices/i8254/0/] (level 3)
+00:00:04.603472 
+00:00:04.603472 [/Devices/i8254/0/Config/] (level 4)
+00:00:04.603473 
+00:00:04.603473 [/Devices/i8259/] (level 2)
+00:00:04.603474 
+00:00:04.603474 [/Devices/i8259/0/] (level 3)
+00:00:04.603474   Trusted <integer> = 0x0000000000000001 (1)
+00:00:04.603475 
+00:00:04.603475 [/Devices/i8259/0/Config/] (level 4)
+00:00:04.603476 
+00:00:04.603476 [/Devices/ioapic/] (level 2)
+00:00:04.603477 
+00:00:04.603477 [/Devices/ioapic/0/] (level 3)
+00:00:04.603477   Trusted <integer> = 0x0000000000000001 (1)
+00:00:04.603478 
+00:00:04.603478 [/Devices/ioapic/0/Config/] (level 4)
+00:00:04.603479   NumCPUs <integer> = 0x0000000000000002 (2)
+00:00:04.603479 
+00:00:04.603480 [/Devices/mc146818/] (level 2)
+00:00:04.603480 
+00:00:04.603480 [/Devices/mc146818/0/] (level 3)
+00:00:04.603481 
+00:00:04.603481 [/Devices/mc146818/0/Config/] (level 4)
+00:00:04.603482   UseUTC <integer> = 0x0000000000000000 (0)
+00:00:04.603483 
+00:00:04.603483 [/Devices/parallel/] (level 2)
+00:00:04.603483 
+00:00:04.603484 [/Devices/pcarch/] (level 2)
+00:00:04.603484 
+00:00:04.603484 [/Devices/pcarch/0/] (level 3)
+00:00:04.603485   Trusted <integer> = 0x0000000000000001 (1)
+00:00:04.603486 
+00:00:04.603486 [/Devices/pcarch/0/Config/] (level 4)
+00:00:04.603487 
+00:00:04.603487 [/Devices/pcbios/] (level 2)
+00:00:04.603487 
+00:00:04.603488 [/Devices/pcbios/0/] (level 3)
+00:00:04.603488   Trusted <integer> = 0x0000000000000001 (1)
+00:00:04.603489 
+00:00:04.603489 [/Devices/pcbios/0/Config/] (level 4)
+00:00:04.603490   APIC               <integer> = 0x0000000000000001 (1)
+00:00:04.603491   BootDevice0        <string>  = "FLOPPY" (cb=7)
+00:00:04.603492   BootDevice1        <string>  = "DVD" (cb=4)
+00:00:04.603492   BootDevice2        <string>  = "IDE" (cb=4)
+00:00:04.603492   BootDevice3        <string>  = "NONE" (cb=5)
+00:00:04.603493   FloppyDevice       <string>  = "i82078" (cb=7)
+00:00:04.603493   HardDiskDevice     <string>  = "piix3ide" (cb=9)
+00:00:04.603494   IOAPIC             <integer> = 0x0000000000000001 (1)
+00:00:04.603495   LanBootRom         <string>  = "C:\Program Files\Oracle\VirtualBox\ExtensionPacks\Oracle_VM_VirtualBox_Extension_Pack\PXE-Intel.rom" (cb=100)
+00:00:04.603496   McfgBase           <integer> = 0x0000000000000000 (0)
+00:00:04.603496   McfgLength         <integer> = 0x0000000000000000 (0)
+00:00:04.603497   NumCPUs            <integer> = 0x0000000000000002 (2)
+00:00:04.603497   PXEDebug           <integer> = 0x0000000000000000 (0)
+00:00:04.603498   SataHardDiskDevice <string>  = "ahci" (cb=5)
+00:00:04.603498   SataLUN1           <integer> = 0x0000000000000000 (0)
+00:00:04.603499   UUID               <bytes>   = "85 c5 49 ff 10 8d 8e 45 bb 06 77 8a 1f 88 95 af" (cb=16)
+00:00:04.603501   UuidLe             <integer> = 0x0000000000000001 (1)
+00:00:04.603501 
+00:00:04.603501 [/Devices/pcbios/0/Config/NetBoot/] (level 5)
+00:00:04.603502 
+00:00:04.603502 [/Devices/pcbios/0/Config/NetBoot/0/] (level 6)
+00:00:04.603503   NIC           <integer> = 0x0000000000000000 (0)
+00:00:04.603504   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:04.603504   PCIDeviceNo   <integer> = 0x0000000000000003 (3)
+00:00:04.603505   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:04.603505 
+00:00:04.603506 [/Devices/pci/] (level 2)
+00:00:04.603506 
+00:00:04.603506 [/Devices/pci/0/] (level 3)
+00:00:04.603507   Trusted <integer> = 0x0000000000000001 (1)
+00:00:04.603508 
+00:00:04.603508 [/Devices/pci/0/Config/] (level 4)
+00:00:04.603508   IOAPIC <integer> = 0x0000000000000001 (1)
+00:00:04.603509 
+00:00:04.603509 [/Devices/pcibridge/] (level 2)
+00:00:04.603510 
+00:00:04.603510 [/Devices/pckbd/] (level 2)
+00:00:04.603511 
+00:00:04.603511 [/Devices/pckbd/0/] (level 3)
+00:00:04.603512   Trusted <integer> = 0x0000000000000001 (1)
+00:00:04.603512 
+00:00:04.603512 [/Devices/pckbd/0/Config/] (level 4)
+00:00:04.603513 
+00:00:04.603513 [/Devices/pckbd/0/LUN#0/] (level 4)
+00:00:04.603514   Driver <string>  = "KeyboardQueue" (cb=14)
+00:00:04.603514 
+00:00:04.603515 [/Devices/pckbd/0/LUN#0/AttachedDriver/] (level 5)
+00:00:04.603516   Driver <string>  = "MainKeyboard" (cb=13)
+00:00:04.603516 
+00:00:04.603516 [/Devices/pckbd/0/LUN#0/Config/] (level 5)
+00:00:04.603517   QueueSize <integer> = 0x0000000000000040 (64, 64 B)
+00:00:04.603518 
+00:00:04.603518 [/Devices/pckbd/0/LUN#1/] (level 4)
+00:00:04.603519   Driver <string>  = "MouseQueue" (cb=11)
+00:00:04.603519 
+00:00:04.603520 [/Devices/pckbd/0/LUN#1/AttachedDriver/] (level 5)
+00:00:04.603521   Driver <string>  = "MainMouse" (cb=10)
+00:00:04.603521 
+00:00:04.603521 [/Devices/pckbd/0/LUN#1/Config/] (level 5)
+00:00:04.603522   QueueSize <integer> = 0x0000000000000080 (128, 128 B)
+00:00:04.603523 
+00:00:04.603523 [/Devices/pcnet/] (level 2)
+00:00:04.603524 
+00:00:04.603524 [/Devices/serial/] (level 2)
+00:00:04.603524 
+00:00:04.603525 [/Devices/usb-xhci/] (level 2)
+00:00:04.603525 
+00:00:04.603525 [/Devices/usb-xhci/0/] (level 3)
+00:00:04.603526   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:04.603527   PCIDeviceNo   <integer> = 0x000000000000000c (12)
+00:00:04.603527   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:04.603528   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:04.603528 
+00:00:04.603528 [/Devices/usb-xhci/0/Config/] (level 4)
+00:00:04.603529 
+00:00:04.603529 [/Devices/usb-xhci/0/LUN#0/] (level 4)
+00:00:04.603530   Driver <string>  = "VUSBRootHub" (cb=12)
+00:00:04.603530 
+00:00:04.603531 [/Devices/usb-xhci/0/LUN#0/Config/] (level 5)
+00:00:04.603531 
+00:00:04.603532 [/Devices/usb-xhci/0/LUN#1/] (level 4)
+00:00:04.603532   Driver <string>  = "VUSBRootHub" (cb=12)
+00:00:04.603533 
+00:00:04.603533 [/Devices/usb-xhci/0/LUN#1/Config/] (level 5)
+00:00:04.603534 
+00:00:04.603534 [/Devices/usb-xhci/0/LUN#999/] (level 4)
+00:00:04.603535   Driver <string>  = "MainStatus" (cb=11)
+00:00:04.603535 
+00:00:04.603535 [/Devices/usb-xhci/0/LUN#999/Config/] (level 5)
+00:00:04.603536   First                <integer> = 0x0000000000000000 (0)
+00:00:04.603537   HasMediumAttachments <integer> = 0x0000000000000000 (0)
+00:00:04.603537   Last                 <integer> = 0x0000000000000001 (1)
+00:00:04.603538   iLedSet              <integer> = 0x0000000000000001 (1)
+00:00:04.603539 
+00:00:04.603539 [/Devices/vga/] (level 2)
+00:00:04.603539 
+00:00:04.603540 [/Devices/vga/0/] (level 3)
+00:00:04.603540   PCIBusNo      <integer> = 0x0000000000000000 (0)
+00:00:04.603541   PCIDeviceNo   <integer> = 0x0000000000000002 (2)
+00:00:04.603541   PCIFunctionNo <integer> = 0x0000000000000000 (0)
+00:00:04.603542   Trusted       <integer> = 0x0000000000000001 (1)
+00:00:04.603542 
+00:00:04.603542 [/Devices/vga/0/Config/] (level 4)
+00:00:04.603543   3DEnabled        <integer> = 0x0000000000000000 (0)
+00:00:04.603544   CustomVideoModes <integer> = 0x0000000000000000 (0)
+00:00:04.603544   FadeIn           <integer> = 0x0000000000000001 (1)
+00:00:04.603545   FadeOut          <integer> = 0x0000000000000001 (1)
+00:00:04.603546   HeightReduction  <integer> = 0x0000000000000000 (0)
+00:00:04.603546   LogoFile         <string>  = "" (cb=1)
+00:00:04.603547   LogoTime         <integer> = 0x0000000000000000 (0)
+00:00:04.603547   MonitorCount     <integer> = 0x0000000000000001 (1)
+00:00:04.603548   ShowBootMenu     <integer> = 0x0000000000000002 (2)
+00:00:04.603548   VMSVGA3dEnabled  <integer> = 0x0000000000000000 (0)
+00:00:04.603549   VMSVGAEnabled    <integer> = 0x0000000000000001 (1)
+00:00:04.603549   VRamSize         <integer> = 0x0000000008000000 (134 217 728, 128.0 MiB)
+00:00:04.603550 
+00:00:04.603550 [/Devices/vga/0/LUN#0/] (level 4)
+00:00:04.603551   Driver <string>  = "MainDisplay" (cb=12)
+00:00:04.603552 
+00:00:04.603552 [/Devices/vga/0/LUN#0/Config/] (level 5)
+00:00:04.603552 
+00:00:04.603553 [/Devices/vga/0/LUN#999/] (level 4)
+00:00:04.603553   Driver <string>  = "MainStatus" (cb=11)
+00:00:04.603554 
+00:00:04.603554 [/Devices/vga/0/LUN#999/Config/] (level 5)
+00:00:04.603555   First                <integer> = 0x0000000000000000 (0)
+00:00:04.603555   HasMediumAttachments <integer> = 0x0000000000000000 (0)
+00:00:04.603556   Last                 <integer> = 0x0000000000000000 (0)
+00:00:04.603557   iLedSet              <integer> = 0x0000000000000000 (0)
+00:00:04.603557 
+00:00:04.603557 [/Devices/virtio-net/] (level 2)
+00:00:04.603558 
+00:00:04.603558 [/EM/] (level 1)
+00:00:04.603559   TripleFaultReset <integer> = 0x0000000000000000 (0)
+00:00:04.603559 
+00:00:04.603559 [/GCM/] (level 1)
+00:00:04.603560   FixerSet <integer> = 0x0000000000000000 (0)
+00:00:04.603560 
+00:00:04.603561 [/GIM/] (level 1)
+00:00:04.603561   Provider <string>  = "HyperV" (cb=7)
+00:00:04.603561 
+00:00:04.603562 [/HM/] (level 1)
+00:00:04.603562   64bitEnabled        <integer> = 0x0000000000000001 (1)
+00:00:04.603563   EnableLargePages    <integer> = 0x0000000000000001 (1)
+00:00:04.603563   EnableNestedPaging  <integer> = 0x0000000000000001 (1)
+00:00:04.603564   EnableUX            <integer> = 0x0000000000000001 (1)
+00:00:04.603565   EnableVPID          <integer> = 0x0000000000000001 (1)
+00:00:04.603565   Exclusive           <integer> = 0x0000000000000000 (0)
+00:00:04.603566   HMForced            <integer> = 0x0000000000000001 (1)
+00:00:04.603566   IBPBOnVMEntry       <integer> = 0x0000000000000000 (0)
+00:00:04.603567   IBPBOnVMExit        <integer> = 0x0000000000000000 (0)
+00:00:04.603567   L1DFlushOnSched     <integer> = 0x0000000000000001 (1)
+00:00:04.603568   L1DFlushOnVMEntry   <integer> = 0x0000000000000000 (0)
+00:00:04.603568   MDSClearOnSched     <integer> = 0x0000000000000001 (1)
+00:00:04.603569   MDSClearOnVMEntry   <integer> = 0x0000000000000000 (0)
+00:00:04.603569   SpecCtrlByHost      <integer> = 0x0000000000000000 (0)
+00:00:04.603570   SvmVirtVmsaveVmload <integer> = 0x0000000000000000 (0)
+00:00:04.603570   UseNEMInstead       <integer> = 0x0000000000000000 (0)
+00:00:04.603571 
+00:00:04.603571 [/MM/] (level 1)
+00:00:04.603571   CanUseLargerHeap <integer> = 0x0000000000000000 (0)
+00:00:04.603572 
+00:00:04.603572 [/NEM/] (level 1)
+00:00:04.603573   Allow64BitGuests <integer> = 0x0000000000000001 (1)
+00:00:04.603573 
+00:00:04.603573 [/PDM/] (level 1)
+00:00:04.603574 
+00:00:04.603574 [/PDM/AsyncCompletion/] (level 2)
+00:00:04.603575 
+00:00:04.603575 [/PDM/AsyncCompletion/File/] (level 3)
+00:00:04.603575 
+00:00:04.603576 [/PDM/AsyncCompletion/File/BwGroups/] (level 4)
+00:00:04.603576 
+00:00:04.603577 [/PDM/BlkCache/] (level 2)
+00:00:04.603577   CacheSize <integer> = 0x0000000000500000 (5 242 880, 5.0 MiB)
+00:00:04.603578 
+00:00:04.603578 [/PDM/Devices/] (level 2)
+00:00:04.603579 
+00:00:04.603579 [/PDM/Devices/VBoxNvme/] (level 3)
+00:00:04.603580   Path         <string>  = "C:\Program Files\Oracle\VirtualBox\ExtensionPacks\Oracle_VM_VirtualBox_Extension_Pack\win.amd64\VBoxNvmeR3.DLL" (cb=111)
+00:00:04.603581   R0SearchPath <string>  = "C:\Program Files\Oracle\VirtualBox\ExtensionPacks\Oracle_VM_VirtualBox_Extension_Pack\win.amd64" (cb=96)
+00:00:04.603581 
+00:00:04.603581 [/PDM/Drivers/] (level 2)
+00:00:04.603582 
+00:00:04.603582 [/PDM/Drivers/DrvHostWebcam/] (level 3)
+00:00:04.603583   Path <string>  = "C:\Program Files\Oracle\VirtualBox\ExtensionPacks\Oracle_VM_VirtualBox_Extension_Pack\win.amd64\VBoxHostWebcam.DLL" (cb=115)
+00:00:04.603584 
+00:00:04.603584 [/PDM/Drivers/VBoxC/] (level 3)
+00:00:04.603584   Path <string>  = "VBoxC" (cb=6)
+00:00:04.603585 
+00:00:04.603585 [/PDM/NetworkShaper/] (level 2)
+00:00:04.603586 
+00:00:04.603586 [/PDM/NetworkShaper/BwGroups/] (level 3)
+00:00:04.603586 
+00:00:04.603587 [/PDM/USB/] (level 2)
+00:00:04.603587 
+00:00:04.603587 [/PDM/USB/VBoxUsbCardReader/] (level 3)
+00:00:04.603588   Path <string>  = "C:\Program Files\Oracle\VirtualBox\ExtensionPacks\Oracle_VM_VirtualBox_Extension_Pack\win.amd64\VBoxUsbCardReaderR3.DLL" (cb=120)
+00:00:04.603589 
+00:00:04.603589 [/PDM/USB/VBoxUsbWebcam/] (level 3)
+00:00:04.603590   Path <string>  = "C:\Program Files\Oracle\VirtualBox\ExtensionPacks\Oracle_VM_VirtualBox_Extension_Pack\win.amd64\VBoxUsbWebcamR3.DLL" (cb=116)
+00:00:04.603590 
+00:00:04.603590 [/TM/] (level 1)
+00:00:04.603591   UTCOffset <integer> = 0x0000000000000000 (0)
+00:00:04.603591 
+00:00:04.603591 [/USB/] (level 1)
+00:00:04.603592 
+00:00:04.603592 [/USB/HidMouse/] (level 2)
+00:00:04.603593 
+00:00:04.603593 [/USB/HidMouse/0/] (level 3)
+00:00:04.603594 
+00:00:04.603594 [/USB/HidMouse/0/Config/] (level 4)
+00:00:04.603594   Mode <string>  = "absolute" (cb=9)
+00:00:04.603595 
+00:00:04.603595 [/USB/HidMouse/0/LUN#0/] (level 4)
+00:00:04.603596   Driver <string>  = "MouseQueue" (cb=11)
+00:00:04.603596 
+00:00:04.603596 [/USB/HidMouse/0/LUN#0/AttachedDriver/] (level 5)
+00:00:04.603597   Driver <string>  = "MainMouse" (cb=10)
+00:00:04.603598 
+00:00:04.603598 [/USB/HidMouse/0/LUN#0/Config/] (level 5)
+00:00:04.603599   QueueSize <integer> = 0x0000000000000080 (128, 128 B)
+00:00:04.603599 
+00:00:04.603600 [/USB/USBProxy/] (level 2)
+00:00:04.603600 
+00:00:04.603600 [/USB/USBProxy/GlobalConfig/] (level 3)
+00:00:04.603601 
+00:00:04.603602 ********************* End of CFGM dump **********************
+00:00:04.603753 HM: HMR3Init: VT-x w/ nested paging and unrestricted guest execution hw support
+00:00:04.603788 CPUM: fXStateHostMask=0x7; initial: 0x7; host XCR0=0x1f
+00:00:04.604702 CPUM: Matched host CPU INTEL 0x6/0x9e/0x9 Intel_Core7_KabyLake with CPU DB entry 'Intel Core i7-6700K' (INTEL 0x6/0x5e/0x3 Intel_Core7_Skylake)
+00:00:04.604773 CPUM: MXCSR_MASK=0xffff (host: 0xffff)
+00:00:04.604791 CPUM: Microcode revision 0x000000F6
+00:00:04.604804 CPUM: Changing leaf 13[0]: EBX=0x440 -> 0x340, ECX=0x440 -> 0x340
+00:00:04.604814 CPUM: MSR/CPUID reconciliation insert: 0x0000010b IA32_FLUSH_CMD
+00:00:04.604836 CPUM: MSR/CPUID reconciliation insert: 0x0000010a IA32_ARCH_CAPABILITIES
+00:00:04.604843 CPUM: MSR fudge: 0x00000001 IA32_P5_MC_TYPE
+00:00:04.604848 CPUM: MSR fudge: 0x00000017 IA32_PLATFORM_ID
+00:00:04.604852 CPUM: MSR fudge: 0x0000001b IA32_APIC_BASE
+00:00:04.604861 CPUM: MSR fudge: 0x0000008b BIOS_SIGN
+00:00:04.604867 CPUM: MSR fudge: 0x000000fe IA32_MTRRCAP
+00:00:04.604872 CPUM: MSR fudge: 0x00000179 IA32_MCG_CAP
+00:00:04.604875 CPUM: MSR fudge: 0x0000017a IA32_MCG_STATUS
+00:00:04.604881 CPUM: MSR fudge: 0x000001a0 IA32_MISC_ENABLE
+00:00:04.604885 CPUM: MSR fudge: 0x000001d9 IA32_DEBUGCTL
+00:00:04.604891 CPUM: MSR fudge: 0x000001db P6_LAST_BRANCH_FROM_IP
+00:00:04.604894 CPUM: MSR fudge: 0x000001dc P6_LAST_BRANCH_TO_IP
+00:00:04.604898 CPUM: MSR fudge: 0x000001dd P6_LAST_INT_FROM_IP
+00:00:04.604914 CPUM: MSR fudge: 0x000001de P6_LAST_INT_TO_IP
+00:00:04.604920 CPUM: MSR fudge: 0x00000277 IA32_PAT
+00:00:04.604926 CPUM: MSR fudge: 0x000002ff IA32_MTRR_DEF_TYPE
+00:00:04.604930 CPUM: MSR fudge: 0x00000400 IA32_MCi_CTL_STATUS_ADDR_MISC
+00:00:04.604934 CPUM: MSR fudge: 0xc0000103 AMD64_TSC_AUX
+00:00:04.604938 CPUM: MSR fudge: 0x00000122 IA32_TSX_CTRL
+00:00:04.604958 CPUM: SetGuestCpuIdFeature: Enabled SYSENTER/EXIT
+00:00:04.604963 CPUM: SetGuestCpuIdFeature: Enabled SYSCALL/RET
+00:00:04.604968 CPUM: SetGuestCpuIdFeature: Enabled PAE
+00:00:04.604971 CPUM: SetGuestCpuIdFeature: Enabled LAHF/SAHF
+00:00:04.604977 CPUM: SetGuestCpuIdFeature: Enabled NX
+00:00:04.604982 CPUM: SetGuestCpuIdFeature: Enabled LONG MODE
+00:00:04.605120 PGM: Host paging mode: AMD64+NX
+00:00:04.605131 PGM: PGMPool: cMaxPages=2304 (u64MaxPages=2084)
+00:00:04.605136 PGM: pgmR3PoolInit: cMaxPages=0x900 cMaxUsers=0x1200 cMaxPhysExts=0x1200 fCacheEnable=true
+00:00:04.617437 TM: GIP - u32Mode=3 (Invariant) u32UpdateHz=93 u32UpdateIntervalNS=10734900 enmUseTscDelta=2 (Practically Zero) fGetGipCpu=0x1b cCpus=4
+00:00:04.617463 TM: GIP - u64CpuHz=3 312 002 832 (0xc5692710)  SUPGetCpuHzFromGip => 3 312 002 832
+00:00:04.617504 TM: GIP - CPU: iCpuSet=0x0 idCpu=0x0 idApic=0x0 iGipCpu=0x2 i64TSCDelta=0 enmState=3 u64CpuHz=3311998865(*) cErrors=0
+00:00:04.617510 TM: GIP - CPU: iCpuSet=0x1 idCpu=0x1 idApic=0x2 iGipCpu=0x3 i64TSCDelta=0 enmState=3 u64CpuHz=3312002287(*) cErrors=0
+00:00:04.617515 TM: GIP - CPU: iCpuSet=0x2 idCpu=0x2 idApic=0x4 iGipCpu=0x1 i64TSCDelta=0 enmState=3 u64CpuHz=3311977323(*) cErrors=0
+00:00:04.617519 TM: GIP - CPU: iCpuSet=0x3 idCpu=0x3 idApic=0x6 iGipCpu=0x0 i64TSCDelta=0 enmState=3 u64CpuHz=3312002832(*) cErrors=0
+00:00:04.617538 TM:     cTSCTicksPerSecond=3 312 002 832 (0xc5692710) enmTSCMode=1 (VirtTSCEmulated)
+00:00:04.617539 TM: cTSCTicksPerSecondHost=3 312 002 832 (0xc5692710)
+00:00:04.617540 TM: TSCTiedToExecution=false TSCNotTiedToHalt=false
+00:00:04.618583 EMR3Init: fIemExecutesAll=false fGuruOnTripleFault=true
+00:00:04.619479 IEM: TargetCpu=CURRENT, Microarch=Intel_Core7_KabyLake aidxTargetCpuEflFlavour={1,0}
+00:00:04.620102 GIM: Using provider 'HyperV' (Implementation version: 0)
+00:00:04.620119 GIM: HyperV: Reporting vendor as 'VBoxVBoxVBox'
+00:00:04.620130 CPUM: SetGuestCpuIdFeature: Enabled Hypervisor Present bit
+00:00:04.620167 GCM: Initialized (fixer bits: 0x0)
+00:00:04.620242 AIOMgr: Default manager type is 'Async'
+00:00:04.620254 AIOMgr: Default file backend is 'NonBuffered'
+00:00:04.620296 BlkCache: Cache successfully initialized. Cache size is 5242880 bytes
+00:00:04.620303 BlkCache: Cache commit interval is 10000 ms
+00:00:04.620308 BlkCache: Cache commit threshold is 2621440 bytes
+00:00:05.631014 PcBios: [SMP] BIOS with 2 CPUs
+00:00:05.631074 PcBios: Using the 386+ BIOS image.
+00:00:05.631127 PcBios: MPS table at 000e1300
+00:00:05.633580 PcBios: Using LAN ROM 'C:\Program Files\Oracle\VirtualBox\ExtensionPacks\Oracle_VM_VirtualBox_Extension_Pack\PXE-Intel.rom' with a size of 0xc000 bytes
+00:00:05.633644 PcBios: fCheckShutdownStatusForSoftReset=true  fClearShutdownStatusOnHardReset=true
+00:00:05.673008 SUP: Opened VBoxDDR0.r0 (C:\Program Files\Oracle\VirtualBox/VBoxDDR0.r0) at 0xXXXXXXXXXXXXXXXX loaded by the native ring-0 loader.
+00:00:05.673020 SUP: windbg> .reload /f C:\Program Files\Oracle\VirtualBox/VBoxDDR0.r0=0xXXXXXXXXXXXXXXXX
+00:00:05.673240 CPUM: SetGuestCpuIdFeature: Enabled xAPIC
+00:00:05.674860 IOAPIC: Version=2.0 ChipType=ICH9
+00:00:05.674924 PIT: mode=3 count=0x10000 (65536) - 18.20 Hz (ch=0)
+00:00:05.675176 VMMDev: cbDefaultBudget: 1 073 741 824 (40000000)
+00:00:05.700033 Shared Folders service loaded
+00:00:05.719495 Guest Control service loaded
+00:00:05.766509 VGA: Using the 386+ BIOS image.
+00:00:05.768409 VD: VDInit finished with VINF_SUCCESS
+00:00:05.815577 DrvVD: Flushes will be ignored
+00:00:05.815587 DrvVD: Async flushes will be passed to the disk
+00:00:05.817921 AIOMgr: Endpoint for file 'U:\VM\RT\hoarauju\win10_lts\PC1_win10.vdi' (flags 000c0781) created successfully
+00:00:05.823489 AIOMgr: Endpoint for file 'E:\IUT\SAE204\VM\PC1SAE204WIN10\Snapshots\{93747604-fe93-4dcd-9edf-00935d2d8179}.vdi' (flags 000c0723) created successfully
+00:00:05.832801 VD: Opening the disk took 16371895 ns
+00:00:05.832877 AHCI: LUN#0: disk, PCHS=16383/16/63, total number of sectors 104857600
+00:00:05.833190 DrvVD: Flushes will be ignored
+00:00:05.833197 DrvVD: Async flushes will be passed to the disk
+00:00:05.834058 SCSI#0: Enabled UNMAP support
+00:00:05.834085 AHCI: LUN#1: CD/DVD
+00:00:05.834304 AHCI#0: Reset the HBA
+00:00:05.834315 VD#0: Cancelling all active requests
+00:00:05.834386 E1000#0: Chip=82540EM LinkUpDelay=5000ms EthernetCRC=on GSO=enabled Itr=disabled ItrRx=enabled TID=disabled R0=enabled RC=disabled
+00:00:05.834514 IntNet#0: szNetwork={net_sw_eth3} enmTrunkType=2 szTrunk={} fFlags=0x8000 cbRecv=325632 cbSend=196608 fIgnoreConnectFailure=false
+00:00:05.880262 WasAPI: Failed to get audio input device '{Default}': ERROR_NOT_FOUND/0x80070490
+00:00:05.887379 Audio: Found 3 devices for driver 'WasAPI'
+00:00:05.887397 Audio: Device 'Haut-parleurs / écouteurs (Realtek Audio)':
+00:00:05.887397 Audio:   ID              = {0.0.0.00000000}.{8ccea92c-b8bc-41cb-8236-1f44f992c35a}
+00:00:05.887398 Audio:   Usage           = output
+00:00:05.887398 Audio:   Flags           = DEFAULT_OUT
+00:00:05.887398 Audio:   Input channels  = 0
+00:00:05.887399 Audio:   Output channels = 2
+00:00:05.887441 Audio: Device 'Haut-parleurs / écouteurs (Realtek Audio)':
+00:00:05.887441 Audio:   ID              = {0.0.0.00000000}.{8ccea92c-b8bc-41cb-8236-1f44f992c35a}
+00:00:05.887441 Audio:   Usage           = output
+00:00:05.887441 Audio:   Flags           = NONE
+00:00:05.887442 Audio:   Input channels  = 0
+00:00:05.887442 Audio:   Output channels = 2
+00:00:05.887445 Audio: Device 'Haut-parleurs (EPSON Projector MPP Audio Device)':
+00:00:05.887446 Audio:   ID              = {0.0.0.00000000}.{e6795059-3ec9-493d-8d13-bbfde8631dc3}
+00:00:05.887446 Audio:   Usage           = output
+00:00:05.887446 Audio:   Flags           = NONE
+00:00:05.887446 Audio:   Input channels  = 0
+00:00:05.887447 Audio:   Output channels = 2
+00:00:05.887635 HDA: Codec reset
+00:00:05.887647 HDA: Reset
+00:00:05.888463 GIMDev: Registered Hyper-V hypercall page
+00:00:05.888483 GIMDev: Registered Hyper-V TSC page
+00:00:05.888700 VUSB: Attached 'HidMouse' to port 1 on RootHub#1 (FullSpeed)
+00:00:05.888715 PGM: The CPU physical address width is 39 bits
+00:00:05.888722 PGM: PGMR3InitFinalize: 4 MB PSE mask 0000007fffffffff -> VINF_SUCCESS
+00:00:05.888729 TM: TMR3InitFinalize: fTSCModeSwitchAllowed=true
+00:00:05.888994 VMM: Thread-context hooks unavailable
+00:00:05.889000 VMM: RTThreadPreemptIsPending() can be trusted
+00:00:05.889015 VMM: Kernel preemption is possible
+00:00:05.889103 HM: fWorldSwitcher=0x30000 (fIbpbOnVmExit=false fIbpbOnVmEntry=false fL1dFlushOnVmEntry=false); fL1dFlushOnSched=true fMdsClearOnVmEntry=false
+00:00:05.889116 HM: Using VT-x implementation 3.0
+00:00:05.889116 HM: Max resume loops                  = 8192
+00:00:05.889117 HM: Host CR4                          = 0x370678
+00:00:05.889118 HM: Host EFER                         = 0xd01
+00:00:05.889118 HM: MSR_IA32_SMM_MONITOR_CTL          = 0x0
+00:00:05.889118 HM: Host DR6 zero'ed                  = 0xfffe0ff0 - always intercept MOV DRx
+00:00:05.889122 HM: MSR_IA32_FEATURE_CONTROL          = 0x5
+00:00:05.889122 HM:   LOCK
+00:00:05.889123 HM:   VMXON
+00:00:05.889124 HM: MSR_IA32_VMX_BASIC                = 0xda040000000004
+00:00:05.889125 HM:   VMCS id                           = 0x4
+00:00:05.889126 HM:   VMCS size                         = 1024 bytes
+00:00:05.889126 HM:   VMCS physical address limit       = None
+00:00:05.889126 HM:   VMCS memory type                  = Write Back (WB)
+00:00:05.889127 HM:   Dual-monitor treatment support    = true
+00:00:05.889127 HM:   OUTS & INS instruction-info       = true
+00:00:05.889128 HM:   Supports true-capability MSRs     = true
+00:00:05.889128 HM:   VM-entry Xcpt error-code optional = false
+00:00:05.889128 HM: MSR_IA32_VMX_PINBASED_CTLS        = 0x7f00000016
+00:00:05.889129 HM:   EXT_INT_EXIT
+00:00:05.889129 HM:   NMI_EXIT
+00:00:05.889129 HM:   VIRTUAL_NMI
+00:00:05.889130 HM:   PREEMPT_TIMER
+00:00:05.889130 HM:   POSTED_INT (must be cleared)
+00:00:05.889132 HM: MSR_IA32_VMX_PROCBASED_CTLS       = 0xfff9fffe0401e172
+00:00:05.889133 HM:   INT_WINDOW_EXIT
+00:00:05.889133 HM:   USE_TSC_OFFSETTING
+00:00:05.889133 HM:   HLT_EXIT
+00:00:05.889133 HM:   INVLPG_EXIT
+00:00:05.889134 HM:   MWAIT_EXIT
+00:00:05.889134 HM:   RDPMC_EXIT
+00:00:05.889134 HM:   RDTSC_EXIT
+00:00:05.889134 HM:   CR3_LOAD_EXIT (must be set)
+00:00:05.889135 HM:   CR3_STORE_EXIT (must be set)
+00:00:05.889135 HM:   USE_TERTIARY_CTLS (must be cleared)
+00:00:05.889135 HM:   CR8_LOAD_EXIT
+00:00:05.889135 HM:   CR8_STORE_EXIT
+00:00:05.889136 HM:   USE_TPR_SHADOW
+00:00:05.889136 HM:   NMI_WINDOW_EXIT
+00:00:05.889136 HM:   MOV_DR_EXIT
+00:00:05.889136 HM:   UNCOND_IO_EXIT
+00:00:05.889137 HM:   USE_IO_BITMAPS
+00:00:05.889137 HM:   MONITOR_TRAP_FLAG
+00:00:05.889137 HM:   USE_MSR_BITMAPS
+00:00:05.889137 HM:   MONITOR_EXIT
+00:00:05.889138 HM:   PAUSE_EXIT
+00:00:05.889138 HM:   USE_SECONDARY_CTLS
+00:00:05.889138 HM: MSR_IA32_VMX_PROCBASED_CTLS2      = 0x5ffcff00000000
+00:00:05.889139 HM:   VIRT_APIC_ACCESS
+00:00:05.889141 HM:   EPT
+00:00:05.889141 HM:   DESC_TABLE_EXIT
+00:00:05.889141 HM:   RDTSCP
+00:00:05.889141 HM:   VIRT_X2APIC_MODE
+00:00:05.889142 HM:   VPID
+00:00:05.889142 HM:   WBINVD_EXIT
+00:00:05.889142 HM:   UNRESTRICTED_GUEST
+00:00:05.889142 HM:   APIC_REG_VIRT (must be cleared)
+00:00:05.889143 HM:   VIRT_INT_DELIVERY (must be cleared)
+00:00:05.889143 HM:   PAUSE_LOOP_EXIT
+00:00:05.889143 HM:   RDRAND_EXIT
+00:00:05.889143 HM:   INVPCID
+00:00:05.889144 HM:   VMFUNC
+00:00:05.889144 HM:   VMCS_SHADOWING
+00:00:05.889144 HM:   ENCLS_EXIT
+00:00:05.889144 HM:   RDSEED_EXIT
+00:00:05.889145 HM:   PML
+00:00:05.889145 HM:   EPT_XCPT_VE
+00:00:05.889145 HM:   CONCEAL_VMX_FROM_PT
+00:00:05.889145 HM:   XSAVES_XRSTORS
+00:00:05.889146 HM:   MODE_BASED_EPT_PERM
+00:00:05.889146 HM:   SPP_EPT (must be cleared)
+00:00:05.889146 HM:   PT_EPT (must be cleared)
+00:00:05.889147 HM:   TSC_SCALING (must be cleared)
+00:00:05.889147 HM:   USER_WAIT_PAUSE (must be cleared)
+00:00:05.889147 HM:   ENCLV_EXIT (must be cleared)
+00:00:05.889147 HM: MSR_IA32_VMX_ENTRY_CTLS           = 0x3ffff000011ff
+00:00:05.889148 HM:   LOAD_DEBUG (must be set)
+00:00:05.889148 HM:   IA32E_MODE_GUEST
+00:00:05.889148 HM:   ENTRY_TO_SMM
+00:00:05.889149 HM:   DEACTIVATE_DUAL_MON
+00:00:05.889149 HM:   LOAD_PERF_MSR
+00:00:05.889149 HM:   LOAD_PAT_MSR
+00:00:05.889149 HM:   LOAD_EFER_MSR
+00:00:05.889150 HM:   LOAD_BNDCFGS_MSR
+00:00:05.889150 HM:   CONCEAL_VMX_FROM_PT
+00:00:05.889150 HM:   LOAD_RTIT_CTL_MSR (must be cleared)
+00:00:05.889151 HM:   LOAD_CET_STATE (must be cleared)
+00:00:05.889151 HM:   LOAD_PKRS_MSR (must be cleared)
+00:00:05.889151 HM: MSR_IA32_VMX_EXIT_CTLS            = 0x1ffffff00036dff
+00:00:05.889152 HM:   SAVE_DEBUG (must be set)
+00:00:05.889152 HM:   HOST_ADDR_SPACE_SIZE
+00:00:05.889152 HM:   LOAD_PERF_MSR
+00:00:05.889153 HM:   ACK_EXT_INT
+00:00:05.889153 HM:   SAVE_PAT_MSR
+00:00:05.889153 HM:   LOAD_PAT_MSR
+00:00:05.889153 HM:   SAVE_EFER_MSR
+00:00:05.889154 HM:   LOAD_EFER_MSR
+00:00:05.889154 HM:   SAVE_PREEMPT_TIMER
+00:00:05.889154 HM:   CLEAR_BNDCFGS_MSR
+00:00:05.889154 HM:   CONCEAL_VMX_FROM_PT
+00:00:05.889155 HM:   CLEAR_RTIT_CTL_MSR (must be cleared)
+00:00:05.889155 HM:   LOAD_CET_STATE (must be cleared)
+00:00:05.889155 HM:   LOAD_PKRS_MSR (must be cleared)
+00:00:05.889156 HM: MSR_IA32_VMX_TRUE_PINBASED_CTLS   = 0x7f00000016
+00:00:05.889156 HM: MSR_IA32_VMX_TRUE_PROCBASED_CTLS  = 0xfff9fffe04006172
+00:00:05.889157 HM: MSR_IA32_VMX_TRUE_ENTRY_CTLS      = 0x3ffff000011fb
+00:00:05.889157 HM: MSR_IA32_VMX_TRUE_EXIT_CTLS       = 0x1ffffff00036dfb
+00:00:05.889158 HM: MSR_IA32_VMX_MISC                 = 0x7004c1e7
+00:00:05.889158 HM:   PREEMPT_TIMER_TSC                 = 0x7
+00:00:05.889159 HM:   EXIT_SAVE_EFER_LMA                = true
+00:00:05.889159 HM:   ACTIVITY_STATES                   = 0x7 ( HLT SHUTDOWN SIPI_WAIT )
+00:00:05.889160 HM:   INTEL_PT                          = true
+00:00:05.889160 HM:   SMM_READ_SMBASE_MSR               = true
+00:00:05.889160 HM:   CR3_TARGET                        = 0x4
+00:00:05.889161 HM:   MAX_MSR                           = 0x0 ( 512 )
+00:00:05.889161 HM:   VMXOFF_BLOCK_SMI                  = true
+00:00:05.889161 HM:   VMWRITE_ALL                       = true
+00:00:05.889162 HM:   ENTRY_INJECT_SOFT_INT             = 0x1
+00:00:05.889162 HM:   MSEG_ID                           = 0x0
+00:00:05.889162 HM: MSR_IA32_VMX_VMCS_ENUM            = 0x2e
+00:00:05.889163 HM:   HIGHEST_IDX                       = 0x17
+00:00:05.889163 HM: MSR_IA32_VMX_EPT_VPID_CAP         = 0xf0106734141
+00:00:05.889164 HM:   RWX_X_ONLY
+00:00:05.889164 HM:   PAGE_WALK_LENGTH_4
+00:00:05.889164 HM:   MEMTYPE_UC
+00:00:05.889164 HM:   MEMTYPE_WB
+00:00:05.889165 HM:   PDE_2M
+00:00:05.889165 HM:   PDPTE_1G
+00:00:05.889165 HM:   INVEPT
+00:00:05.889165 HM:   ACCESS_DIRTY
+00:00:05.889166 HM:   ADVEXITINFO_EPT_VIOLATION
+00:00:05.889166 HM:   INVEPT_SINGLE_CONTEXT
+00:00:05.889166 HM:   INVEPT_ALL_CONTEXTS
+00:00:05.889166 HM:   INVVPID
+00:00:05.889167 HM:   INVVPID_INDIV_ADDR
+00:00:05.889167 HM:   INVVPID_SINGLE_CONTEXT
+00:00:05.889167 HM:   INVVPID_ALL_CONTEXTS
+00:00:05.889167 HM:   INVVPID_SINGLE_CONTEXT_RETAIN_GLOBALS
+00:00:05.889168 HM: MSR_IA32_VMX_VMFUNC               = 0x1
+00:00:05.889168 HM:   EPTP_SWITCHING
+00:00:05.889168 HM: MSR_IA32_VMX_CR0_FIXED0           = 0x80000021
+00:00:05.889169 HM: MSR_IA32_VMX_CR0_FIXED1           = 0xffffffff
+00:00:05.889169 HM: MSR_IA32_VMX_CR4_FIXED0           = 0x2000
+00:00:05.889170 HM: MSR_IA32_VMX_CR4_FIXED1           = 0x3767ff
+00:00:05.889170 HM: Guest support: 32-bit and 64-bit
+00:00:05.889175 HM: Supports VMCS EFER fields         = true
+00:00:05.889176 HM: Enabled VMX
+00:00:05.889180 HM: Enabled nested paging
+00:00:05.889180 HM:   EPT flush type                  = Single context
+00:00:05.889182 HM: Enabled unrestricted guest execution
+00:00:05.889182 HM: Enabled large page support
+00:00:05.889182 HM: Enabled VPID
+00:00:05.889183 HM:   VPID flush type                 = Single context
+00:00:05.889183 HM: Enabled VMX-preemption timer (cPreemptTimerShift=7)
+00:00:05.889184 HM: VT-x/AMD-V init method: Local
+00:00:05.889184 EM: Exit history optimizations: enabled=true enabled-r0=true enabled-r0-no-preemption=false
+00:00:05.889202 PcBios: SATA LUN#0 LCHS=1024/255/63
+00:00:05.889212 APIC: fPostedIntrsEnabled=false fVirtApicRegsEnabled=false fSupportsTscDeadline=false
+00:00:05.889247 TMR3UtcNow: nsNow=1 738 655 102 217 946 200 nsPrev=0 -> cNsDelta=1 738 655 102 217 946 200 (offLag=0 offVirtualSync=0 offVirtualSyncGivenUp=0, NowAgain=1 738 655 102 217 946 200)
+00:00:05.889261 VMM: fUsePeriodicPreemptionTimers=false
+00:00:05.889265 APIC: Enabling Hyper-V x2APIC compatibility mode
+00:00:05.889313 CPUM: Logical host processors: 4 present, 4 max, 4 online, online mask: 000000000000000f
+00:00:05.889315 CPUM: Physical host cores: 4
+00:00:05.889315 ************************* CPUID dump ************************
+00:00:05.889320          Raw Standard CPUID Leaves
+00:00:05.889320      Leaf/sub-leaf  eax      ebx      ecx      edx
+00:00:05.889321 Gst: 00000000/0000  00000016 756e6547 6c65746e 49656e69
+00:00:05.889322 Hst:                00000016 756e6547 6c65746e 49656e69
+00:00:05.889323 Gst: 00000001/0000  000906e9 00020800 d6da2203 178bfbff
+00:00:05.889323 Hst:                000906e9 04100800 7ffafbff bfebfbff
+00:00:05.889324 Gst: 00000002/0000  76036301 00f0b6ff 00000000 00c30000
+00:00:05.889325 Hst:                76036301 00f0b6ff 00000000 00c30000
+00:00:05.889326 Gst: 00000003/0000  00000000 00000000 00000000 00000000
+00:00:05.889326 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889327 Gst: 00000004/0000  04000121 01c0003f 0000003f 00000000
+00:00:05.889328 Hst:                1c004121 01c0003f 0000003f 00000000
+00:00:05.889329 Gst: 00000004/0001  04000122 01c0003f 0000003f 00000000
+00:00:05.889329 Hst:                1c004122 01c0003f 0000003f 00000000
+00:00:05.889330 Gst: 00000004/0002  04000143 00c0003f 000003ff 00000000
+00:00:05.889330 Hst:                1c004143 00c0003f 000003ff 00000000
+00:00:05.889331 Gst: 00000004/0003  04000163 03c0003f 00001fff 00000006
+00:00:05.889332 Hst:                1c03c163 03c0003f 00001fff 00000006
+00:00:05.889332 Gst: 00000004/0004  04000000 00000000 00000000 00000000
+00:00:05.889333 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889334 Gst: 00000005/0000  00000000 00000000 00000000 00000000
+00:00:05.889334 Hst:                00000040 00000040 00000003 00142120
+00:00:05.889335 Gst: 00000006/0000  00000004 00000000 00000000 00000000
+00:00:05.889336 Hst:                000027f7 00000002 00000009 00000000
+00:00:05.889336 Gst: 00000007/0000  00000000 00842529 00000000 30000400
+00:00:05.889337 Hst:                00000000 029c6fbf 00000000 bc002e00
+00:00:05.889338 Gst: 00000007/0001  00000000 00000000 00000000 00000000
+00:00:05.889338 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889339 Gst: 00000008/0000  00000000 00000000 00000000 00000000
+00:00:05.889339 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889340 Gst: 00000009/0000  00000000 00000000 00000000 00000000
+00:00:05.889340 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889341 Gst: 0000000a/0000  00000000 00000000 00000000 00000000
+00:00:05.889341 Hst:                07300804 00000000 00000000 00000603
+00:00:05.889342 Gst: 0000000b/0000  00000000 00000001 00000100 00000000
+00:00:05.889343 Hst:                00000001 00000001 00000100 00000004
+00:00:05.889343 Gst: 0000000b/0001  00000001 00000002 00000201 00000000
+00:00:05.889344 Hst:                00000004 00000004 00000201 00000004
+00:00:05.889344 Gst: 0000000b/0002  00000000 00000000 00000002 00000000
+00:00:05.889345 Hst:                00000000 00000000 00000002 00000004
+00:00:05.889345 Gst: 0000000c/0000  00000000 00000000 00000000 00000000
+00:00:05.889346 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889346 Gst: 0000000d/0000  00000007 00000340 00000340 00000000
+00:00:05.889347 Hst:                0000001f 00000440 00000440 00000000
+00:00:05.889348 Gst: 0000000d/0001  00000000 00000440 00000000 00000000
+00:00:05.889348 Hst:                0000000f 00000440 00000100 00000000
+00:00:05.889349 Gst: 0000000d/0002  00000100 00000240 00000000 00000000
+00:00:05.889349 Hst:                00000100 00000240 00000000 00000000
+00:00:05.889350 Gst: 0000000d/0003  00000000 00000000 00000000 00000000
+00:00:05.889350 Hst:                00000040 000003c0 00000000 00000000
+00:00:05.889351 Gst: 0000000d/0004  00000000 00000000 00000000 00000000
+00:00:05.889351 Hst:                00000040 00000400 00000000 00000000
+00:00:05.889352 Gst: 0000000d/0005  00000000 00000000 00000000 00000000
+00:00:05.889353 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889353 Gst: 0000000d/0006  00000000 00000000 00000000 00000000
+00:00:05.889354 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889354 Gst: 0000000d/0007  00000000 00000000 00000000 00000000
+00:00:05.889355 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889355 Gst: 0000000d/0008  00000000 00000000 00000000 00000000
+00:00:05.889356 Hst:                00000080 00000000 00000001 00000000
+00:00:05.889356 Gst: 0000000d/0009  00000000 00000000 00000000 00000000
+00:00:05.889357 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889373 Gst: 0000000e/0000  00000000 00000000 00000000 00000000
+00:00:05.889374 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889374 Gst: 0000000f/0000  00000000 00000000 00000000 00000000
+00:00:05.889375 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889375 Gst: 00000010/0000  00000000 00000000 00000000 00000000
+00:00:05.889376 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889376 Gst: 00000011/0000  00000000 00000000 00000000 00000000
+00:00:05.889377 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889378 Gst: 00000012/0000  00000000 00000000 00000000 00000000
+00:00:05.889378 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889379 Gst: 00000013/0000  00000000 00000000 00000000 00000000
+00:00:05.889379 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889380 Gst: 00000014/0000  00000000 00000000 00000000 00000000
+00:00:05.889380 Hst:                00000001 0000000f 00000007 00000000
+00:00:05.889381 Hst: 00000015/0000  00000002 00000114 00000000 00000000
+00:00:05.889382 Hst: 00000016/0000  00000ce4 00000e74 00000064 00000000
+00:00:05.889382                                Name: GenuineIntel
+00:00:05.889383                            Supports: 0x00000000-0x00000016
+00:00:05.889387                              Family:  6 	Extended: 0 	Effective: 6
+00:00:05.889388                               Model: 14 	Extended: 9 	Effective: 158
+00:00:05.889389                            Stepping: 9
+00:00:05.889390                                Type: 0 (primary)
+00:00:05.889391                             APIC ID: 0x00
+00:00:05.889391                        Logical CPUs: 2
+00:00:05.889392                        CLFLUSH Size: 8
+00:00:05.889393                            Brand ID: 0x00
+00:00:05.889393 Features
+00:00:05.889395   Mnemonic - Description                                  = guest (host)
+00:00:05.889395   FPU - x87 FPU on Chip                                   = 1 (1)
+00:00:05.889397   VME - Virtual 8086 Mode Enhancements                    = 1 (1)
+00:00:05.889398   DE - Debugging extensions                               = 1 (1)
+00:00:05.889398   PSE - Page Size Extension                               = 1 (1)
+00:00:05.889399   TSC - Time Stamp Counter                                = 1 (1)
+00:00:05.889400   MSR - Model Specific Registers                          = 1 (1)
+00:00:05.889401   PAE - Physical Address Extension                        = 1 (1)
+00:00:05.889402   MCE - Machine Check Exception                           = 1 (1)
+00:00:05.889402   CX8 - CMPXCHG8B instruction                             = 1 (1)
+00:00:05.889403   APIC - APIC On-Chip                                     = 1 (1)
+00:00:05.889404   SEP - SYSENTER and SYSEXIT Present                      = 1 (1)
+00:00:05.889405   MTRR - Memory Type Range Registers                      = 1 (1)
+00:00:05.889405   PGE - PTE Global Bit                                    = 1 (1)
+00:00:05.889406   MCA - Machine Check Architecture                        = 1 (1)
+00:00:05.889407   CMOV - Conditional Move instructions                    = 1 (1)
+00:00:05.889408   PAT - Page Attribute Table                              = 1 (1)
+00:00:05.889408   PSE-36 - 36-bit Page Size Extension                     = 1 (1)
+00:00:05.889409   PSN - Processor Serial Number                           = 0 (0)
+00:00:05.889410   CLFSH - CLFLUSH instruction                             = 1 (1)
+00:00:05.889411   DS - Debug Store                                        = 0 (1)
+00:00:05.889412   ACPI - Thermal Mon. & Soft. Clock Ctrl.                 = 0 (1)
+00:00:05.889412   MMX - Intel MMX Technology                              = 1 (1)
+00:00:05.889413   FXSR - FXSAVE and FXRSTOR instructions                  = 1 (1)
+00:00:05.889414   SSE - SSE support                                       = 1 (1)
+00:00:05.889415   SSE2 - SSE2 support                                     = 1 (1)
+00:00:05.889415   SS - Self Snoop                                         = 0 (1)
+00:00:05.889416   HTT - Hyper-Threading Technology                        = 1 (1)
+00:00:05.889417   TM - Therm. Monitor                                     = 0 (1)
+00:00:05.889418   PBE - Pending Break Enabled                             = 0 (1)
+00:00:05.889419   SSE3 - SSE3 support                                     = 1 (1)
+00:00:05.889420   PCLMUL - PCLMULQDQ support (for AES-GCM)                = 1 (1)
+00:00:05.889420   DTES64 - DS Area 64-bit Layout                          = 0 (1)
+00:00:05.889421   MONITOR - MONITOR/MWAIT instructions                    = 0 (1)
+00:00:05.889422   CPL-DS - CPL Qualified Debug Store                      = 0 (1)
+00:00:05.889423   VMX - Virtual Machine Extensions                        = 0 (1)
+00:00:05.889423   SMX - Safer Mode Extensions                             = 0 (1)
+00:00:05.889425   EST - Enhanced SpeedStep Technology                     = 0 (1)
+00:00:05.889426   TM2 - Terminal Monitor 2                                = 0 (1)
+00:00:05.889427   SSSE3 - Supplemental Streaming SIMD Extensions 3        = 1 (1)
+00:00:05.889428   CNTX-ID - L1 Context ID                                 = 0 (0)
+00:00:05.889429   SDBG - Silicon Debug interface                          = 0 (1)
+00:00:05.889429   FMA - Fused Multiply Add extensions                     = 0 (1)
+00:00:05.889430   CX16 - CMPXCHG16B instruction                           = 1 (1)
+00:00:05.889431   TPRUPDATE - xTPR Update Control                         = 0 (1)
+00:00:05.889432   PDCM - Perf/Debug Capability MSR                        = 0 (1)
+00:00:05.889432   PCID - Process Context Identifiers                      = 1 (1)
+00:00:05.889433   DCA - Direct Cache Access                               = 0 (0)
+00:00:05.889434   SSE4_1 - SSE4_1 support                                 = 1 (1)
+00:00:05.889435   SSE4_2 - SSE4_2 support                                 = 1 (1)
+00:00:05.889435   X2APIC - x2APIC support                                 = 0 (1)
+00:00:05.889436   MOVBE - MOVBE instruction                               = 1 (1)
+00:00:05.889437   POPCNT - POPCNT instruction                             = 1 (1)
+00:00:05.889438   TSCDEADL - Time Stamp Counter Deadline                  = 0 (1)
+00:00:05.889438   AES - AES instructions                                  = 1 (1)
+00:00:05.889439   XSAVE - XSAVE instruction                               = 1 (1)
+00:00:05.889440   OSXSAVE - OSXSAVE instruction                           = 0 (1)
+00:00:05.889441   AVX - AVX support                                       = 1 (1)
+00:00:05.889442   F16C - 16-bit floating point conversion instructions    = 0 (1)
+00:00:05.889442   RDRAND - RDRAND instruction                             = 1 (1)
+00:00:05.889443   HVP - Hypervisor Present (we're a guest)                = 1 (0)
+00:00:05.889444 Structured Extended Feature Flags Enumeration (leaf 7):
+00:00:05.889444   Mnemonic - Description                                  = guest (host)
+00:00:05.889445   FSGSBASE - RDFSBASE/RDGSBASE/WRFSBASE/WRGSBASE instr.   = 1 (1)
+00:00:05.889445   TSCADJUST - Supports MSR_IA32_TSC_ADJUST                = 0 (1)
+00:00:05.889446   SGX - Supports Software Guard Extensions                = 0 (1)
+00:00:05.889447   BMI1 - Advanced Bit Manipulation extension 1            = 1 (1)
+00:00:05.889447   HLE - Hardware Lock Elision                             = 0 (1)
+00:00:05.889448   AVX2 - Advanced Vector Extensions 2                     = 1 (1)
+00:00:05.889449   FDP_EXCPTN_ONLY - FPU DP only updated on exceptions     = 0 (0)
+00:00:05.889449   SMEP - Supervisor Mode Execution Prevention             = 0 (1)
+00:00:05.889450   BMI2 - Advanced Bit Manipulation extension 2            = 1 (1)
+00:00:05.889450   ERMS - Enhanced REP MOVSB/STOSB instructions            = 0 (1)
+00:00:05.889451   INVPCID - INVPCID instruction                           = 1 (1)
+00:00:05.889452   RTM - Restricted Transactional Memory                   = 0 (1)
+00:00:05.889452   PQM - Platform Quality of Service Monitoring            = 0 (0)
+00:00:05.889453   DEPFPU_CS_DS - Deprecates FPU CS, FPU DS values if set  = 1 (1)
+00:00:05.889454   MPE - Intel Memory Protection Extensions                = 0 (1)
+00:00:05.889454   PQE - Platform Quality of Service Enforcement           = 0 (0)
+00:00:05.889455   AVX512F - AVX512 Foundation instructions                = 0 (0)
+00:00:05.889456   RDSEED - RDSEED instruction                             = 1 (1)
+00:00:05.889456   ADX - ADCX/ADOX instructions                            = 0 (1)
+00:00:05.889457   SMAP - Supervisor Mode Access Prevention                = 0 (1)
+00:00:05.889458   CLFLUSHOPT - CLFLUSHOPT (Cache Line Flush) instruction  = 1 (1)
+00:00:05.889458   CLWB - CLWB instruction                                 = 0 (0)
+00:00:05.889459   INTEL_PT - Intel Processor Trace                        = 0 (1)
+00:00:05.889460   AVX512PF - AVX512 Prefetch instructions                 = 0 (0)
+00:00:05.889461   AVX512ER - AVX512 Exponential & Reciprocal instructions = 0 (0)
+00:00:05.889461   AVX512CD - AVX512 Conflict Detection instructions       = 0 (0)
+00:00:05.889462   SHA - Secure Hash Algorithm extensions                  = 0 (0)
+00:00:05.889463   PREFETCHWT1 - PREFETCHWT1 instruction                   = 0 (0)
+00:00:05.889463   UMIP - User mode insturction prevention                 = 0 (0)
+00:00:05.889464   PKU - Protection Key for Usermode pages                 = 0 (0)
+00:00:05.889465   OSPKE - CR4.PKU mirror                                  = 0 (0)
+00:00:05.889466   MAWAU - Value used by BNDLDX & BNDSTX                   = 0x0 (0x0)
+00:00:05.889466   RDPID - Read processor ID support                       = 0 (0)
+00:00:05.889467   SGX_LC - Supports SGX Launch Configuration              = 0 (0)
+00:00:05.889468    9 - Reserved                                           = 0 (1)
+00:00:05.889469   MD_CLEAR - Supports MDS related buffer clearing         = 1 (1)
+00:00:05.889470   11 - Reserved                                           = 0 (1)
+00:00:05.889471   13 - Reserved                                           = 0 (1)
+00:00:05.889472   IBRS_IBPB - IA32_SPEC_CTRL.IBRS and IA32_PRED_CMD.IBPB  = 0 (1)
+00:00:05.889472   STIBP - Supports IA32_SPEC_CTRL.STIBP                   = 0 (1)
+00:00:05.889473   FLUSH_CMD - Supports IA32_FLUSH_CMD                     = 1 (1)
+00:00:05.889473   ARCHCAP - Supports IA32_ARCH_CAP                        = 1 (1)
+00:00:05.889474   CORECAP - Supports IA32_CORE_CAP                        = 0 (0)
+00:00:05.889475   SSBD - Supports IA32_SPEC_CTRL.SSBD                     = 0 (1)
+00:00:05.889476 Processor Extended State Enumeration (leaf 0xd):
+00:00:05.889476    XSAVE area cur/max size by XCR0, guest: 0x340/0x340
+00:00:05.889477     XSAVE area cur/max size by XCR0, host: 0x440/0x440
+00:00:05.889478                    Valid XCR0 bits, guest: 0x00000000`00000007 ( x87 SSE YMM_Hi128 )
+00:00:05.889481                     Valid XCR0 bits, host: 0x00000000`0000001f ( x87 SSE YMM_Hi128 BNDREGS BNDCSR )
+00:00:05.889482                     XSAVE features, guest:
+00:00:05.889483                      XSAVE features, host: XSAVEOPT XSAVEC XGETBC1 XSAVES
+00:00:05.889484       XSAVE area cur size XCR0|XSS, guest: 0x440
+00:00:05.889485        XSAVE area cur size XCR0|XSS, host: 0x440
+00:00:05.889485                Valid IA32_XSS bits, guest: 0x00000000`00000000
+00:00:05.889486                 Valid IA32_XSS bits, host: 0x00000100`00000000 ( 40 )
+00:00:05.889487   State #2, guest: off=0x0240, cb=0x0100 IA32_XSS-bit -- YMM_Hi128
+00:00:05.889488   State #2, host:  off=0x0240, cb=0x0100 IA32_XSS-bit -- YMM_Hi128
+00:00:05.889489   State #3, host:  off=0x03c0, cb=0x0040 IA32_XSS-bit -- BNDREGS
+00:00:05.889490   State #4, host:  off=0x0400, cb=0x0040 IA32_XSS-bit -- BNDCSR
+00:00:05.889491   State #8, host:  off=0x0000, cb=0x0080 XCR0-bit -- 8
+00:00:05.889500          Unknown CPUID Leaves
+00:00:05.889500      Leaf/sub-leaf  eax      ebx      ecx      edx
+00:00:05.889500 Gst: 00000014/0001  00000000 00000000 00000000 00000000
+00:00:05.889501 Hst:                02490002 003f3fff 00000000 00000000
+00:00:05.889502 Gst: 00000014/0002  00000000 00000000 00000000 00000000
+00:00:05.889502 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889503 Gst: 00000015/0000  00000000 00000000 00000000 00000000
+00:00:05.889504 Hst:                00000002 00000114 00000000 00000000
+00:00:05.889504 Gst: 00000016/0000  00000000 00000000 00000000 00000000
+00:00:05.889505 Hst:                00000ce4 00000e74 00000064 00000000
+00:00:05.889506          Raw Hypervisor CPUID Leaves
+00:00:05.889506      Leaf/sub-leaf  eax      ebx      ecx      edx
+00:00:05.889507 Gst: 40000000/0000  40000006 786f4256 786f4256 786f4256
+00:00:05.889508 Hst:                00000ce4 00000e74 00000064 00000000
+00:00:05.889509 Gst: 40000001/0000  31237648 00000000 00000000 00000000
+00:00:05.889509 Hst:                00000ce4 00000e74 00000064 00000000
+00:00:05.889510 Gst: 40000002/0000  00000000 00000000 00000000 00000000
+00:00:05.889511 Hst:                00000ce4 00000e74 00000064 00000000
+00:00:05.889511 Gst: 40000003/0000  00000af2 00100000 00000000 00000500
+00:00:05.889512 Hst:                00000ce4 00000e74 00000064 00000000
+00:00:05.889513 Gst: 40000004/0000  00000130 ffffffff 00000000 00000000
+00:00:05.889514 Hst:                00000ce4 00000e74 00000064 00000000
+00:00:05.889514 Gst: 40000005/0000  00000000 00000000 00000000 00000000
+00:00:05.889515 Hst:                00000ce4 00000e74 00000064 00000000
+00:00:05.889516 Gst: 40000006/0000  0000000a 00000000 00000000 00000000
+00:00:05.889516 Hst:                00000ce4 00000e74 00000064 00000000
+00:00:05.889517          Raw Extended CPUID Leaves
+00:00:05.889517      Leaf/sub-leaf  eax      ebx      ecx      edx
+00:00:05.889518 Gst: 80000000/0000  80000008 00000000 00000000 00000000
+00:00:05.889518 Hst:                80000008 00000000 00000000 00000000
+00:00:05.889519 Gst: 80000001/0000  00000000 00000000 00000121 28100800
+00:00:05.889520 Hst:                00000000 00000000 00000121 2c100800
+00:00:05.889521 Gst: 80000002/0000  65746e49 2952286c 6f655820 2952286e
+00:00:05.889521 Hst:                65746e49 2952286c 6f655820 2952286e
+00:00:05.889523 Gst: 80000003/0000  55504320 2d334520 35323231 20367620
+00:00:05.889523 Hst:                55504320 2d334520 35323231 20367620
+00:00:05.889525 Gst: 80000004/0000  2e332040 48473033 0000007a 00000000
+00:00:05.889525 Hst:                2e332040 48473033 0000007a 00000000
+00:00:05.889526 Gst: 80000005/0000  00000000 00000000 00000000 00000000
+00:00:05.889526 Hst:                00000000 00000000 00000000 00000000
+00:00:05.889527 Gst: 80000006/0000  00000000 00000000 01006040 00000000
+00:00:05.889528 Hst:                00000000 00000000 01006040 00000000
+00:00:05.889528 Gst: 80000007/0000  00000000 00000000 00000000 00000100
+00:00:05.889529 Hst:                00000000 00000000 00000000 00000100
+00:00:05.889529 Gst: 80000008/0000  00003027 00000000 00000000 00000000
+00:00:05.889530 Hst:                00003027 00000000 00000000 00000000
+00:00:05.889531 Ext Name:                        
+00:00:05.889531 Ext Supports:                    0x80000000-0x80000008
+00:00:05.889532 Family:                          0  	Extended: 0 	Effective: 0
+00:00:05.889532 Model:                           0  	Extended: 0 	Effective: 0
+00:00:05.889533 Stepping:                        0
+00:00:05.889533 Brand ID:                        0x000
+00:00:05.889534 Ext Features
+00:00:05.889534   Mnemonic - Description                                  = guest (host)
+00:00:05.889534   FPU - x87 FPU on Chip                                   = 0 (0)
+00:00:05.889535   VME - Virtual 8086 Mode Enhancements                    = 0 (0)
+00:00:05.889536   DE - Debugging extensions                               = 0 (0)
+00:00:05.889537   PSE - Page Size Extension                               = 0 (0)
+00:00:05.889538   TSC - Time Stamp Counter                                = 0 (0)
+00:00:05.889538   MSR - K86 Model Specific Registers                      = 0 (0)
+00:00:05.889539   PAE - Physical Address Extension                        = 0 (0)
+00:00:05.889540   MCE - Machine Check Exception                           = 0 (0)
+00:00:05.889540   CX8 - CMPXCHG8B instruction                             = 0 (0)
+00:00:05.889541   APIC - APIC On-Chip                                     = 0 (0)
+00:00:05.889542   SEP - SYSCALL/SYSRET                                    = 1 (1)
+00:00:05.889543   MTRR - Memory Type Range Registers                      = 0 (0)
+00:00:05.889544   PGE - PTE Global Bit                                    = 0 (0)
+00:00:05.889544   MCA - Machine Check Architecture                        = 0 (0)
+00:00:05.889545   CMOV - Conditional Move instructions                    = 0 (0)
+00:00:05.889546   PAT - Page Attribute Table                              = 0 (0)
+00:00:05.889547   PSE-36 - 36-bit Page Size Extension                     = 0 (0)
+00:00:05.889547   NX - No-Execute/Execute-Disable                         = 1 (1)
+00:00:05.889548   AXMMX - AMD Extensions to MMX instructions              = 0 (0)
+00:00:05.889549   MMX - Intel MMX Technology                              = 0 (0)
+00:00:05.889550   FXSR - FXSAVE and FXRSTOR Instructions                  = 0 (0)
+00:00:05.889550   FFXSR - AMD fast FXSAVE and FXRSTOR instructions        = 0 (0)
+00:00:05.889551   Page1GB - 1 GB large page                               = 0 (1)
+00:00:05.889552   RDTSCP - RDTSCP instruction                             = 1 (1)
+00:00:05.889552   LM - AMD64 Long Mode                                    = 1 (1)
+00:00:05.889553   3DNOWEXT - AMD Extensions to 3DNow                      = 0 (0)
+00:00:05.889554   3DNOW - AMD 3DNow                                       = 0 (0)
+00:00:05.889555   LahfSahf - LAHF/SAHF support in 64-bit mode             = 1 (1)
+00:00:05.889556   CmpLegacy - Core multi-processing legacy mode           = 0 (0)
+00:00:05.889556   SVM - AMD Secure Virtual Machine extensions             = 0 (0)
+00:00:05.889557   EXTAPIC - AMD Extended APIC registers                   = 0 (0)
+00:00:05.889558   CR8L - AMD LOCK MOV CR0 means MOV CR8                   = 0 (0)
+00:00:05.889558   ABM - AMD Advanced Bit Manipulation                     = 1 (1)
+00:00:05.889559   SSE4A - SSE4A instructions                              = 0 (0)
+00:00:05.889560   MISALIGNSSE - AMD Misaligned SSE mode                   = 0 (0)
+00:00:05.889561   3DNOWPRF - AMD PREFETCH and PREFETCHW instructions      = 1 (1)
+00:00:05.889561   OSVW - AMD OS Visible Workaround                        = 0 (0)
+00:00:05.889562   IBS - Instruct Based Sampling                           = 0 (0)
+00:00:05.889563   XOP - Extended Operation support                        = 0 (0)
+00:00:05.889563   SKINIT - SKINIT, STGI, and DEV support                  = 0 (0)
+00:00:05.889564   WDT - AMD Watchdog Timer support                        = 0 (0)
+00:00:05.889565   LWP - Lightweight Profiling support                     = 0 (0)
+00:00:05.889565   FMA4 - Four operand FMA instruction support             = 0 (0)
+00:00:05.889566   TCE - Translation Cache Extension support               = 0 (0)
+00:00:05.889567   NodeId - NodeId in MSR C001_100C                        = 0 (0)
+00:00:05.889567   TBM - Trailing Bit Manipulation instructions            = 0 (0)
+00:00:05.889568   TOPOEXT - Topology Extensions                           = 0 (0)
+00:00:05.889569   PRFEXTCORE - Performance Counter Extensions support     = 0 (0)
+00:00:05.889569   PRFEXTNB - NB Performance Counter Extensions support    = 0 (0)
+00:00:05.889570   DATABPEXT - Data-access Breakpoint Extension            = 0 (0)
+00:00:05.889571   PERFTSC - Performance Time Stamp Counter                = 0 (0)
+00:00:05.889571   PCX_L2I - L2I/L3 Performance Counter Extensions         = 0 (0)
+00:00:05.889572   MONITORX - MWAITX and MONITORX instructions             = 0 (0)
+00:00:05.889574   AddrMaskExt - BP Addressing masking extended to bit 31  = 0 (0)
+00:00:05.889576 Full Name:                       "Intel(R) Xeon(R) CPU E3-1225 v6 @ 3.30GHz"
+00:00:05.889577 TLB 2/4M Instr/Uni:              res0     0 entries
+00:00:05.889577 TLB 2/4M Data:                   res0     0 entries
+00:00:05.889578 TLB 4K Instr/Uni:                res0     0 entries
+00:00:05.889578 TLB 4K Data:                     res0     0 entries
+00:00:05.889579 L1 Instr Cache Line Size:        0 bytes
+00:00:05.889579 L1 Instr Cache Lines Per Tag:    0
+00:00:05.889579 L1 Instr Cache Associativity:    res0  
+00:00:05.889579 L1 Instr Cache Size:             0 KB
+00:00:05.889580 L1 Data Cache Line Size:         0 bytes
+00:00:05.889580 L1 Data Cache Lines Per Tag:     0
+00:00:05.889580 L1 Data Cache Associativity:     res0  
+00:00:05.889581 L1 Data Cache Size:              0 KB
+00:00:05.889581 L2 TLB 2/4M Instr/Uni:           off       0 entries
+00:00:05.889582 L2 TLB 2/4M Data:                off       0 entries
+00:00:05.889582 L2 TLB 4K Instr/Uni:             off       0 entries
+00:00:05.889582 L2 TLB 4K Data:                  off       0 entries
+00:00:05.889583 L2 Cache Line Size:              0 bytes
+00:00:05.889583 L2 Cache Lines Per Tag:          0
+00:00:05.889583 L2 Cache Associativity:          off   
+00:00:05.889583 L2 Cache Size:                   0 KB
+00:00:05.889584   TS - Temperature Sensor                                 = 0 (0)
+00:00:05.889585   FID - Frequency ID control                              = 0 (0)
+00:00:05.889586   VID - Voltage ID control                                = 0 (0)
+00:00:05.889587   TTP - Thermal Trip                                      = 0 (0)
+00:00:05.889588   TM - Hardware Thermal Control (HTC)                     = 0 (0)
+00:00:05.889588   100MHzSteps - 100 MHz Multiplier control                = 0 (0)
+00:00:05.889589   HwPstate - Hardware P-state control                     = 0 (0)
+00:00:05.889590   TscInvariant - Invariant Time Stamp Counter             = 1 (1)
+00:00:05.889590   CPB - Core Performance Boost                            = 0 (0)
+00:00:05.889591   EffFreqRO - Read-only Effective Frequency Interface     = 0 (0)
+00:00:05.889592   ProcFdbkIf - Processor Feedback Interface               = 0 (0)
+00:00:05.889592   ProcPwrRep - Core power reporting interface support     = 0 (0)
+00:00:05.889593   ConnectedStandby - Connected Standby                    = 0 (0)
+00:00:05.889594   RAPL - Running average power limit                      = 0 (0)
+00:00:05.889595 Physical Address Width:          39 bits
+00:00:05.889595 Virtual Address Width:           48 bits
+00:00:05.889595 Guest Physical Address Width:    0 bits
+00:00:05.889596 Physical Core Count:             1
+00:00:05.889597 
+00:00:05.889597 ******************** End of CPUID dump **********************
+00:00:05.889597 *********************** VT-x features ***********************
+00:00:05.889600 Nested hardware virtualization - VMX features
+00:00:05.889600   Mnemonic - Description                                  = guest (host)
+00:00:05.889600   VMX - Virtual-Machine Extensions                        = 0 (1)
+00:00:05.889601   InsOutInfo - INS/OUTS instruction info.                 = 0 (1)
+00:00:05.889601   ExtIntExit - External interrupt exiting                 = 0 (1)
+00:00:05.889601   NmiExit - NMI exiting                                   = 0 (1)
+00:00:05.889602   VirtNmi - Virtual NMIs                                  = 0 (1)
+00:00:05.889602   PreemptTimer - VMX preemption timer                     = 0 (1)
+00:00:05.889602   PostedInt - Posted interrupts                           = 0 (0)
+00:00:05.889603   IntWindowExit - Interrupt-window exiting                = 0 (1)
+00:00:05.889603   TscOffsetting - TSC offsetting                          = 0 (1)
+00:00:05.889604   HltExit - HLT exiting                                   = 0 (1)
+00:00:05.889604   InvlpgExit - INVLPG exiting                             = 0 (1)
+00:00:05.889604   MwaitExit - MWAIT exiting                               = 0 (1)
+00:00:05.889605   RdpmcExit - RDPMC exiting                               = 0 (1)
+00:00:05.889606   RdtscExit - RDTSC exiting                               = 0 (1)
+00:00:05.889607   Cr3LoadExit - CR3-load exiting                          = 0 (1)
+00:00:05.889607   Cr3StoreExit - CR3-store exiting                        = 0 (1)
+00:00:05.889607   TertiaryExecCtls - Activate tertiary controls           = 0 (0)
+00:00:05.889608   Cr8LoadExit  - CR8-load exiting                         = 0 (1)
+00:00:05.889608   Cr8StoreExit - CR8-store exiting                        = 0 (1)
+00:00:05.889609   UseTprShadow - Use TPR shadow                           = 0 (1)
+00:00:05.889609   NmiWindowExit - NMI-window exiting                      = 0 (1)
+00:00:05.889609   MovDRxExit - Mov-DR exiting                             = 0 (1)
+00:00:05.889610   UncondIoExit - Unconditional I/O exiting                = 0 (1)
+00:00:05.889610   UseIoBitmaps - Use I/O bitmaps                          = 0 (1)
+00:00:05.889610   MonitorTrapFlag - Monitor Trap Flag                     = 0 (1)
+00:00:05.889611   UseMsrBitmaps - MSR bitmaps                             = 0 (1)
+00:00:05.889611   MonitorExit - MONITOR exiting                           = 0 (1)
+00:00:05.889611   PauseExit - PAUSE exiting                               = 0 (1)
+00:00:05.889612   SecondaryExecCtl - Activate secondary controls          = 0 (1)
+00:00:05.889612   VirtApic - Virtualize-APIC accesses                     = 0 (1)
+00:00:05.889613   Ept - Extended Page Tables                              = 0 (1)
+00:00:05.889613   DescTableExit - Descriptor-table exiting                = 0 (1)
+00:00:05.889613   Rdtscp - Enable RDTSCP                                  = 0 (1)
+00:00:05.889614   VirtX2ApicMode - Virtualize-x2APIC mode                 = 0 (1)
+00:00:05.889614   Vpid - Enable VPID                                      = 0 (1)
+00:00:05.889614   WbinvdExit - WBINVD exiting                             = 0 (1)
+00:00:05.889615   UnrestrictedGuest - Unrestricted guest                  = 0 (1)
+00:00:05.889615   ApicRegVirt - APIC-register virtualization              = 0 (0)
+00:00:05.889617   VirtIntDelivery - Virtual-interrupt delivery            = 0 (0)
+00:00:05.889617   PauseLoopExit - PAUSE-loop exiting                      = 0 (1)
+00:00:05.889618   RdrandExit - RDRAND exiting                             = 0 (1)
+00:00:05.889618   Invpcid - Enable INVPCID                                = 0 (1)
+00:00:05.889618   VmFuncs - Enable VM Functions                           = 0 (1)
+00:00:05.889619   VmcsShadowing - VMCS shadowing                          = 0 (1)
+00:00:05.889619   RdseedExiting - RDSEED exiting                          = 0 (1)
+00:00:05.889620   PML - Page-Modification Log (PML)                       = 0 (1)
+00:00:05.889620   EptVe - EPT violations can cause #VE                    = 0 (1)
+00:00:05.889620   ConcealVmxFromPt - Conceal VMX from Processor Trace     = 0 (1)
+00:00:05.889621   XsavesXRstors - Enable XSAVES/XRSTORS                   = 0 (1)
+00:00:05.889621   ModeBasedExecuteEpt - Mode-based execute permissions    = 0 (1)
+00:00:05.889622   SppEpt - Sub-page page write permissions for EPT        = 0 (0)
+00:00:05.889622   PtEpt - Processor Trace address' translatable by EPT    = 0 (0)
+00:00:05.889622   UseTscScaling - Use TSC scaling                         = 0 (0)
+00:00:05.889623   UserWaitPause - Enable TPAUSE, UMONITOR and UMWAIT      = 0 (0)
+00:00:05.889623   EnclvExit - ENCLV exiting                               = 0 (0)
+00:00:05.889623   LoadIwKeyExit - LOADIWKEY exiting                       = 0 (0)
+00:00:05.889624   EntryLoadDebugCtls - Load debug controls on VM-entry    = 0 (1)
+00:00:05.889624   Ia32eModeGuest - IA-32e mode guest                      = 0 (1)
+00:00:05.889624   EntryLoadEferMsr - Load IA32_EFER MSR on VM-entry       = 0 (1)
+00:00:05.889625   EntryLoadPatMsr - Load IA32_PAT MSR on VM-entry         = 0 (1)
+00:00:05.889625   ExitSaveDebugCtls - Save debug controls on VM-exit      = 0 (1)
+00:00:05.889626   HostAddrSpaceSize - Host address-space size             = 0 (1)
+00:00:05.889626   ExitAckExtInt - Acknowledge interrupt on VM-exit        = 0 (1)
+00:00:05.889626   ExitSavePatMsr - Save IA32_PAT MSR on VM-exit           = 0 (1)
+00:00:05.889627   ExitLoadPatMsr - Load IA32_PAT MSR on VM-exit           = 0 (1)
+00:00:05.889627   ExitSaveEferMsr - Save IA32_EFER MSR on VM-exit         = 0 (1)
+00:00:05.889627   ExitLoadEferMsr - Load IA32_EFER MSR on VM-exit         = 0 (1)
+00:00:05.889628   SavePreemptTimer - Save VMX-preemption timer            = 0 (1)
+00:00:05.889628   SecondaryExitCtls - Secondary VM-exit controls          = 0 (0)
+00:00:05.889629   ExitSaveEferLma - Save IA32_EFER.LMA on VM-exit         = 0 (1)
+00:00:05.889629   IntelPt - Intel PT (Processor Trace) in VMX operation   = 0 (1)
+00:00:05.889629   VmwriteAll - VMWRITE to any supported VMCS field        = 0 (1)
+00:00:05.889630   EntryInjectSoftInt - Inject softint. with 0-len instr.  = 0 (1)
+00:00:05.889630 
+00:00:05.889630 ******************* End of VT-x features ********************
+00:00:05.889686 VMEmt: Halt method global1 (5)
+00:00:05.889778 VMEmt: HaltedGlobal1 config: cNsSpinBlockThresholdCfg=50000
+00:00:05.889854 Changing the VM state from 'CREATING' to 'CREATED'
+00:00:05.891076 Changing the VM state from 'CREATED' to 'POWERING_ON'
+00:00:05.891205 AIOMgr: Endpoints without assigned bandwidth groups:
+00:00:05.891212 AIOMgr:     E:\IUT\SAE204\VM\PC1SAE204WIN10\Snapshots\{93747604-fe93-4dcd-9edf-00935d2d8179}.vdi
+00:00:05.891216 AIOMgr:     U:\VM\RT\hoarauju\win10_lts\PC1_win10.vdi
+00:00:05.891647 Changing the VM state from 'POWERING_ON' to 'RUNNING'
+00:00:05.891671 Console: Machine state changed to 'Running'
+00:00:05.895329 VMMDev: Guest Log: BIOS: VirtualBox 7.0.14
+00:00:05.895393 PCI: Setting up resources and interrupts
+00:00:05.896202 GUI: UIMachineViewNormal::resendSizeHint: Restoring guest size-hint for screen 0 to 1204x898
+00:00:05.896404 GUI: HID LEDs sync is enabled
+00:00:05.896734 PIT: mode=2 count=0x10000 (65536) - 18.20 Hz (ch=0)
+00:00:05.904118 GUI: UIMachineLogicNormal::sltCheckForRequestedVisualStateType: Requested-state=1, Machine-state=6
+00:00:05.910891 ERROR [COM]: aRC=VBOX_E_VM_ERROR (0x80bb0003) aIID={4680b2de-8690-11e9-b83d-5719e53cf1de} aComponent={DisplayWrap} aText={Could not take a screenshot (VERR_NOT_SUPPORTED)}, preserve=false aResultDetail=-37
+00:00:05.924754 ERROR [COM]: aRC=VBOX_E_VM_ERROR (0x80bb0003) aIID={4680b2de-8690-11e9-b83d-5719e53cf1de} aComponent={DisplayWrap} aText={Could not take a screenshot (VERR_NOT_SUPPORTED)}, preserve=false aResultDetail=-37
+00:00:05.924798 Display::i_handleDisplayResize: uScreenId=0 pvVRAM=0000000000000000 w=720 h=400 bpp=0 cbLine=0x0 flags=0x0 origin=0,0
+00:00:05.925302 VMMDev: Guest Log: CPUID EDX: 0x178bfbff
+00:00:05.926005 VMMDev: Guest Log: BIOS: No PCI IDE controller, not probing IDE
+00:00:05.926394 AHCI#0: Reset the HBA
+00:00:05.926412 VD#0: Cancelling all active requests
+00:00:05.926445 AHCI#0: Port 0 reset
+00:00:05.926516 VD#0: Cancelling all active requests
+00:00:05.927338 VMMDev: Guest Log: BIOS: AHCI 0-P#0: PCHS=16383/16/63 LCHS=1024/255/63 0x0000000006400000 sectors
+00:00:05.927387 AHCI#0: Port 1 reset
+00:00:05.928968 PIT: mode=2 count=0x48d3 (18643) - 64.00 Hz (ch=0)
+00:00:05.961184 Display::i_handleDisplayResize: uScreenId=0 pvVRAM=0000021ad2dd0000 w=640 h=480 bpp=32 cbLine=0xA00 flags=0x0 origin=0,0
+00:00:07.741905 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:08.412488 PIT: mode=2 count=0x10000 (65536) - 18.20 Hz (ch=0)
+00:00:08.412753 VMMDev: Guest Log: BIOS: Boot : bseqnr=1, bootseq=0231
+00:00:08.412972 VMMDev: Guest Log: BIOS: Boot from Floppy 0 failed
+00:00:08.413301 VMMDev: Guest Log: BIOS: Boot : bseqnr=2, bootseq=0023
+00:00:08.413970 VMMDev: Guest Log: BIOS: CDROM boot failure code : 0003
+00:00:08.414195 VMMDev: Guest Log: BIOS: Boot from CD-ROM failed
+00:00:08.414562 VMMDev: Guest Log: BIOS: Boot : bseqnr=3, bootseq=0002
+00:00:08.415302 VMMDev: Guest Log: BIOS: Booting from Hard Disk...
+00:00:08.468007 Display::i_handleDisplayResize: uScreenId=0 pvVRAM=0000000000000000 w=720 h=400 bpp=0 cbLine=0x0 flags=0x0 origin=0,0
+00:00:08.908033 Display::i_handleDisplayResize: uScreenId=0 pvVRAM=0000021ad2dd0000 w=1024 h=768 bpp=24 cbLine=0xC00 flags=0x0 origin=0,0
+00:00:09.370776 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:11.676172 GIM: HyperV: Guest OS reported ID 0x1040a0000271b
+00:00:11.676190 GIM: HyperV: Open-source=false Vendor=0x1 OS=0x4 (Windows NT or derivative) Major=10 Minor=0 ServicePack=0 Build=10011
+00:00:11.676282 GIM: HyperV: Enabled hypercall page at 0x000000000020e000
+00:00:11.676662 GIM: HyperV: Queried extended hypercall capabilities 0x1 at 0x0000000000007000
+00:00:11.676751 GIM: HyperV: Enabled TSC page at 0x000000000000c000 - u64TscScale=0xc5dfd000000000 u64TscKHz=0x328982 (3 312 002) Seq=1
+00:00:11.676817 TM: Switching TSC mode from 'VirtTSCEmulated' to 'RealTSCOffset'
+00:00:11.676923 GIM0: HyperV: Enabled APIC-assist page at 0x000000000000d000
+00:00:11.806901 RTC: period=0x10 (16) 2048 Hz
+00:00:12.012041 RTC: period=0x10 (16) 2048 Hz
+00:00:12.034158 GIM1: HyperV: Enabled APIC-assist page at 0x000000003ffff000
+00:00:12.034577 RTC: period=0x10 (16) 2048 Hz
+00:00:12.050685 RTC: period=0x10 (16) 2048 Hz
+00:00:12.086665 RTC: period=0x10 (16) 2048 Hz
+00:00:12.094227 RTC: period=0x10 (16) 2048 Hz
+00:00:12.140705 RTC: period=0x10 (16) 2048 Hz
+00:00:12.153389 RTC: period=0x10 (16) 2048 Hz
+00:00:12.169427 RTC: period=0x10 (16) 2048 Hz
+00:00:12.184950 RTC: period=0x10 (16) 2048 Hz
+00:00:12.200842 RTC: period=0x10 (16) 2048 Hz
+00:00:12.216196 RTC: period=0x10 (16) 2048 Hz
+00:00:12.232002 RTC: period=0x10 (16) 2048 Hz
+00:00:12.247407 RTC: period=0x10 (16) 2048 Hz
+00:00:12.263634 RTC: period=0x10 (16) 2048 Hz
+00:00:12.278902 RTC: period=0x10 (16) 2048 Hz
+00:00:12.279795 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:12.294212 RTC: period=0x10 (16) 2048 Hz
+00:00:12.310628 RTC: period=0x10 (16) 2048 Hz
+00:00:12.325502 RTC: period=0x10 (16) 2048 Hz
+00:00:12.341438 RTC: period=0x10 (16) 2048 Hz
+00:00:12.357073 RTC: period=0x10 (16) 2048 Hz
+00:00:12.372524 RTC: period=0x10 (16) 2048 Hz
+00:00:12.388822 RTC: period=0x10 (16) 2048 Hz
+00:00:12.404242 RTC: period=0x10 (16) 2048 Hz
+00:00:12.420130 RTC: period=0x10 (16) 2048 Hz
+00:00:12.434909 RTC: period=0x10 (16) 2048 Hz
+00:00:12.454791 RTC: period=0x10 (16) 2048 Hz
+00:00:12.467245 RTC: period=0x10 (16) 2048 Hz
+00:00:12.480806 RTC: period=0x10 (16) 2048 Hz
+00:00:12.481372 RTC: period=0x10 (16) 2048 Hz
+00:00:12.505309 RTC: period=0x10 (16) 2048 Hz
+00:00:12.516097 RTC: period=0x10 (16) 2048 Hz
+00:00:12.537584 RTC: period=0x10 (16) 2048 Hz
+00:00:12.540893 RTC: period=0x10 (16) 2048 Hz
+00:00:12.541284 RTC: period=0x10 (16) 2048 Hz
+00:00:12.542001 AHCI#0: Reset the HBA
+00:00:12.542016 VD#0: Cancelling all active requests
+00:00:12.543151 RTC: period=0x10 (16) 2048 Hz
+00:00:12.555615 VMMDev: Guest Log: VBoxGuest: Windows version 10.0, build 17763
+00:00:12.558852 VMMDev: Guest Additions information report: Version 7.0.14 r161095 '7.0.14'
+00:00:12.558885 VMMDev: Guest Additions information report: Interface = 0x00010004 osType = 0x0003B100 (Windows 10, 64-bit)
+00:00:12.559066 VMMDev: Guest Additions capability report: (0x0 -> 0x0) seamless: no, hostWindowMapping: no, graphics: no
+00:00:12.559163 VMMDev: vmmDevReqHandler_HeartbeatConfigure: No change (fHeartbeatActive=false)
+00:00:12.559181 VMMDev: Heartbeat flatline timer set to trigger after 4 000 000 000 ns
+00:00:12.559417 RTC: period=0x10 (16) 2048 Hz
+00:00:12.559947 VMMDev: Guest Additions capability report: (0x0 -> 0x0) seamless: no, hostWindowMapping: no, graphics: no
+00:00:12.567576 GUI: UISession::sltAdditionsChange: GA state really changed, notifying listeners
+00:00:12.567597 GUI: UIMachineViewNormal::adjustGuestScreenSize: Adjust guest-screen size if necessary
+00:00:12.567606 GUI: UISession::sltAdditionsChange: GA state change event came, notifying listeners
+00:00:12.567610 GUI: UIMachineLogicNormal::sltCheckForRequestedVisualStateType: Requested-state=1, Machine-state=6
+00:00:12.567656 GUI: UISession::sltAdditionsChange: GA state change event came, notifying listeners
+00:00:12.567660 GUI: UIMachineLogicNormal::sltCheckForRequestedVisualStateType: Requested-state=1, Machine-state=6
+00:00:12.567683 GUI: UISession::sltAdditionsChange: GA state change event came, notifying listeners
+00:00:12.567686 GUI: UIMachineLogicNormal::sltCheckForRequestedVisualStateType: Requested-state=1, Machine-state=6
+00:00:12.567693 GUI: UISession::sltAdditionsChange: GA state change event came, notifying listeners
+00:00:12.567696 GUI: UIMachineLogicNormal::sltCheckForRequestedVisualStateType: Requested-state=1, Machine-state=6
+00:00:12.575959 RTC: period=0x10 (16) 2048 Hz
+00:00:12.603372 RTC: period=0x10 (16) 2048 Hz
+00:00:12.605334 RTC: period=0x10 (16) 2048 Hz
+00:00:12.605475 RTC: period=0x10 (16) 2048 Hz
+00:00:12.605603 RTC: period=0x10 (16) 2048 Hz
+00:00:12.635745 RTC: period=0x10 (16) 2048 Hz
+00:00:12.635882 RTC: period=0x10 (16) 2048 Hz
+00:00:12.636639 RTC: period=0x10 (16) 2048 Hz
+00:00:12.636800 RTC: period=0x10 (16) 2048 Hz
+00:00:12.663377 RTC: period=0x10 (16) 2048 Hz
+00:00:12.670191 RTC: period=0x10 (16) 2048 Hz
+00:00:12.695772 RTC: period=0x10 (16) 2048 Hz
+00:00:12.701604 RTC: period=0x10 (16) 2048 Hz
+00:00:12.726848 RTC: period=0x10 (16) 2048 Hz
+00:00:12.729783 RTC: period=0x10 (16) 2048 Hz
+00:00:12.730671 RTC: period=0x10 (16) 2048 Hz
+00:00:12.758930 RTC: period=0x10 (16) 2048 Hz
+00:00:12.762844 RTC: period=0x10 (16) 2048 Hz
+00:00:12.788285 RTC: period=0x10 (16) 2048 Hz
+00:00:12.794160 RTC: period=0x10 (16) 2048 Hz
+00:00:12.820599 RTC: period=0x10 (16) 2048 Hz
+00:00:12.826538 RTC: period=0x10 (16) 2048 Hz
+00:00:12.852132 RTC: period=0x10 (16) 2048 Hz
+00:00:12.857397 RTC: period=0x10 (16) 2048 Hz
+00:00:12.885891 RTC: period=0x10 (16) 2048 Hz
+00:00:12.886035 RTC: period=0x10 (16) 2048 Hz
+00:00:12.886327 RTC: period=0x10 (16) 2048 Hz
+00:00:13.071602 AIOMgr: Async flushes not supported
+00:00:13.941714 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:14.265043 VMMDev: Guest Log: VBoxSF: g_fHostFeatures=0x8000000f g_fSfFeatures=0x1 g_uSfLastFunction=29
+00:00:14.667490 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:15.042553 VMMDev: Guest Log: VBoxMouse::DriverEntry: DriverEntry:
+00:00:15.617022 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:23.110456 VMMDev: Guest Log: VBoxMP::DriverEntry: VBox WDDM Driver for Windows 8+ version 7.0.14r161095 rel, 64 bit; Built Jan 15 2024 15:05:24
+00:00:23.110606 VMMDev: Guest Log: VBoxMP::DriverEntry: OsVersion(10, 0, 17763)
+00:00:23.110707 VMMDev: Guest Log: VBoxMP::DriverEntry: WDDM: VGA configuration version 1
+00:00:23.110824 VMMDev: Guest Log: VBoxMP::DriverEntry: WDDM: VGA configuration: 3D 0, hardware type 1, VGPU10 1
+00:00:23.110896 VMMDev: Guest Log: VBoxMP::DriverEntry: WDDM: 3D is not supported, hardware type 1
+00:00:23.110943 VMMDev: Guest Log: VBoxMP::DriverEntry: 3D is NOT supported by the host, falling back to display-only mode..
+00:00:30.202642 HDA: Codec reset
+00:00:30.202661 HDA: Reset
+00:00:30.231100 HDA: Codec reset
+00:00:30.231127 HDA: Reset
+00:00:30.266474 xHCI: Hardware reset
+00:00:30.276790 xHCI: Root hub-attached device reset completed with VINF_SUCCESS
+00:00:30.296074 xHCI: USB Operational
+00:00:30.332251 HDA: Codec reset
+00:00:33.640064 VMMDev: Guest Log: VBoxMP::vboxWddmPickResources: found the VBE card
+00:00:33.640150 VMMDev: Guest Log: VBoxMP::DxgkDdiStartDevice: Handling complex topologies enabled
+00:00:33.641605 VMMDev: Guest Log: VBoxMP::DxgkDdiStartDevice: using HGSMI
+00:00:33.641879 GUI: UIFrameBufferPrivate::IsVideoModeSupported: Mode: BPP=32, Size=1280x960 is NOT supported
+00:00:33.641976 VMMDev: Guest Log: VBoxMP::vboxWddmVModesAdd: WARNING! :resolution 1280x960 not accepted by the frontend
+00:00:33.642004 GUI: UIFrameBufferPrivate::IsVideoModeSupported: Mode: BPP=32, Size=1280x1024 is NOT supported
+00:00:33.642131 VMMDev: Guest Log: VBoxMP::vboxWddmVModesAdd: WARNING! :resolution 1280x1024 not accepted by the frontend
+00:00:33.642251 GUI: UIFrameBufferPrivate::IsVideoModeSupported: Mode: BPP=32, Size=1400x1050 is NOT supported
+00:00:33.642370 VMMDev: Guest Log: VBoxMP::vboxWddmVModesAdd: WARNING! :resolution 1400x1050 not accepted by the frontend
+00:00:33.642433 GUI: UIFrameBufferPrivate::IsVideoModeSupported: Mode: BPP=32, Size=1600x1200 is NOT supported
+00:00:33.642712 VMMDev: Guest Log: VBoxMP::vboxWddmVModesAdd: WARNING! :resolution 1600x1200 not accepted by the frontend
+00:00:33.642752 GUI: UIFrameBufferPrivate::IsVideoModeSupported: Mode: BPP=32, Size=1920x1440 is NOT supported
+00:00:33.642845 VMMDev: Guest Log: VBoxMP::vboxWddmVModesAdd: WARNING! :resolution 1920x1440 not accepted by the frontend
+00:00:33.643190 VMMDev: Guest Log: VBoxMP::DxgkDdiStartDevice: WDDM: VRAM 0xe0000000/0x8000000, FIFO 0xf0000000/0x200000, IO 0xd000/0x10
+00:00:33.643351 Enabling different vbva mode
+00:00:33.643564 Enabling different vbva mode
+00:00:33.692838 Display::i_handleDisplayResize: uScreenId=0 pvVRAM=0000021ad2dd0000 w=1204 h=898 bpp=32 cbLine=0x12D0 flags=0x1 origin=0,0
+00:00:34.033942 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:34.569384 VMMDev: Guest Log: 07:45:30.029572 main     VBoxService 7.0.14 r161095 (verbosity: 0) win.amd64 (Jan 15 2024 15:05:22) release log
+00:00:34.569412 VMMDev: Guest Log: 07:45:30.029572 main     Log opened 2025-02-04T07:45:30.029572000Z
+00:00:34.569444 VMMDev: Guest Log: 07:45:30.029572 main     OS Product: Windows 10
+00:00:34.569481 VMMDev: Guest Log: 07:45:30.029572 main     OS Release: 10.0.17763
+00:00:34.569506 VMMDev: Guest Log: 07:45:30.029572 main     OS Service Pack: 
+00:00:34.569529 VMMDev: Guest Log: 07:45:30.029572 main     Executable: C:\Windows\System32\VBoxService.exe
+00:00:34.569535 VMMDev: Guest Log: 07:45:30.029572 main     Process ID: 1532
+00:00:34.569539 VMMDev: Guest Log: 07:45:30.029572 main     Package type: WINDOWS_64BITS_GENERIC
+00:00:34.571351 VMMDev: Guest Log: 07:45:30.029572 main     7.0.14 r161095 started. Verbose level = 0
+00:00:34.573320 GUI: UISession::sltAdditionsChange: GA state change event came, notifying listeners
+00:00:34.573363 GUI: UIMachineLogicNormal::sltCheckForRequestedVisualStateType: Requested-state=1, Machine-state=6
+00:00:34.573450 VMMDev: Guest Log: 07:45:30.029572          vbglR3GuestCtrlDetectPeekGetCancelSupport: Supported (#1)
+00:00:34.573614 Guest Control: GUEST_MSG_REPORT_FEATURES: 0xf, 0x8000000000000000
+00:00:34.573889 VMMDev: Guest Log: 07:45:30.029572          vgsvcTimeSyncInit: Initially 156250 (100ns) units per 156250 (100 ns) units interval, disabled=1
+00:00:34.621641 GUI: UISession::sltAdditionsChange: GA state really changed, notifying listeners
+00:00:34.621670 GUI: UIMachineViewNormal::adjustGuestScreenSize: Adjust guest-screen size if necessary
+00:00:34.621683 GUI: UISession::sltAdditionsChange: GA state change event came, notifying listeners
+00:00:34.621688 GUI: UIMachineLogicNormal::sltCheckForRequestedVisualStateType: Requested-state=1, Machine-state=6
+00:01:00.562064 VMMDev: Guest Log: Windows version 10.0 build 17763 (uNtVersion=0xa0000000004563)
+00:01:00.562402 GUI: UISession::sltAdditionsChange: GA state change event came, notifying listeners
+00:01:00.562424 GUI: UIMachineLogicNormal::sltCheckForRequestedVisualStateType: Requested-state=1, Machine-state=6
+00:01:00.568898 VMMDev: Guest Log: Starting services ...
+00:01:00.568951 VMMDev: Guest Log: Starting service 'display' ...
+00:01:00.571338 VMMDev: Guest Log: Service 'display' started
+00:01:00.571393 VMMDev: Guest Log: Starting service 'clipboard' ...
+00:01:00.571499 VMMDev: Guest Log: Shared Clipboard: New Clipboard API enabled
+00:01:00.571829 Shared Clipboard: New Clipboard API enabled
+00:01:01.604539 Failed to open clipboard, rc=VERR_ACCESS_DENIED (0x5)
+00:01:01.605279 VMMDev: Guest Log: Shared Clipboard: Unabled to connect to host service, rc=VERR_ACCESS_DENIED
+00:01:01.605381 VMMDev: Guest Log: Shared Clipboard: Unable to initialize, rc=VERR_ACCESS_DENIED
+00:01:01.605469 VMMDev: Guest Log: Failed to initialize service 'clipboard', rc=VERR_ACCESS_DENIED
+00:01:01.605526 VMMDev: Guest Log: Starting service 'seamless' ...
+00:01:01.605657 VMMDev: Guest Additions capability report: (0x0 -> 0x1) seamless: yes, hostWindowMapping: no, graphics: no
+00:01:01.605932 VMMDev: Guest Log: Service 'seamless' started
+00:01:01.605983 VMMDev: Guest Log: Starting service 'VRDP' ...
+00:01:01.606152 VMMDev: Guest Log: Service 'VRDP' started
+00:01:01.606182 VMMDev: Guest Log: Starting service 'IPC' ...
+00:01:01.606916 VMMDev: Guest Log: VBoxIPCInit: Local IPC server now running at "\\.\pipe\VBoxTrayIPC-user"
+00:01:01.607062 VMMDev: Guest Log: Service 'IPC' started
+00:01:01.607098 VMMDev: Guest Log: Starting service 'LA' ...
+00:01:01.607149 VMMDev: Guest Log: LA: RegQueryValueExW: failed [SOFTWARE\Oracle\VirtualBox Guest Additions/VBoxTrayLog]
+00:01:01.607193 VMMDev: Guest Log: LA: RegQueryValueExW: failed [SOFTWARE\Oracle\VirtualBox Guest Additions/VBoxTrayLA]
+00:01:01.607223 VMMDev: Guest Log: LA: DetachOnDisconnect=true
+00:01:01.607695 VMMDev: Guest Log: Service 'LA' started
+00:01:01.607729 VMMDev: Guest Log: Starting service 'draganddrop' ...
+00:01:01.610981 GUI: UISession::sltAdditionsChange: GA state really changed, notifying listeners
+00:01:01.611008 GUI: UIMachineViewNormal::adjustGuestScreenSize: Adjust guest-screen size if necessary
+00:01:01.611022 GUI: UISession::sltAdditionsChange: GA state change event came, notifying listeners
+00:01:01.611027 GUI: UIMachineLogicNormal::sltCheckForRequestedVisualStateType: Requested-state=1, Machine-state=6
+00:01:01.615440 VMMDev: Guest Log: DnD: Drag and drop service successfully started
+00:01:01.615670 VMMDev: Guest Log: Service 'draganddrop' started
+00:01:01.615705 VMMDev: Guest Log: Services started, but some with errors
+00:01:01.616119 DnD: Feature is disabled, ignoring request from guest
+00:01:06.610134 VMMDev: Guest Additions capability report: (0x1 -> 0x0) seamless: no, hostWindowMapping: no, graphics: no
+00:01:06.615787 GUI: UISession::sltAdditionsChange: GA state really changed, notifying listeners
+00:01:06.615835 GUI: UIMachineViewNormal::adjustGuestScreenSize: Adjust guest-screen size if necessary
+00:01:06.615863 GUI: UISession::sltAdditionsChange: GA state change event came, notifying listeners
+00:01:06.615878 GUI: UIMachineLogicNormal::sltCheckForRequestedVisualStateType: Requested-state=1, Machine-state=6
+00:01:37.075879 VMMDev: Guest Log: Service 'draganddrop' failed to stop (VERR_TIMEOUT)
+00:02:37.093196 VMMDev: Guest Log: Error while starting, rc=VERR_ACCESS_DENIED
+00:02:37.093417 VMMDev: Guest Log: Ended
+00:02:37.093565 GUI: UISession::sltAdditionsChange: GA state change event came, notifying listeners
+00:02:37.093592 GUI: UIMachineLogicNormal::sltCheckForRequestedVisualStateType: Requested-state=1, Machine-state=6
+00:09:47.648993 Display::i_handleDisplayResize: uScreenId=0 pvVRAM=0000021ad2dd0000 w=1204 h=898 bpp=32 cbLine=0x12D0 flags=0xD origin=0,0
+00:09:47.649125 Display::i_handleDisplayResize: uScreenId=0 pvVRAM=0000021ad2dd0000 w=1204 h=898 bpp=32 cbLine=0x12D0 flags=0x1 origin=0,0
+00:10:49.969385 VMMDev: Guest Log: VBOXNP: DLL loaded.
+00:11:12.183030 AHCI#0: Port 0 reset
+00:11:12.184207 VD#0: Cancelling all active requests
+00:11:25.711673 Audio: Warning: Scheduling hint of stream '[WasAPI] Front:0' is bigger (562640715786ms) than used period size (0ms)
+00:11:30.615272 VMMDev: Guest Log: VBOXNP: DLL loaded.
+00:11:31.094518 VMMDev: Guest Log: 07:56:27.549057 control  Guest control service stopped
+00:11:31.096410 GUI: UISession::sltAdditionsChange: GA state really changed, notifying listeners
+00:11:31.096427 GUI: UIMachineViewNormal::adjustGuestScreenSize: Adjust guest-screen size if necessary
+00:11:31.096439 GUI: UISession::sltAdditionsChange: GA state change event came, notifying listeners
+00:11:31.096442 GUI: UIMachineLogicNormal::sltCheckForRequestedVisualStateType: Requested-state=1, Machine-state=6
+00:11:31.104047 VMMDev: Guest Log: 07:56:27.570086 control  Guest control worker returned with rc=VINF_TRY_AGAIN
+00:11:31.104853 VMMDev: Guest Log: 07:56:27.570086 main     Session 0 is about to close ...
+00:11:31.104886 VMMDev: Guest Log: 07:56:27.570086 main     Stopping all guest processes ...
+00:11:31.104910 VMMDev: Guest Log: 07:56:27.570086 main     Closing all guest files ...
+00:11:31.119955 GUI: UISession::sltAdditionsChange: GA state change event came, notifying listeners
+00:11:31.119972 GUI: UIMachineLogicNormal::sltCheckForRequestedVisualStateType: Requested-state=1, Machine-state=6
+00:11:31.120099 GUI: UISession::sltAdditionsChange: GA state change event came, notifying listeners
+00:11:31.120136 GUI: UIMachineLogicNormal::sltCheckForRequestedVisualStateType: Requested-state=1, Machine-state=6
+00:11:31.130450 VMMDev: Guest Log: 07:56:27.596204 main     Ended.
+00:11:31.130727 GUI: UISession::sltAdditionsChange: GA state change event came, notifying listeners
+00:11:31.130736 GUI: UIMachineLogicNormal::sltCheckForRequestedVisualStateType: Requested-state=1, Machine-state=6
+00:11:33.837061 VMMDev: Guest requests the VM to be turned off
+00:11:33.837108 Changing the VM state from 'RUNNING' to 'POWERING_OFF'
+00:11:33.837122 ****************** Guest state at power off for VCpu 1 ******************
+00:11:33.837138 Guest CPUM (VCPU 1) state: 
+00:11:33.837142 rax=0000000000000000 rbx=ffffbf0c0a9ab080 rcx=0000000000000011 rdx=ffffbf0c0a6f26b0
+00:11:33.837144 rsi=ffffbf0c11ccac20 rdi=ffffbf0c0aaa7360 r8 =fffff98c2fed15a8 r9 =0000000000000000
+00:11:33.837146 r10=ffffbf0c0aa90910 r11=0000000000000001 r12=ffffbf0c0aaa94b0 r13=ffffbf0c0ab3c8a0
+00:11:33.837148 r14=0000000000000000 r15=ffffbf0c11ccac00
+00:11:33.837148 rip=fffff807685ba202 rsp=fffff98c2fed1560 rbp=fffff98c2fed1649 iopl=0         nv up ei pl zr na pe nc
+00:11:33.837150 cs={0010 base=0000000000000000 limit=00000000 flags=0000209b}
+00:11:33.837151 ds={002b base=0000000000000000 limit=ffffffff flags=0000c0f3}
+00:11:33.837152 es={002b base=0000000000000000 limit=ffffffff flags=0000c0f3}
+00:11:33.837153 fs={0053 base=0000000000000000 limit=00007c00 flags=000040f3}
+00:11:33.837153 gs={002b base=ffffd58082e00000 limit=ffffffff flags=0000c0f3}
+00:11:33.837154 ss={0018 base=0000000000000000 limit=00000000 flags=00004093}
+00:11:33.837155 cr0=0000000080050031 cr2=ffffab00ec480000 cr3=00000000001aa002 cr4=0000000000070678
+00:11:33.837156 dr0=0000000000000000 dr1=0000000000000000 dr2=0000000000000000 dr3=0000000000000000
+00:11:33.837157 dr4=0000000000000000 dr5=0000000000000000 dr6=00000000ffff0ff0 dr7=0000000000000400
+00:11:33.837158 gdtr=ffffd58082e13fb0:0057  idtr=ffffd58082e11000:0fff  eflags=00000202
+00:11:33.837159 ldtr={0000 base=00000000 limit=ffffffff flags=0001c000}
+00:11:33.837160 tr  ={0040 base=ffffd58082e12000 limit=00000067 flags=0000008b}
+00:11:33.837161 SysEnter={cs=0000 eip=0000000000000000 esp=0000000000000000}
+00:11:33.837162 xcr=0000000000000007 xcr1=0000000000000000 xss=0000000000000000 (fXStateMask=0000000000000007)
+00:11:33.837163 FCW=027f FSW=0000 FTW=0000 FOP=0000 MXCSR=00001f80 MXCSR_MASK=0000ffff
+00:11:33.837164 FPUIP=00000000 CS=0000 Rsrvd1=0000  FPUDP=00000000 DS=0000 Rsvrd2=0000
+00:11:33.837165 ST(0)=FPR0={0000'00000000'00000000} t0 +0.0000000000000000000000 * 2 ^ -16383 (*)
+00:11:33.837167 ST(1)=FPR1={0000'00000000'00000000} t0 +0.0000000000000000000000 * 2 ^ -16383 (*)
+00:11:33.837169 ST(2)=FPR2={0000'00000000'00000000} t0 +0.0000000000000000000000 * 2 ^ -16383 (*)
+00:11:33.837170 ST(3)=FPR3={0000'00000000'00000000} t0 +0.0000000000000000000000 * 2 ^ -16383 (*)
+00:11:33.837171 ST(4)=FPR4={0000'00000000'00000000} t0 +0.0000000000000000000000 * 2 ^ -16383 (*)
+00:11:33.837172 ST(5)=FPR5={0000'00000000'00000000} t0 +0.0000000000000000000000 * 2 ^ -16383 (*)
+00:11:33.837173 ST(6)=FPR6={0000'00000000'00000000} t0 +0.0000000000000000000000 * 2 ^ -16383 (*)
+00:11:33.837174 ST(7)=FPR7={0000'00000000'00000000} t0 +0.0000000000000000000000 * 2 ^ -16383 (*)
+00:11:33.837175 YMM0 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837176 YMM1 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837177 YMM2 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837178 YMM3 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837179 YMM4 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837180 YMM5 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837181 YMM6 =00000000'00000000'00000000'00000000'132348a6'61bd273e'fe319411'4776108e
+00:11:33.837182 YMM7 =00000000'00000000'00000000'00000000'132348a6'61bd273e'fe319411'4776108e
+00:11:33.837183 YMM8 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837184 YMM9 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837185 YMM10=00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837186 YMM11=00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837187 YMM12=00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837188 YMM13=00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837189 YMM14=00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837190 YMM15=00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837193 EFER         =0000000000000d01
+00:11:33.837194 PAT          =0007010600070106
+00:11:33.837194 STAR         =0023001000000000
+00:11:33.837195 CSTAR        =fffff807687d7e00
+00:11:33.837195 LSTAR        =fffff807687d8140
+00:11:33.837196 SFMASK       =0000000000004700
+00:11:33.837197 KERNELGSBASE =0000003585c2d000
+00:11:33.837199 ***
+00:11:33.837203 VCPU[1] hardware virtualization state:
+00:11:33.837203 fSavedInhibit                = 0x0
+00:11:33.837204 In nested-guest hwvirt mode  = false
+00:11:33.837204 Hwvirt state disabled.
+00:11:33.837205 ***
+00:11:33.837211 Guest paging mode (VCPU #1):  AMD64+NX (changed 3 times), A20 enabled (changed 0 times)
+00:11:33.837212 Guest SLAT mode (VCPU #1): Direct
+00:11:33.837215 Shadow paging mode (VCPU #1): EPT
+00:11:33.837215 Host paging mode:             AMD64+NX
+00:11:33.837216 ***
+00:11:33.837217 ************** End of Guest state at power off for VCpu 1 ***************
+00:11:33.837263 ****************** Guest state at power off for VCpu 0 ******************
+00:11:33.837281 Guest CPUM (VCPU 0) state: 
+00:11:33.837283 rax=00000000dff890d8 rbx=ffffd58082eed0d8 rcx=ffffd58082eed0d8 rdx=000000000000d020
+00:11:33.837285 rsi=ffffbf0c0aa2a8a0 rdi=0000000000000006 r8 =fffff80bca150000 r9 =4000000000000008
+00:11:33.837287 r10=fffff80bca152cc0 r11=0000000000000000 r12=0000000000000600 r13=fffff98c3073ac10
+00:11:33.837303 r14=ffffbf0c0a997930 r15=0000000000000000
+00:11:33.837304 rip=fffff80bca1585fe rsp=fffff98c3073ab00 rbp=fffff98c3073abe0 iopl=0         nv up ei pl zr na po nc
+00:11:33.837306 cs={0010 base=0000000000000000 limit=00000000 flags=0000209b}
+00:11:33.837307 ds={002b base=0000000000000000 limit=ffffffff flags=0000c0f3}
+00:11:33.837308 es={002b base=0000000000000000 limit=ffffffff flags=0000c0f3}
+00:11:33.837308 fs={0053 base=0000000000000000 limit=00003c00 flags=000040f3}
+00:11:33.837309 gs={002b base=fffff80767850000 limit=ffffffff flags=0000c0f3}
+00:11:33.837310 ss={0018 base=0000000000000000 limit=00000000 flags=00004093}
+00:11:33.837310 cr0=0000000080050031 cr2=fffff80bca9ba100 cr3=00000000001aa002 cr4=0000000000070678
+00:11:33.837312 dr0=0000000000000000 dr1=0000000000000000 dr2=0000000000000000 dr3=0000000000000000
+00:11:33.837312 dr4=0000000000000000 dr5=0000000000000000 dr6=00000000ffff0ff0 dr7=0000000000000400
+00:11:33.837313 gdtr=fffff8076ac55fb0:0057  idtr=fffff8076ac53000:0fff  eflags=00000206
+00:11:33.837315 ldtr={0000 base=00000000 limit=ffffffff flags=0001c000}
+00:11:33.837316 tr  ={0040 base=fffff8076ac54000 limit=00000067 flags=0000008b}
+00:11:33.837317 SysEnter={cs=0000 eip=0000000000000000 esp=0000000000000000}
+00:11:33.837318 xcr=0000000000000007 xcr1=0000000000000000 xss=0000000000000000 (fXStateMask=0000000000000007)
+00:11:33.837319 FCW=027f FSW=0000 FTW=0000 FOP=0000 MXCSR=00001f80 MXCSR_MASK=0000ffff
+00:11:33.837320 FPUIP=00000000 CS=0000 Rsrvd1=0000  FPUDP=00000000 DS=0000 Rsvrd2=0000
+00:11:33.837321 ST(0)=FPR0={0000'00000000'00000000} t0 +0.0000000000000000000000 * 2 ^ -16383 (*)
+00:11:33.837323 ST(1)=FPR1={0000'00000000'00000000} t0 +0.0000000000000000000000 * 2 ^ -16383 (*)
+00:11:33.837324 ST(2)=FPR2={0000'00000000'00000000} t0 +0.0000000000000000000000 * 2 ^ -16383 (*)
+00:11:33.837325 ST(3)=FPR3={0000'00000000'00000000} t0 +0.0000000000000000000000 * 2 ^ -16383 (*)
+00:11:33.837326 ST(4)=FPR4={0000'00000000'00000000} t0 +0.0000000000000000000000 * 2 ^ -16383 (*)
+00:11:33.837327 ST(5)=FPR5={0000'00000000'00000000} t0 +0.0000000000000000000000 * 2 ^ -16383 (*)
+00:11:33.837328 ST(6)=FPR6={0000'00000000'00000000} t0 +0.0000000000000000000000 * 2 ^ -16383 (*)
+00:11:33.837329 ST(7)=FPR7={0000'00000000'00000000} t0 +0.0000000000000000000000 * 2 ^ -16383 (*)
+00:11:33.837330 YMM0 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837331 YMM1 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837332 YMM2 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837346 YMM3 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837347 YMM4 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837348 YMM5 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837349 YMM6 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837350 YMM7 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837351 YMM8 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837352 YMM9 =00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837353 YMM10=00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837354 YMM11=00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837355 YMM12=00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837356 YMM13=00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837357 YMM14=00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837358 YMM15=00000000'00000000'00000000'00000000'00000000'00000000'00000000'00000000
+00:11:33.837359 EFER         =0000000000000d01
+00:11:33.837360 PAT          =0007010600070106
+00:11:33.837360 STAR         =0023001000000000
+00:11:33.837361 CSTAR        =fffff807687d7e00
+00:11:33.837361 LSTAR        =fffff807687d8140
+00:11:33.837362 SFMASK       =0000000000004700
+00:11:33.837362 KERNELGSBASE =0000006239db6000
+00:11:33.837364 ***
+00:11:33.837365 VCPU[0] hardware virtualization state:
+00:11:33.837366 fSavedInhibit                = 0x0
+00:11:33.837366 In nested-guest hwvirt mode  = false
+00:11:33.837367 Hwvirt state disabled.
+00:11:33.837368 ***
+00:11:33.837370 Guest paging mode (VCPU #0):  AMD64+NX (changed 30374 times), A20 enabled (changed 2 times)
+00:11:33.837371 Guest SLAT mode (VCPU #0): Direct
+00:11:33.837372 Shadow paging mode (VCPU #0): EPT
+00:11:33.837372 Host paging mode:             AMD64+NX
+00:11:33.837373 ***
+00:11:33.837375 Active Timers (pVM=0000021ad0ef0000)
+00:11:33.837376 pTimerR3         offNext  offPrev  offSched Clock               Time             Expire HzHint State                     Description
+00:11:33.837378 0000021ad23e0180 00000007 ffffffff ffffffff Real             3009741            3009744      0 2-ACTIVE                  VGA Refresh
+00:11:33.837381 0000021ad23e0380 ffffffff 00000003 ffffffff Real             3009741            3010344      0 2-ACTIVE                  CPU Load Timer
+00:11:33.837383 0000021adb9f0280 ffffffff ffffffff ffffffff Virt        687945288337       690670756731      0 2-ACTIVE                  Heartbeat flatlined
+00:11:33.837386 0000021ad26e0200 00000003 ffffffff ffffffff VrSy        687944335938       687944335938   2048 2-ACTIVE                  MC146818 RTC Periodic
+00:11:33.837388 0000021ad26e0180 00000005 00000004 ffffffff VrSy        687944335938       687989272301     18 2-ACTIVE                  i8254 PIT
+00:11:33.837390 0000021ad26e0280 0000000f 00000003 ffffffff VrSy        687944335938       687990000000      0 2-ACTIVE                  MC146818 RTC Second
+00:11:33.837391 0000021ad26e0780 ffffffff 00000005 ffffffff VrSy        687944335938      1199864031882      0 2-ACTIVE                  ACPI PM
+00:11:33.837394 ***
+00:11:33.837396 Guest GDT (GCAddr=fffff8076ac55fb0 limit=57):
+00:11:33.837404 0010 - 00000000 00209b00 - base=00000000 limit=00000000 dpl=0 CodeER Accessed Present 16-bit 
+00:11:33.837405 0018 - 00000000 00409300 - base=00000000 limit=00000000 dpl=0 DataRW Accessed Present 32-bit 
+00:11:33.837406 0020 - 0000ffff 00cffb00 - base=00000000 limit=ffffffff dpl=3 CodeER Accessed Present Page 32-bit 
+00:11:33.837407 0028 - 0000ffff 00cff300 - base=00000000 limit=ffffffff dpl=3 DataRW Accessed Present Page 32-bit 
+00:11:33.837408 0030 - 00000000 0020fb00 - base=00000000 limit=00000000 dpl=3 CodeER Accessed Present 16-bit 
+00:11:33.837410 0040 - 40000067 6a008bc5 - base=6ac54000 limit=00000067 dpl=0 TSS32Busy Present 16-bit 
+00:11:33.837411 0050 - 00003c00 0040f300 - base=00000000 limit=00003c00 dpl=3 DataRW Accessed Present 32-bit 
+00:11:33.837412 ************** End of Guest state at power off ***************
+00:11:33.837516 Display::i_handleDisplayResize: uScreenId=0 pvVRAM=0000000000000000 w=1204 h=898 bpp=0 cbLine=0x0 flags=0x2 origin=0,0
+00:11:33.855074 PDMR3PowerOff: 17 648 600 ns run time
+00:11:33.855099 Changing the VM state from 'POWERING_OFF' to 'OFF'
+00:11:33.855369 Console: Machine state changed to 'Stopping'
+00:11:33.856735 Console::powerDown(): A request to power off the VM has been issued (mMachineState=Stopping, InUninit=0)
+00:11:33.858029 Changing the VM state from 'OFF' to 'DESTROYING'
+00:11:33.858064 ************************* Statistics *************************
+00:11:33.858073 /CPUM/MSR-Totals/Reads               8605 times
+00:11:33.858077 /CPUM/MSR-Totals/ReadsRaisingGP         0 times
+00:11:33.858080 /CPUM/MSR-Totals/ReadsUnknown           0 times
+00:11:33.858083 /CPUM/MSR-Totals/Writes           1464942 times
+00:11:33.858086 /CPUM/MSR-Totals/WritesRaisingGP        0 times
+00:11:33.858089 /CPUM/MSR-Totals/WritesToIgnoredBits        8 times
+00:11:33.858091 /CPUM/MSR-Totals/WritesUnknown          0 times
+00:11:33.858094 /Devices/8237A/DmaRun                   0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.858098 /Devices/VMMDev/BalloonChunks           0 count
+00:11:33.858101 /Devices/VMMDev/FastIrqAckR3            0 count
+00:11:33.858104 /Devices/VMMDev/FastIrqAckRZ         2494 count
+00:11:33.858107 /Devices/VMMDev/HGCM-Kernel/BudgetAvailable 1073741824 bytes
+00:11:33.858110 /Devices/VMMDev/HGCM-Kernel/BudgetConfig 1073741824 bytes
+00:11:33.858113 /Devices/VMMDev/HGCM-Kernel/BudgetOverruns        0 bytes
+00:11:33.858116 /Devices/VMMDev/HGCM-Kernel/MessageHeapUsage      636 bytes/call (        5090 bytes,       8 calls, max      1562, min     504)
+00:11:33.858123 /Devices/VMMDev/HGCM-Root/BudgetAvailable 1073741824 bytes
+00:11:33.858128 /Devices/VMMDev/HGCM-Root/BudgetConfig 1073741824 bytes
+00:11:33.858131 /Devices/VMMDev/HGCM-Root/BudgetOverruns        0 bytes
+00:11:33.858134 /Devices/VMMDev/HGCM-Root/MessageHeapUsage      773 bytes/call (      473935 bytes,     613 calls, max      4645, min     504)
+00:11:33.858137 /Devices/VMMDev/HGCM-User/BudgetAvailable 1073741824 bytes
+00:11:33.858140 /Devices/VMMDev/HGCM-User/BudgetConfig 1073741824 bytes
+00:11:33.858143 /Devices/VMMDev/HGCM-User/BudgetOverruns        0 bytes
+00:11:33.858146 /Devices/VMMDev/HGCM-User/MessageHeapUsage      683 bytes/call (        8206 bytes,      12 calls, max      1583, min     504)
+00:11:33.858149 /Devices/VMMDev/LargeReqBufAllocs        0 count
+00:11:33.858152 /Devices/VMMDev/SlowIrqAck              0 count
+00:11:33.858155 /Devices/apic/0                   1006711 times
+00:11:33.858160 /Devices/apic/0/Vectors/1f           2043 times
+00:11:33.858165 /Devices/apic/0/Vectors/2f          90906 times
+00:11:33.858169 /Devices/apic/0/Vectors/50            167 times
+00:11:33.858172 /Devices/apic/0/Vectors/60             39 times
+00:11:33.858177 /Devices/apic/0/Vectors/70             49 times
+00:11:33.858182 /Devices/apic/0/Vectors/80           2175 times
+00:11:33.858187 /Devices/apic/0/Vectors/90             50 times
+00:11:33.858190 /Devices/apic/0/Vectors/a0              6 times
+00:11:33.858195 /Devices/apic/0/Vectors/d1         877542 times
+00:11:33.858198 /Devices/apic/0/Vectors/d2            113 times
+00:11:33.858201 /Devices/apic/0/Vectors/e1          33625 times
+00:11:33.858205 /Devices/apic/1                    194723 times
+00:11:33.858209 /Devices/apic/1/Vectors/1f           1214 times
+00:11:33.858212 /Devices/apic/1/Vectors/2f          71902 times
+00:11:33.858217 /Devices/apic/1/Vectors/50           1321 times
+00:11:33.858220 /Devices/apic/1/Vectors/60            464 times
+00:11:33.858223 /Devices/apic/1/Vectors/70           2466 times
+00:11:33.858226 /Devices/apic/1/Vectors/80          33297 times
+00:11:33.858230 /Devices/apic/1/Vectors/90            151 times
+00:11:33.858234 /Devices/apic/1/Vectors/a0             96 times
+00:11:33.858239 /Devices/apic/1/Vectors/d2          54069 times
+00:11:33.858242 /Devices/apic/1/Vectors/e1          29744 times
+00:11:33.858245 /Devices/e1000#0/ReceiveBytes       67935 bytes
+00:11:33.858248 /Devices/e1000#0/TransmitBytes      65321 bytes
+00:11:33.858251 /Devices/e1000#0/iStatIntLost           0 ns
+00:11:33.858254 /Devices/e1000#0/iStatIntLostOne        0 ns
+00:11:33.858257 /Devices/e1000#0/u64ArmedAt             0 ns
+00:11:33.858259 /Devices/e1000#0/uStatDescCtx          25 ns
+00:11:33.858262 /Devices/e1000#0/uStatDescDat         292 ns
+00:11:33.858265 /Devices/e1000#0/uStatDescLeg          60 ns
+00:11:33.858268 /Devices/e1000#0/uStatInt             509 ns
+00:11:33.858270 /Devices/e1000#0/uStatIntEarly          0 ns
+00:11:33.858273 /Devices/e1000#0/uStatIntICS           18 ns
+00:11:33.858276 /Devices/e1000#0/uStatIntIMS           23 ns
+00:11:33.858278 /Devices/e1000#0/uStatIntLate          19 ns
+00:11:33.858281 /Devices/e1000#0/uStatIntLower          6 ns
+00:11:33.858283 /Devices/e1000#0/uStatIntMasked        87 ns
+00:11:33.858286 /Devices/e1000#0/uStatIntRDTR           0 ns
+00:11:33.858290 /Devices/e1000#0/uStatIntRXDMT0         0 ns
+00:11:33.858293 /Devices/e1000#0/uStatIntRx           293 ns
+00:11:33.858295 /Devices/e1000#0/uStatIntSkip         263 ns
+00:11:33.858298 /Devices/e1000#0/uStatIntTXQE           0 ns
+00:11:33.858301 /Devices/e1000#0/uStatIntTry          859 ns
+00:11:33.858303 /Devices/e1000#0/uStatIntTx           268 ns
+00:11:33.858306 /Devices/e1000#0/uStatMaxTxDelay        0 ns
+00:11:33.858309 /Devices/e1000#0/uStatNoIntICR         28 ns
+00:11:33.858311 /Devices/e1000#0/uStatRAD               0 ns
+00:11:33.858314 /Devices/e1000#0/uStatRID               0 ns
+00:11:33.858318 /Devices/e1000#0/uStatRxFrm           293 ns
+00:11:33.858322 /Devices/e1000#0/uStatTAD               0 ns
+00:11:33.858324 /Devices/e1000#0/uStatTID               0 ns
+00:11:33.858327 /Devices/e1000#0/uStatTx1514          262 ns
+00:11:33.858330 /Devices/e1000#0/uStatTx16384           0 ns
+00:11:33.858333 /Devices/e1000#0/uStatTx2962            4 ns
+00:11:33.858336 /Devices/e1000#0/uStatTx32768           0 ns
+00:11:33.858338 /Devices/e1000#0/uStatTx4410            1 ns
+00:11:33.858341 /Devices/e1000#0/uStatTx5858            0 ns
+00:11:33.858344 /Devices/e1000#0/uStatTx7306            0 ns
+00:11:33.858346 /Devices/e1000#0/uStatTx8754            1 ns
+00:11:33.858349 /Devices/e1000#0/uStatTxDelayExp        0 ns
+00:11:33.858351 /Devices/e1000#0/uStatTxDelayed         0 ns
+00:11:33.858354 /Devices/e1000#0/uStatTxFrm           268 ns
+00:11:33.858357 /Devices/e1000#0/uStatTxIDE             0 ns
+00:11:33.858359 /Devices/e1000#0/uStatTxLarge           0 ns
+00:11:33.858362 /Devices/e1000#0/uStatTxNoRS           38 ns
+00:11:33.858365 /Devices/hda/Codec/LookupsR0            0 times
+00:11:33.858372 /Devices/hda/Stream4/Cfg/FrameSize        4 bytes
+00:11:33.858375 /Devices/hda/Stream4/Cfg/Hz         44100 Hz
+00:11:33.858377 /Devices/hda/Stream4/DMABufSize     10764 bytes
+00:11:33.858380 /Devices/hda/Stream4/DMASkippedPendingBCIS       32 times
+00:11:33.858383 /Devices/hda/Stream4/Reset           4196 ns/call (       12590 ns,       3 calls, max      8356, min    1405)
+00:11:33.858387 /Devices/hda/Stream4/Start         282404 ns/call (      282404 ns,       1 calls, max    282404, min  282404)
+00:11:33.858391 /Devices/hda/Stream4/Stop            4576 ns/call (        4576 ns,       1 calls, max      4576, min    4576)
+00:11:33.858394 /Devices/hda/Stream4/cbCurDmaPeriod     1792 bytes
+00:11:33.858411 /Devices/mc146818/Irq              956337 times
+00:11:33.858414 /Devices/mc146818/IrqClear         877542 times
+00:11:33.858417 /Devices/mc146818/PiActive         246983 ticks/call (216738656617 ticks,  877542 calls, max 122350535, min    1790)
+00:11:33.858421 /Devices/mc146818/PieFlip          107915 times
+00:11:33.858424 /Devices/mc146818/TimerCB          956337 times
+00:11:33.858427 /Devices/vga/HgmsiMdaCgaAccesses        0 times
+00:11:33.858430 /Devices/vga/VMSVGA/Cmd/3dActivateSurface        0 times
+00:11:33.858432 /Devices/vga/VMSVGA/Cmd/3dBeginQuery        0 times
+00:11:33.858435 /Devices/vga/VMSVGA/Cmd/3dBlitSurfaceToScreenProf        0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.858439 /Devices/vga/VMSVGA/Cmd/3dClear         0 times
+00:11:33.858441 /Devices/vga/VMSVGA/Cmd/3dContextDefine        0 times
+00:11:33.858444 /Devices/vga/VMSVGA/Cmd/3dContextDestroy        0 times
+00:11:33.858447 /Devices/vga/VMSVGA/Cmd/3dDeactivateSurface        0 times
+00:11:33.858449 /Devices/vga/VMSVGA/Cmd/3dDrawPrimitives        0 times
+00:11:33.858452 /Devices/vga/VMSVGA/Cmd/3dEndQuery        0 times
+00:11:33.858454 /Devices/vga/VMSVGA/Cmd/3dGenerateMipmaps        0 times
+00:11:33.858457 /Devices/vga/VMSVGA/Cmd/3dPresent        0 times
+00:11:33.858460 /Devices/vga/VMSVGA/Cmd/3dPresentReadBack        0 times
+00:11:33.858463 /Devices/vga/VMSVGA/Cmd/3dSetClipPlane        0 times
+00:11:33.858465 /Devices/vga/VMSVGA/Cmd/3dSetLightData        0 times
+00:11:33.858468 /Devices/vga/VMSVGA/Cmd/3dSetLightEnable        0 times
+00:11:33.858471 /Devices/vga/VMSVGA/Cmd/3dSetMaterial        0 times
+00:11:33.858473 /Devices/vga/VMSVGA/Cmd/3dSetRenderState        0 times
+00:11:33.858476 /Devices/vga/VMSVGA/Cmd/3dSetRenderTarget        0 times
+00:11:33.858479 /Devices/vga/VMSVGA/Cmd/3dSetScissorRect        0 times
+00:11:33.858481 /Devices/vga/VMSVGA/Cmd/3dSetShader        0 times
+00:11:33.858484 /Devices/vga/VMSVGA/Cmd/3dSetShaderConst        0 times
+00:11:33.858486 /Devices/vga/VMSVGA/Cmd/3dSetTextureState        0 times
+00:11:33.858489 /Devices/vga/VMSVGA/Cmd/3dSetTransform        0 times
+00:11:33.858492 /Devices/vga/VMSVGA/Cmd/3dSetViewPort        0 times
+00:11:33.858495 /Devices/vga/VMSVGA/Cmd/3dSetZRange        0 times
+00:11:33.858499 /Devices/vga/VMSVGA/Cmd/3dShaderDefine        0 times
+00:11:33.858501 /Devices/vga/VMSVGA/Cmd/3dShaderDestroy        0 times
+00:11:33.858504 /Devices/vga/VMSVGA/Cmd/3dSurfaceCopy        0 times
+00:11:33.858507 /Devices/vga/VMSVGA/Cmd/3dSurfaceDefine        0 times
+00:11:33.858509 /Devices/vga/VMSVGA/Cmd/3dSurfaceDefineV2        0 times
+00:11:33.858512 /Devices/vga/VMSVGA/Cmd/3dSurfaceDestroy        0 times
+00:11:33.858514 /Devices/vga/VMSVGA/Cmd/3dSurfaceDma        0 times
+00:11:33.858517 /Devices/vga/VMSVGA/Cmd/3dSurfaceScreen        0 times
+00:11:33.858520 /Devices/vga/VMSVGA/Cmd/3dSurfaceStretchBlt        0 times
+00:11:33.858522 /Devices/vga/VMSVGA/Cmd/3dWaitForQuery        0 times
+00:11:33.858525 /Devices/vga/VMSVGA/Cmd/AnnotationCopy        0 times
+00:11:33.858527 /Devices/vga/VMSVGA/Cmd/AnnotationFill        0 times
+00:11:33.858530 /Devices/vga/VMSVGA/Cmd/BlitGmrFbToScreen     1403 times
+00:11:33.858533 /Devices/vga/VMSVGA/Cmd/BlitScreentoGmrFb        0 times
+00:11:33.858535 /Devices/vga/VMSVGA/Cmd/DefineAlphaCursor       92 times
+00:11:33.858538 /Devices/vga/VMSVGA/Cmd/DefineCursor        6 times
+00:11:33.858541 /Devices/vga/VMSVGA/Cmd/DefineGmr2        0 times
+00:11:33.858543 /Devices/vga/VMSVGA/Cmd/DefineGmr2/Free        0 times
+00:11:33.858546 /Devices/vga/VMSVGA/Cmd/DefineGmr2/Modify        0 times
+00:11:33.858549 /Devices/vga/VMSVGA/Cmd/DefineGmrFb        1 times
+00:11:33.858551 /Devices/vga/VMSVGA/Cmd/DefineScreen        3 times
+00:11:33.858554 /Devices/vga/VMSVGA/Cmd/DestroyScreen        0 times
+00:11:33.858557 /Devices/vga/VMSVGA/Cmd/DisplayCursor        0 times
+00:11:33.858560 /Devices/vga/VMSVGA/Cmd/Escape          0 times
+00:11:33.858562 /Devices/vga/VMSVGA/Cmd/Fence           0 times
+00:11:33.858565 /Devices/vga/VMSVGA/Cmd/InvalidCmd        0 times
+00:11:33.858568 /Devices/vga/VMSVGA/Cmd/MoveCursor        0 times
+00:11:33.858570 /Devices/vga/VMSVGA/Cmd/RectCopy        0 times
+00:11:33.858573 /Devices/vga/VMSVGA/Cmd/RectFill        0 times
+00:11:33.858576 /Devices/vga/VMSVGA/Cmd/RectRopCopy        0 times
+00:11:33.858578 /Devices/vga/VMSVGA/Cmd/RemapGmr2        0 times
+00:11:33.858581 /Devices/vga/VMSVGA/Cmd/RemapGmr2/Modify        0 times
+00:11:33.858584 /Devices/vga/VMSVGA/Cmd/Update          0 times
+00:11:33.858587 /Devices/vga/VMSVGA/Cmd/UpdateVerbose        0 times
+00:11:33.858589 /Devices/vga/VMSVGA/EmtDelayOnBusyFifo        0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.858593 /Devices/vga/VMSVGA/FifoCommands        0 times
+00:11:33.858596 /Devices/vga/VMSVGA/FifoCursorFetchAgain        0 times
+00:11:33.858598 /Devices/vga/VMSVGA/FifoCursorNoChange        0 times
+00:11:33.858601 /Devices/vga/VMSVGA/FifoCursorPosition        0 times
+00:11:33.858604 /Devices/vga/VMSVGA/FifoCursorVisiblity        0 times
+00:11:33.858606 /Devices/vga/VMSVGA/FifoErrors          0 times
+00:11:33.858609 /Devices/vga/VMSVGA/FifoExtendedSleep 4316334441 ticks/call (2145218217606 ticks,     497 calls, max 49683648227, min    6822)
+00:11:33.858614 /Devices/vga/VMSVGA/FifoStalls          0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.858617 /Devices/vga/VMSVGA/FifoTodoTimeout        2 times
+00:11:33.858619 /Devices/vga/VMSVGA/FifoTodoWoken     1486 times
+00:11:33.858622 /Devices/vga/VMSVGA/FifoUnknownCommands        0 times
+00:11:33.858625 /Devices/vga/VMSVGA/FifoWatchdogWakeUps        1 times
+00:11:33.858628 /Devices/vga/VMSVGA/Reg/BitsPerPixelRead        0 times
+00:11:33.858631 /Devices/vga/VMSVGA/Reg/BitsPerPixelWrite        0 times
+00:11:33.858633 /Devices/vga/VMSVGA/Reg/BlueMaskRead        0 times
+00:11:33.858636 /Devices/vga/VMSVGA/Reg/BusyRead        0 times
+00:11:33.858639 /Devices/vga/VMSVGA/Reg/BusyWrite        0 times
+00:11:33.858642 /Devices/vga/VMSVGA/Reg/BytesPerLineRead        0 times
+00:11:33.858644 /Devices/vga/VMSVGA/Reg/CapabilitesRead        1 times
+00:11:33.858647 /Devices/vga/VMSVGA/Reg/CmdPrependHighRead        0 times
+00:11:33.858651 /Devices/vga/VMSVGA/Reg/CmdPrependHighWrite        0 times
+00:11:33.858655 /Devices/vga/VMSVGA/Reg/CmdPrependLowRead        0 times
+00:11:33.858658 /Devices/vga/VMSVGA/Reg/CmdPrependLowWrite        0 times
+00:11:33.858661 /Devices/vga/VMSVGA/Reg/CommandHighRead        0 times
+00:11:33.858664 /Devices/vga/VMSVGA/Reg/CommandHighWrite     1503 times
+00:11:33.858666 /Devices/vga/VMSVGA/Reg/CommandLowRead        0 times
+00:11:33.858669 /Devices/vga/VMSVGA/Reg/CommandLowWrite     1503 times
+00:11:33.858672 /Devices/vga/VMSVGA/Reg/ConfigDoneRead        1 times
+00:11:33.858675 /Devices/vga/VMSVGA/Reg/ConfigDoneWrite        1 times
+00:11:33.858677 /Devices/vga/VMSVGA/Reg/CursorIdRead        0 times
+00:11:33.858680 /Devices/vga/VMSVGA/Reg/CursorIdWrite        0 times
+00:11:33.858683 /Devices/vga/VMSVGA/Reg/CursorOnRead        0 times
+00:11:33.858685 /Devices/vga/VMSVGA/Reg/CursorOnWrite        0 times
+00:11:33.858688 /Devices/vga/VMSVGA/Reg/CursorXRead        0 times
+00:11:33.858691 /Devices/vga/VMSVGA/Reg/CursorXWrite        0 times
+00:11:33.858694 /Devices/vga/VMSVGA/Reg/CursorYRead        0 times
+00:11:33.858697 /Devices/vga/VMSVGA/Reg/CursorYWrite        0 times
+00:11:33.858699 /Devices/vga/VMSVGA/Reg/DepthRead        0 times
+00:11:33.858702 /Devices/vga/VMSVGA/Reg/DepthWrite        0 times
+00:11:33.858705 /Devices/vga/VMSVGA/Reg/DevCapRead        0 times
+00:11:33.858707 /Devices/vga/VMSVGA/Reg/DevCapWrite        0 times
+00:11:33.858710 /Devices/vga/VMSVGA/Reg/DisplayHeightRead        0 times
+00:11:33.858713 /Devices/vga/VMSVGA/Reg/DisplayHeightWrite        0 times
+00:11:33.858715 /Devices/vga/VMSVGA/Reg/DisplayIdRead        0 times
+00:11:33.858718 /Devices/vga/VMSVGA/Reg/DisplayIdWrite        0 times
+00:11:33.858721 /Devices/vga/VMSVGA/Reg/DisplayIsPrimaryRead        0 times
+00:11:33.858724 /Devices/vga/VMSVGA/Reg/DisplayIsPrimaryWrite        0 times
+00:11:33.858726 /Devices/vga/VMSVGA/Reg/DisplayPositionXRead        0 times
+00:11:33.858729 /Devices/vga/VMSVGA/Reg/DisplayPositionXWrite        0 times
+00:11:33.858732 /Devices/vga/VMSVGA/Reg/DisplayPositionYRead        0 times
+00:11:33.858735 /Devices/vga/VMSVGA/Reg/DisplayPositionYWrite        0 times
+00:11:33.858737 /Devices/vga/VMSVGA/Reg/DisplayWidthRead        0 times
+00:11:33.858740 /Devices/vga/VMSVGA/Reg/DisplayWidthWrite        0 times
+00:11:33.858743 /Devices/vga/VMSVGA/Reg/EnableRead        1 times
+00:11:33.858745 /Devices/vga/VMSVGA/Reg/EnableWrite        4 times
+00:11:33.858748 /Devices/vga/VMSVGA/Reg/FbOffsetRead        0 times
+00:11:33.858751 /Devices/vga/VMSVGA/Reg/FbSizeRead        0 times
+00:11:33.858753 /Devices/vga/VMSVGA/Reg/FbStartRead        0 times
+00:11:33.858756 /Devices/vga/VMSVGA/Reg/GBMemSizeRead        0 times
+00:11:33.858759 /Devices/vga/VMSVGA/Reg/GmrDescriptorWrite        0 times
+00:11:33.858762 /Devices/vga/VMSVGA/Reg/GmrDescriptorWrite/Errors        0 times
+00:11:33.858765 /Devices/vga/VMSVGA/Reg/GmrDescriptorWrite/Free        0 times
+00:11:33.858768 /Devices/vga/VMSVGA/Reg/GmrIdRead        0 times
+00:11:33.858771 /Devices/vga/VMSVGA/Reg/GmrIdWrite        0 times
+00:11:33.858774 /Devices/vga/VMSVGA/Reg/GmrMaxDescriptorLengthRead        0 times
+00:11:33.858776 /Devices/vga/VMSVGA/Reg/GmrMaxIdsRead        1 times
+00:11:33.858779 /Devices/vga/VMSVGA/Reg/GmrsMaxPagesRead        1 times
+00:11:33.858782 /Devices/vga/VMSVGA/Reg/GreenMaskRead        0 times
+00:11:33.858784 /Devices/vga/VMSVGA/Reg/GuestIdRead        0 times
+00:11:33.858787 /Devices/vga/VMSVGA/Reg/GuestIdWrite        0 times
+00:11:33.858790 /Devices/vga/VMSVGA/Reg/HeightRead        0 times
+00:11:33.858792 /Devices/vga/VMSVGA/Reg/HeightWrite        0 times
+00:11:33.858795 /Devices/vga/VMSVGA/Reg/HostBitsPerPixelRead        0 times
+00:11:33.858798 /Devices/vga/VMSVGA/Reg/IdRead          1 times
+00:11:33.858801 /Devices/vga/VMSVGA/Reg/IdWrite         1 times
+00:11:33.858804 /Devices/vga/VMSVGA/Reg/IrqMaskRead        0 times
+00:11:33.858807 /Devices/vga/VMSVGA/Reg/IrqMaskWrite        1 times
+00:11:33.858846 /Devices/vga/VMSVGA/Reg/MaxHeightRead        1 times
+00:11:33.858852 /Devices/vga/VMSVGA/Reg/MaxPrimBBMemRead        0 times
+00:11:33.858855 /Devices/vga/VMSVGA/Reg/MaxWidthRead        1 times
+00:11:33.858857 /Devices/vga/VMSVGA/Reg/MemRegsRead        1 times
+00:11:33.858860 /Devices/vga/VMSVGA/Reg/MemSizeRead        1 times
+00:11:33.858863 /Devices/vga/VMSVGA/Reg/MemStartRead        0 times
+00:11:33.858865 /Devices/vga/VMSVGA/Reg/MemorySizeRead        1 times
+00:11:33.858868 /Devices/vga/VMSVGA/Reg/MobMaxSizeRead        0 times
+00:11:33.858871 /Devices/vga/VMSVGA/Reg/NumDisplaysRead        0 times
+00:11:33.858873 /Devices/vga/VMSVGA/Reg/NumDisplaysWrite        0 times
+00:11:33.858876 /Devices/vga/VMSVGA/Reg/NumGuestDisplaysRead        0 times
+00:11:33.858879 /Devices/vga/VMSVGA/Reg/NumGuestDisplaysWrite        0 times
+00:11:33.858881 /Devices/vga/VMSVGA/Reg/PaletteRead        0 times
+00:11:33.858884 /Devices/vga/VMSVGA/Reg/PaletteWrite        0 times
+00:11:33.858887 /Devices/vga/VMSVGA/Reg/PitchLockRead        0 times
+00:11:33.858890 /Devices/vga/VMSVGA/Reg/PitchLockWrite        0 times
+00:11:33.858892 /Devices/vga/VMSVGA/Reg/PseudoColorWrite        0 times
+00:11:33.858895 /Devices/vga/VMSVGA/Reg/PsuedoColorRead        0 times
+00:11:33.858897 /Devices/vga/VMSVGA/Reg/ReadOnlyWrite        0 times
+00:11:33.858900 /Devices/vga/VMSVGA/Reg/RedMaskRead        0 times
+00:11:33.858903 /Devices/vga/VMSVGA/Reg/ScratchRead        0 times
+00:11:33.858906 /Devices/vga/VMSVGA/Reg/ScratchSizeRead        0 times
+00:11:33.858908 /Devices/vga/VMSVGA/Reg/ScratchWrite        0 times
+00:11:33.858911 /Devices/vga/VMSVGA/Reg/ScrnTgtMaxHeightRead        0 times
+00:11:33.858914 /Devices/vga/VMSVGA/Reg/ScrnTgtMaxWidthRead        0 times
+00:11:33.858917 /Devices/vga/VMSVGA/Reg/SyncRead        0 times
+00:11:33.858919 /Devices/vga/VMSVGA/Reg/SyncWrite        0 times
+00:11:33.858922 /Devices/vga/VMSVGA/Reg/TopRead         0 times
+00:11:33.858925 /Devices/vga/VMSVGA/Reg/TopWrite        0 times
+00:11:33.858928 /Devices/vga/VMSVGA/Reg/TracesRead        1 times
+00:11:33.858930 /Devices/vga/VMSVGA/Reg/TracesWrite        1 times
+00:11:33.858933 /Devices/vga/VMSVGA/Reg/UnknownRead        0 times
+00:11:33.858936 /Devices/vga/VMSVGA/Reg/UnknownWrite        0 times
+00:11:33.858939 /Devices/vga/VMSVGA/Reg/VramSizeRead        1 times
+00:11:33.858942 /Devices/vga/VMSVGA/Reg/WidthRead        0 times
+00:11:33.858944 /Devices/vga/VMSVGA/Reg/WidthWrite        0 times
+00:11:33.858947 /Devices/vga/VMSVGA/Reg/WriteOnlyRead        0 times
+00:11:33.858950 /Drivers/AUDIO-0/TotalStreamsCreated        1 count
+00:11:33.858953 /Drivers/AUDIO-1/TotalStreamsCreated        0 count
+00:11:33.858956 /Drivers/AUDIO-2/TotalStreamsCreated        0 count
+00:11:33.858959 /Drivers/IntNet-0/BadFrames             0 count
+00:11:33.858962 /Drivers/IntNet-0/Bytes/Received   105914 bytes
+00:11:33.858964 /Drivers/IntNet-0/Bytes/Sent        65369 bytes
+00:11:33.858967 /Drivers/IntNet-0/Overflows/Recv        0 count
+00:11:33.858970 /Drivers/IntNet-0/Overflows/Sent        0 count
+00:11:33.858973 /Drivers/IntNet-0/Packets/Lost          0 count
+00:11:33.858975 /Drivers/IntNet-0/Packets/Received      622 count
+00:11:33.858978 /Drivers/IntNet-0/Packets/Received-Gso        0 count
+00:11:33.858981 /Drivers/IntNet-0/Packets/Sent        268 count
+00:11:33.858984 /Drivers/IntNet-0/Packets/Sent-Gso        0 count
+00:11:33.858987 /Drivers/IntNet-0/Packets/Sent-R0        0 count
+00:11:33.858990 /Drivers/IntNet-0/Recv1                 0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.858993 /Drivers/IntNet-0/Recv2                 0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.858996 /Drivers/IntNet-0/Reserved              0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.859000 /Drivers/IntNet-0/Send1              9456 ticks/call (     2534448 ticks,     268 calls, max     89762, min    1054)
+00:11:33.859003 /Drivers/IntNet-0/Send2                 0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.859008 /Drivers/IntNet-0/XmitProcessRing        0 count
+00:11:33.859012 /Drivers/IntNet-0/XmitWakeup-R0         0 count
+00:11:33.859015 /Drivers/IntNet-0/XmitWakeup-R3         0 count
+00:11:33.859017 /Drivers/IntNet-0/YieldNok              0 count
+00:11:33.859020 /Drivers/IntNet-0/YieldOk               0 count
+00:11:33.859027 /EM/CPU0/ExitHashing/Used               0 times
+00:11:33.859031 /EM/CPU0/ExitOpt/Exec                   0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.859034 /EM/CPU0/ExitOpt/ExecInstructions        0 times
+00:11:33.859037 /EM/CPU0/ExitOpt/ExecSavedExit          0 times
+00:11:33.859039 /EM/CPU0/ExitOpt/Probe                  0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.859043 /EM/CPU0/ExitOpt/ProbeInstructions        0 times
+00:11:33.859046 /EM/CPU0/ExitOpt/ProbedExecWithMax        0 times
+00:11:33.859048 /EM/CPU0/ExitOpt/ProbedNormal           0 times
+00:11:33.859051 /EM/CPU0/ExitOpt/ProbedToRing3          0 times
+00:11:33.859057 /EM/CPU1/ExitHashing/Used               0 times
+00:11:33.859060 /EM/CPU1/ExitOpt/Exec                   0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.859063 /EM/CPU1/ExitOpt/ExecInstructions        0 times
+00:11:33.859066 /EM/CPU1/ExitOpt/ExecSavedExit          0 times
+00:11:33.859069 /EM/CPU1/ExitOpt/Probe                  0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.859073 /EM/CPU1/ExitOpt/ProbeInstructions        0 times
+00:11:33.859076 /EM/CPU1/ExitOpt/ProbedExecWithMax        0 times
+00:11:33.859078 /EM/CPU1/ExitOpt/ProbedNormal           0 times
+00:11:33.859081 /EM/CPU1/ExitOpt/ProbedToRing3          0 times
+00:11:33.859085 /GIM/HyperV/0/Stimer0_Fired             0 times
+00:11:33.859087 /GIM/HyperV/0/Stimer1_Fired             0 times
+00:11:33.859090 /GIM/HyperV/0/Stimer2_Fired             0 times
+00:11:33.859093 /GIM/HyperV/0/Stimer3_Fired             0 times
+00:11:33.859096 /GIM/HyperV/1/Stimer0_Fired             0 times
+00:11:33.859098 /GIM/HyperV/1/Stimer1_Fired             0 times
+00:11:33.859101 /GIM/HyperV/1/Stimer2_Fired             0 times
+00:11:33.859104 /GIM/HyperV/1/Stimer3_Fired             0 times
+00:11:33.859107 /GIM/Hypercalls                         1 times
+00:11:33.859110 /GMM/ChunkTlbHits                   15635 times
+00:11:33.859113 /GMM/ChunkTlbMisses                  1479 times
+00:11:33.859124 /GMM/VM/Allocated/cBasePages      1048677 pages
+00:11:33.859127 /GMM/VM/Allocated/cFixedPages           0 pages
+00:11:33.859130 /GMM/VM/Allocated/cShadowPages          0 pages
+00:11:33.859133 /GMM/VM/Reserved/cBasePages       1048679 pages
+00:11:33.859136 /GMM/VM/Reserved/cFixedPages        34310 pages
+00:11:33.859139 /GMM/VM/Reserved/cShadowPages           1 pages
+00:11:33.859142 /GMM/VM/cBalloonedPages                 0 pages
+00:11:33.859145 /GMM/VM/cMaxBalloonedPages              0 pages
+00:11:33.859148 /GMM/VM/cPrivatePages             1048677 pages
+00:11:33.859151 /GMM/VM/cReqActuallyBalloonedPages        0 pages
+00:11:33.859153 /GMM/VM/cReqBalloonedPages              0 pages
+00:11:33.859156 /GMM/VM/cReqDeflatePages                0 pages
+00:11:33.859159 /GMM/VM/cShareableModules               0 count
+00:11:33.859162 /GMM/VM/cSharedPages                    0 pages
+00:11:33.859165 /GMM/VM/enmPolicy                       1 
+00:11:33.859168 /GMM/VM/enmPriority                     2 
+00:11:33.859171 /GMM/VM/fBallooningEnabled       false    
+00:11:33.859174 /GMM/VM/fMayAllocate             true     
+00:11:33.859177 /GMM/VM/fSharedPagingEnabled     false    
+00:11:33.859180 /GMM/cAllocatedPages              1083082 pages
+00:11:33.859183 /GMM/cBalloonedPages                    0 pages
+00:11:33.859186 /GMM/cChunks                         2117 count
+00:11:33.859189 /GMM/cDuplicatePages                    0 pages
+00:11:33.859192 /GMM/cFreedChunks                    3075 count
+00:11:33.859196 /GMM/cLeftBehindSharedPages             0 pages
+00:11:33.859200 /GMM/cMaxPages                   4294967295 pages
+00:11:33.859204 /GMM/cOverCommittedPages                0 pages
+00:11:33.859206 /GMM/cReservedPages               1248474 pages
+00:11:33.859209 /GMM/cShareableModules                  0 count
+00:11:33.859212 /GMM/cSharedPages                       0 pages
+00:11:33.859215 /GMM/idFreeGeneration                2948 
+00:11:33.859587 /GVMM/EMTs                              4 count
+00:11:33.859594 /GVMM/HostCPUs                          4 count
+00:11:33.859597 /GVMM/HostCpus/0                        0 
+00:11:33.859600 /GVMM/HostCpus/0/CurTimerHz             0 Hz
+00:11:33.859602 /GVMM/HostCpus/0/DesiredHz              0 Hz
+00:11:33.859605 /GVMM/HostCpus/0/PPTChanges             0 times
+00:11:33.859608 /GVMM/HostCpus/0/PPTStarts              0 times
+00:11:33.859611 /GVMM/HostCpus/0/idxCpuSet              0 
+00:11:33.859613 /GVMM/HostCpus/1                        1 
+00:11:33.859616 /GVMM/HostCpus/1/CurTimerHz             0 Hz
+00:11:33.859619 /GVMM/HostCpus/1/DesiredHz              0 Hz
+00:11:33.859621 /GVMM/HostCpus/1/PPTChanges             0 times
+00:11:33.859624 /GVMM/HostCpus/1/PPTStarts              0 times
+00:11:33.859627 /GVMM/HostCpus/1/idxCpuSet              1 
+00:11:33.859629 /GVMM/HostCpus/2                        2 
+00:11:33.859632 /GVMM/HostCpus/2/CurTimerHz             0 Hz
+00:11:33.859635 /GVMM/HostCpus/2/DesiredHz              0 Hz
+00:11:33.859637 /GVMM/HostCpus/2/PPTChanges             0 times
+00:11:33.859640 /GVMM/HostCpus/2/PPTStarts              0 times
+00:11:33.859643 /GVMM/HostCpus/2/idxCpuSet              2 
+00:11:33.859645 /GVMM/HostCpus/3                        3 
+00:11:33.859648 /GVMM/HostCpus/3/CurTimerHz             0 Hz
+00:11:33.859651 /GVMM/HostCpus/3/DesiredHz              0 Hz
+00:11:33.859653 /GVMM/HostCpus/3/PPTChanges             0 times
+00:11:33.859656 /GVMM/HostCpus/3/PPTStarts              0 times
+00:11:33.859659 /GVMM/HostCpus/3/idxCpuSet              3 
+00:11:33.859662 /GVMM/Sum/HaltBlocking            3070205 calls
+00:11:33.859665 /GVMM/Sum/HaltCalls               3070398 calls
+00:11:33.859668 /GVMM/Sum/HaltNotBlocking             196 calls
+00:11:33.859671 /GVMM/Sum/HaltTimeouts            2194756 calls
+00:11:33.859673 /GVMM/Sum/HaltWakeUps                   0 calls
+00:11:33.859676 /GVMM/Sum/PokeCalls                195644 calls
+00:11:33.859679 /GVMM/Sum/PokeNotBusy                9368 calls
+00:11:33.859682 /GVMM/Sum/PollCalls                133020 calls
+00:11:33.859685 /GVMM/Sum/PollHalts                     0 calls
+00:11:33.859688 /GVMM/Sum/PollWakeUps                   0 calls
+00:11:33.859691 /GVMM/Sum/WakeUpCalls              876805 calls
+00:11:33.859694 /GVMM/Sum/WakeUpNotHalted            5217 calls
+00:11:33.859696 /GVMM/Sum/WakeUpWakeUps                 0 calls
+00:11:33.859700 /GVMM/VCpus/0/Start                     0 ticks/call (           0 ticks,       0 calls, max         0, min       0)
+00:11:33.859703 /GVMM/VCpus/0/Stop                      0 ticks/call (           0 ticks,       0 calls, max         0, min       0)
+00:11:33.859706 /GVMM/VCpus/0/cWakeUpTimerCanceled        0 times
+00:11:33.859709 /GVMM/VCpus/0/cWakeUpTimerHits          0 times
+00:11:33.859712 /GVMM/VCpus/0/cWakeUpTimerMisses        0 times
+00:11:33.859714 /GVMM/VCpus/0/cWakeUpTimerSameCpu        0 times
+00:11:33.859717 /GVMM/VCpus/1/Start                     0 ticks/call (           0 ticks,       0 calls, max         0, min       0)
+00:11:33.859721 /GVMM/VCpus/1/Stop                      0 ticks/call (           0 ticks,       0 calls, max         0, min       0)
+00:11:33.859724 /GVMM/VCpus/1/cWakeUpTimerCanceled        0 times
+00:11:33.859726 /GVMM/VCpus/1/cWakeUpTimerHits          0 times
+00:11:33.859729 /GVMM/VCpus/1/cWakeUpTimerMisses        0 times
+00:11:33.859732 /GVMM/VCpus/1/cWakeUpTimerSameCpu        0 times
+00:11:33.859735 /GVMM/VM/HaltBlocking             1496550 calls
+00:11:33.859739 /GVMM/VM/HaltCalls                1496554 calls
+00:11:33.859744 /GVMM/VM/HaltNotBlocking                3 calls
+00:11:33.859747 /GVMM/VM/HaltTimeouts              650416 calls
+00:11:33.859750 /GVMM/VM/HaltWakeUps                    0 calls
+00:11:33.859753 /GVMM/VM/PokeCalls                 193818 calls
+00:11:33.859756 /GVMM/VM/PokeNotBusy                 9226 calls
+00:11:33.859759 /GVMM/VM/PollCalls                    180 calls
+00:11:33.859762 /GVMM/VM/PollHalts                      0 calls
+00:11:33.859765 /GVMM/VM/PollWakeUps                    0 calls
+00:11:33.859768 /GVMM/VM/WakeUpCalls               847411 calls
+00:11:33.859771 /GVMM/VM/WakeUpNotHalted             4758 calls
+00:11:33.859773 /GVMM/VM/WakeUpWakeUps                  0 calls
+00:11:33.859776 /GVMM/VMs                               2 count
+00:11:33.859780 /HGCM/FailedPageListLocking             0 count
+00:11:33.859782 /HGCM/LargeCmdAllocs                    1 count
+00:11:33.859786 /HGCM/MsgArrival                    47403 ticks/call (    16449185 ticks,     347 calls, max    922310, min   10808)
+00:11:33.859790 /HGCM/MsgCompletion                 55549 ticks/call (    35162578 ticks,     633 calls, max    889030, min     832)
+00:11:33.859793 /HGCM/MsgTotal                   13433895793 ticks/call (4661561840442 ticks,     347 calls, max 2174393332834, min   44212)
+00:11:33.859798 /HM/CPU0/Exit/HostNmiInGC               0 times
+00:11:33.859801 /HM/CPU0/Exit/HostNmiInGCIpi            0 times
+00:11:33.859803 /HM/CPU0/Exit/PreemptTimer         182008 times
+00:11:33.859806 /HM/CPU0/Exit/Trap/Gst/#AC              0 times
+00:11:33.859809 /HM/CPU0/Exit/Trap/Gst/#AC-split-lock        0 times
+00:11:33.859812 /HM/CPU0/ImportGuestStateFallback        0 times
+00:11:33.859815 /HM/CPU0/PreemptTimer              182008 times
+00:11:33.859818 /HM/CPU0/PreemptTimer/RecalcingDeadline  1133888 times
+00:11:33.859820 /HM/CPU0/PreemptTimer/RecalcingDeadlineExpired    63531 times
+00:11:33.859823 /HM/CPU0/PreemptTimer/ReusingDeadline   165095 times
+00:11:33.859826 /HM/CPU0/PreemptTimer/ReusingDeadlineExpired   164905 times
+00:11:33.859829 /HM/CPU0/ReadToTransientFallback        0 times
+00:11:33.859832 /HM/CPU0/Switch/Preempting           2418 times
+00:11:33.859834 /HM/CPU1/Exit/HostNmiInGC               0 times
+00:11:33.859837 /HM/CPU1/Exit/HostNmiInGCIpi            0 times
+00:11:33.859840 /HM/CPU1/Exit/PreemptTimer          66106 times
+00:11:33.859843 /HM/CPU1/Exit/Trap/Gst/#AC              0 times
+00:11:33.859846 /HM/CPU1/Exit/Trap/Gst/#AC-split-lock        0 times
+00:11:33.859849 /HM/CPU1/ImportGuestStateFallback        0 times
+00:11:33.859851 /HM/CPU1/PreemptTimer               66106 times
+00:11:33.859854 /HM/CPU1/PreemptTimer/RecalcingDeadline   364183 times
+00:11:33.859857 /HM/CPU1/PreemptTimer/RecalcingDeadlineExpired    64070 times
+00:11:33.859860 /HM/CPU1/PreemptTimer/ReusingDeadline     5757 times
+00:11:33.859862 /HM/CPU1/PreemptTimer/ReusingDeadlineExpired     5757 times
+00:11:33.859865 /HM/CPU1/ReadToTransientFallback        0 times
+00:11:33.859868 /HM/CPU1/Switch/Preempting            539 times
+00:11:33.859871 /IEM/CPU0/CodeTlb-Misses                0 count
+00:11:33.859874 /IEM/CPU0/CodeTlb-PhysRev        ffffffffffff3800 
+00:11:33.859877 /IEM/CPU0/CodeTlb-Revision       fffff38000000000 
+00:11:33.859880 /IEM/CPU0/CodeTlb-SlowReads             0 
+00:11:33.859883 /IEM/CPU0/DataTlb-Misses                0 count
+00:11:33.859886 /IEM/CPU0/DataTlb-PhysRev        ffffffffffff3800 
+00:11:33.859889 /IEM/CPU0/DataTlb-Revision       fffff38000000000 
+00:11:33.859902 /IEM/CPU0/cInstructions             94713 count
+00:11:33.859906 /IEM/CPU0/cLongJumps                    0 bytes
+00:11:33.859909 /IEM/CPU0/cPendingCommit                0 bytes
+00:11:33.859912 /IEM/CPU0/cPotentialExits          143775 count
+00:11:33.859915 /IEM/CPU0/cRetAspectNotImplemented        0 count
+00:11:33.859917 /IEM/CPU0/cRetErrStatuses               0 count
+00:11:33.859920 /IEM/CPU0/cRetInfStatuses              94 count
+00:11:33.859923 /IEM/CPU0/cRetInstrNotImplemented        0 count
+00:11:33.859926 /IEM/CPU0/cbWritten                262951 bytes
+00:11:33.859930 /IEM/CPU1/CodeTlb-Misses                0 count
+00:11:33.859933 /IEM/CPU1/CodeTlb-PhysRev        ffffffffffff3800 
+00:11:33.859936 /IEM/CPU1/CodeTlb-Revision       fffff38000000000 
+00:11:33.859939 /IEM/CPU1/CodeTlb-SlowReads             0 
+00:11:33.859942 /IEM/CPU1/DataTlb-Misses                0 count
+00:11:33.859944 /IEM/CPU1/DataTlb-PhysRev        ffffffffffff3800 
+00:11:33.859947 /IEM/CPU1/DataTlb-Revision       fffff38000000000 
+00:11:33.859959 /IEM/CPU1/cInstructions            368436 count
+00:11:33.859962 /IEM/CPU1/cLongJumps                  116 bytes
+00:11:33.859964 /IEM/CPU1/cPendingCommit                0 bytes
+00:11:33.859967 /IEM/CPU1/cPotentialExits          375570 count
+00:11:33.859970 /IEM/CPU1/cRetAspectNotImplemented        0 count
+00:11:33.859973 /IEM/CPU1/cRetErrStatuses               0 count
+00:11:33.859975 /IEM/CPU1/cRetInfStatuses             190 count
+00:11:33.859978 /IEM/CPU1/cRetInstrNotImplemented        0 count
+00:11:33.859981 /IEM/CPU1/cbWritten                413258 bytes
+00:11:33.859984 /IOM/MmioMappingsStale                  0 ticks/call
+00:11:33.859987 /IOM/MmioTooDeepRecursion               0 times
+00:11:33.859989 /PDM/BlkCache/cbCached                  0 bytes
+00:11:33.859992 /PDM/BlkCache/cbCachedFru               0 bytes
+00:11:33.859995 /PDM/BlkCache/cbCachedMruIn             0 bytes
+00:11:33.859998 /PDM/BlkCache/cbCachedMruOut            0 bytes
+00:11:33.860000 /PDM/BlkCache/cbMax               5242880 bytes
+00:11:33.860004 /PDM/CritSects/00-AbortedEnters         0 times
+00:11:33.860006 /PDM/CritSects/00-EntersWhileAborting        0 times
+00:11:33.860009 /PDM/CritSects/00-Non-interruptible-Waits-VINF_SUCCESS        0 times
+00:11:33.860012 /PDM/CritSects/00-QueuedLeaves          0 times
+00:11:33.860015 /PDM/CritSects/00-VERR_INTERRUPTED        0 times
+00:11:33.860017 /PDM/CritSects/00-VERR_TIMEOUT          0 times
+00:11:33.860020 /PDM/CritSects/8237A#0Auto/ContentionR3        0 times
+00:11:33.860023 /PDM/CritSects/8237A#0Auto/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860026 /PDM/CritSects/8237A#0Auto/ContentionRZLock        0 times
+00:11:33.860029 /PDM/CritSects/8237A#0Auto/ContentionRZLockBusy        0 times
+00:11:33.860032 /PDM/CritSects/8237A#0Auto/ContentionRZUnlock        0 times
+00:11:33.860034 /PDM/CritSects/8237A#0Auto/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860038 /PDM/CritSects/AHCI#0/ContentionR3        3 times
+00:11:33.860040 /PDM/CritSects/AHCI#0/ContentionR3Wait    26566 ticks/time (       79698 ticks,       3 times, max     42418, min   10710)
+00:11:33.860044 /PDM/CritSects/AHCI#0/ContentionRZLock        2 times
+00:11:33.860046 /PDM/CritSects/AHCI#0/ContentionRZLockBusy        0 times
+00:11:33.860049 /PDM/CritSects/AHCI#0/ContentionRZUnlock        0 times
+00:11:33.860052 /PDM/CritSects/AHCI#0/ContentionRZWait    87266 ticks/time (      174533 ticks,       2 times, max    155066, min   19467)
+00:11:33.860056 /PDM/CritSects/E1000#0/ContentionR3        0 times
+00:11:33.860058 /PDM/CritSects/E1000#0/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860061 /PDM/CritSects/E1000#0/ContentionRZLock        0 times
+00:11:33.860064 /PDM/CritSects/E1000#0/ContentionRZLockBusy        0 times
+00:11:33.860067 /PDM/CritSects/E1000#0/ContentionRZUnlock        0 times
+00:11:33.860069 /PDM/CritSects/E1000#0/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860072 /PDM/CritSects/E1000#0RX/ContentionR3        0 times
+00:11:33.860075 /PDM/CritSects/E1000#0RX/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860078 /PDM/CritSects/E1000#0RX/ContentionRZLock        0 times
+00:11:33.860081 /PDM/CritSects/E1000#0RX/ContentionRZLockBusy        0 times
+00:11:33.860084 /PDM/CritSects/E1000#0RX/ContentionRZUnlock        0 times
+00:11:33.860088 /PDM/CritSects/E1000#0RX/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860091 /PDM/CritSects/E1000#0TX/ContentionR3        0 times
+00:11:33.860094 /PDM/CritSects/E1000#0TX/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860097 /PDM/CritSects/E1000#0TX/ContentionRZLock        0 times
+00:11:33.860099 /PDM/CritSects/E1000#0TX/ContentionRZLockBusy        0 times
+00:11:33.860102 /PDM/CritSects/E1000#0TX/ContentionRZUnlock        0 times
+00:11:33.860105 /PDM/CritSects/E1000#0TX/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860108 /PDM/CritSects/GIMDev#0Auto/ContentionR3        0 times
+00:11:33.860110 /PDM/CritSects/GIMDev#0Auto/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860114 /PDM/CritSects/GIMDev#0Auto/ContentionRZLock        0 times
+00:11:33.860116 /PDM/CritSects/GIMDev#0Auto/ContentionRZLockBusy        0 times
+00:11:33.860119 /PDM/CritSects/GIMDev#0Auto/ContentionRZUnlock        0 times
+00:11:33.860122 /PDM/CritSects/GIMDev#0Auto/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860125 /PDM/CritSects/HDA/ContentionR3         0 times
+00:11:33.860128 /PDM/CritSects/HDA/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860131 /PDM/CritSects/HDA/ContentionRZLock        0 times
+00:11:33.860134 /PDM/CritSects/HDA/ContentionRZLockBusy        0 times
+00:11:33.860136 /PDM/CritSects/HDA/ContentionRZUnlock        0 times
+00:11:33.860139 /PDM/CritSects/HDA/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860142 /PDM/CritSects/IntNetXmit_0/ContentionR3        0 times
+00:11:33.860145 /PDM/CritSects/IntNetXmit_0/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860148 /PDM/CritSects/IntNetXmit_0/ContentionRZLock        0 times
+00:11:33.860150 /PDM/CritSects/IntNetXmit_0/ContentionRZLockBusy        0 times
+00:11:33.860153 /PDM/CritSects/IntNetXmit_0/ContentionRZUnlock        0 times
+00:11:33.860156 /PDM/CritSects/IntNetXmit_0/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860159 /PDM/CritSects/NOP/ContentionR3         0 times
+00:11:33.860162 /PDM/CritSects/NOP/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860165 /PDM/CritSects/NOP/ContentionRZLock        0 times
+00:11:33.860168 /PDM/CritSects/NOP/ContentionRZLockBusy        0 times
+00:11:33.860170 /PDM/CritSects/NOP/ContentionRZUnlock        0 times
+00:11:33.860173 /PDM/CritSects/NOP/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860176 /PDM/CritSects/PDM/ContentionR3       939 times
+00:11:33.860179 /PDM/CritSects/PDM/ContentionR3Wait    74679 ticks/time (    70123660 ticks,     939 times, max   3864459, min    9910)
+00:11:33.860183 /PDM/CritSects/PDM/ContentionRZLock        3 times
+00:11:33.860185 /PDM/CritSects/PDM/ContentionRZLockBusy        0 times
+00:11:33.860188 /PDM/CritSects/PDM/ContentionRZUnlock        0 times
+00:11:33.860191 /PDM/CritSects/PDM/ContentionRZWait    37363 ticks/time (      112091 ticks,       3 times, max     50908, min   18544)
+00:11:33.860194 /PDM/CritSects/PGM/ContentionR3      1127 times
+00:11:33.860197 /PDM/CritSects/PGM/ContentionR3Wait   150559 ticks/time (   169680572 ticks,    1127 times, max   2113452, min    7612)
+00:11:33.860201 /PDM/CritSects/PGM/ContentionRZLock      610 times
+00:11:33.860204 /PDM/CritSects/PGM/ContentionRZLockBusy        0 times
+00:11:33.860207 /PDM/CritSects/PGM/ContentionRZUnlock        0 times
+00:11:33.860211 /PDM/CritSects/PGM/ContentionRZWait   152964 ticks/time (    93308063 ticks,     610 times, max    700420, min   15782)
+00:11:33.860215 /PDM/CritSects/TM VirtualSync Lock/ContentionR3     4731 times
+00:11:33.860218 /PDM/CritSects/TM VirtualSync Lock/ContentionR3Wait    79464 ticks/time (   375948804 ticks,    4731 times, max   1027807, min    7410)
+00:11:33.860222 /PDM/CritSects/TM VirtualSync Lock/ContentionRZLock        9 times
+00:11:33.860225 /PDM/CritSects/TM VirtualSync Lock/ContentionRZLockBusy    18326 times
+00:11:33.860228 /PDM/CritSects/TM VirtualSync Lock/ContentionRZUnlock        0 times
+00:11:33.860231 /PDM/CritSects/TM VirtualSync Lock/ContentionRZWait   124675 ticks/time (     1122076 ticks,       9 times, max    398500, min   18942)
+00:11:33.860235 /PDM/CritSects/TM real queue timer lock/ContentionR3        0 times
+00:11:33.860240 /PDM/CritSects/TM real queue timer lock/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860243 /PDM/CritSects/TM real queue timer lock/ContentionRZLock        0 times
+00:11:33.860246 /PDM/CritSects/TM real queue timer lock/ContentionRZLockBusy        0 times
+00:11:33.860249 /PDM/CritSects/TM real queue timer lock/ContentionRZUnlock        0 times
+00:11:33.860251 /PDM/CritSects/TM real queue timer lock/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860255 /PDM/CritSects/TM tsc queue timer lock/ContentionR3        0 times
+00:11:33.860257 /PDM/CritSects/TM tsc queue timer lock/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860261 /PDM/CritSects/TM tsc queue timer lock/ContentionRZLock        0 times
+00:11:33.860263 /PDM/CritSects/TM tsc queue timer lock/ContentionRZLockBusy        0 times
+00:11:33.860266 /PDM/CritSects/TM tsc queue timer lock/ContentionRZUnlock        0 times
+00:11:33.860269 /PDM/CritSects/TM tsc queue timer lock/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860272 /PDM/CritSects/TM virtual queue timer lock/ContentionR3      107 times
+00:11:33.860275 /PDM/CritSects/TM virtual queue timer lock/ContentionR3Wait    74321 ticks/time (     7432151 ticks,     100 times, max    394026, min    8872)
+00:11:33.860279 /PDM/CritSects/TM virtual queue timer lock/ContentionRZLock        0 times
+00:11:33.860282 /PDM/CritSects/TM virtual queue timer lock/ContentionRZLockBusy        0 times
+00:11:33.860284 /PDM/CritSects/TM virtual queue timer lock/ContentionRZUnlock        0 times
+00:11:33.860287 /PDM/CritSects/TM virtual queue timer lock/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860290 /PDM/CritSects/TM virtual_sync queue timer lock/ContentionR3        0 times
+00:11:33.860293 /PDM/CritSects/TM virtual_sync queue timer lock/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860296 /PDM/CritSects/TM virtual_sync queue timer lock/ContentionRZLock        0 times
+00:11:33.860299 /PDM/CritSects/TM virtual_sync queue timer lock/ContentionRZLockBusy        0 times
+00:11:33.860302 /PDM/CritSects/TM virtual_sync queue timer lock/ContentionRZUnlock        0 times
+00:11:33.860305 /PDM/CritSects/TM virtual_sync queue timer lock/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860308 /PDM/CritSects/VGA#0/ContentionR3       80 times
+00:11:33.860311 /PDM/CritSects/VGA#0/ContentionR3Wait  2446470 ticks/time (   195717674 ticks,      80 times, max   8052597, min   18928)
+00:11:33.860315 /PDM/CritSects/VGA#0/ContentionRZLock        1 times
+00:11:33.860317 /PDM/CritSects/VGA#0/ContentionRZLockBusy        0 times
+00:11:33.860320 /PDM/CritSects/VGA#0/ContentionRZUnlock        0 times
+00:11:33.860323 /PDM/CritSects/VGA#0/ContentionRZWait    94056 ticks/time (       94056 ticks,       1 times, max     94056, min   94056)
+00:11:33.860328 /PDM/CritSects/VGA#0_IRQ/ContentionR3        0 times
+00:11:33.860331 /PDM/CritSects/VGA#0_IRQ/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860334 /PDM/CritSects/VGA#0_IRQ/ContentionRZLock        0 times
+00:11:33.860337 /PDM/CritSects/VGA#0_IRQ/ContentionRZLockBusy        0 times
+00:11:33.860340 /PDM/CritSects/VGA#0_IRQ/ContentionRZUnlock        0 times
+00:11:33.860342 /PDM/CritSects/VGA#0_IRQ/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860346 /PDM/CritSects/VMMDev#0/ContentionR3        8 times
+00:11:33.860348 /PDM/CritSects/VMMDev#0/ContentionR3Wait   137035 ticks/time (     1096283 ticks,       8 times, max    862252, min   23758)
+00:11:33.860352 /PDM/CritSects/VMMDev#0/ContentionRZLock        0 times
+00:11:33.860355 /PDM/CritSects/VMMDev#0/ContentionRZLockBusy        0 times
+00:11:33.860358 /PDM/CritSects/VMMDev#0/ContentionRZUnlock        0 times
+00:11:33.860360 /PDM/CritSects/VMMDev#0/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860364 /PDM/CritSects/acpi#0/ContentionR3        0 times
+00:11:33.860366 /PDM/CritSects/acpi#0/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860370 /PDM/CritSects/acpi#0/ContentionRZLock        0 times
+00:11:33.860373 /PDM/CritSects/acpi#0/ContentionRZLockBusy        0 times
+00:11:33.860375 /PDM/CritSects/acpi#0/ContentionRZUnlock        0 times
+00:11:33.860378 /PDM/CritSects/acpi#0/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860381 /PDM/CritSects/mc146818#0Auto/ContentionR3       14 times
+00:11:33.860384 /PDM/CritSects/mc146818#0Auto/ContentionR3Wait    83596 ticks/time (     1170349 ticks,      14 times, max    322742, min   13144)
+00:11:33.860388 /PDM/CritSects/mc146818#0Auto/ContentionRZLock      254 times
+00:11:33.860390 /PDM/CritSects/mc146818#0Auto/ContentionRZLockBusy        0 times
+00:11:33.860393 /PDM/CritSects/mc146818#0Auto/ContentionRZUnlock        0 times
+00:11:33.860396 /PDM/CritSects/mc146818#0Auto/ContentionRZWait   110594 ticks/time (    28090939 ticks,     254 times, max    679633, min   15094)
+00:11:33.860399 /PDM/CritSects/pcarch#0Auto/ContentionR3        0 times
+00:11:33.860402 /PDM/CritSects/pcarch#0Auto/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860405 /PDM/CritSects/pcarch#0Auto/ContentionRZLock        0 times
+00:11:33.860408 /PDM/CritSects/pcarch#0Auto/ContentionRZLockBusy        0 times
+00:11:33.860411 /PDM/CritSects/pcarch#0Auto/ContentionRZUnlock        0 times
+00:11:33.860413 /PDM/CritSects/pcarch#0Auto/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860417 /PDM/CritSects/pcbios#0Auto/ContentionR3        0 times
+00:11:33.860419 /PDM/CritSects/pcbios#0Auto/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860422 /PDM/CritSects/pcbios#0Auto/ContentionRZLock        0 times
+00:11:33.860425 /PDM/CritSects/pcbios#0Auto/ContentionRZLockBusy        0 times
+00:11:33.860428 /PDM/CritSects/pcbios#0Auto/ContentionRZUnlock        0 times
+00:11:33.860431 /PDM/CritSects/pcbios#0Auto/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860434 /PDM/CritSects/pckbd#0Auto/ContentionR3        0 times
+00:11:33.860436 /PDM/CritSects/pckbd#0Auto/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860440 /PDM/CritSects/pckbd#0Auto/ContentionRZLock        0 times
+00:11:33.860442 /PDM/CritSects/pckbd#0Auto/ContentionRZLockBusy        0 times
+00:11:33.860445 /PDM/CritSects/pckbd#0Auto/ContentionRZUnlock        0 times
+00:11:33.860448 /PDM/CritSects/pckbd#0Auto/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860452 /PDM/CritSects/pit#0/ContentionR3        0 times
+00:11:33.860455 /PDM/CritSects/pit#0/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860459 /PDM/CritSects/pit#0/ContentionRZLock        0 times
+00:11:33.860462 /PDM/CritSects/pit#0/ContentionRZLockBusy        0 times
+00:11:33.860464 /PDM/CritSects/pit#0/ContentionRZUnlock        0 times
+00:11:33.860467 /PDM/CritSects/pit#0/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860471 /PDM/CritSects/usb-xhci#0Auto/ContentionR3        0 times
+00:11:33.860473 /PDM/CritSects/usb-xhci#0Auto/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860477 /PDM/CritSects/usb-xhci#0Auto/ContentionRZLock        0 times
+00:11:33.860480 /PDM/CritSects/usb-xhci#0Auto/ContentionRZLockBusy        0 times
+00:11:33.860482 /PDM/CritSects/usb-xhci#0Auto/ContentionRZUnlock        0 times
+00:11:33.860485 /PDM/CritSects/usb-xhci#0Auto/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860488 /PDM/CritSects/xHCIIntr#0/ContentionR3        0 times
+00:11:33.860491 /PDM/CritSects/xHCIIntr#0/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860494 /PDM/CritSects/xHCIIntr#0/ContentionRZLock        0 times
+00:11:33.860497 /PDM/CritSects/xHCIIntr#0/ContentionRZLockBusy        0 times
+00:11:33.860500 /PDM/CritSects/xHCIIntr#0/ContentionRZUnlock        0 times
+00:11:33.860503 /PDM/CritSects/xHCIIntr#0/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860506 /PDM/CritSects/xHCIIntr#1/ContentionR3        0 times
+00:11:33.860509 /PDM/CritSects/xHCIIntr#1/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860512 /PDM/CritSects/xHCIIntr#1/ContentionRZLock        0 times
+00:11:33.860514 /PDM/CritSects/xHCIIntr#1/ContentionRZLockBusy        0 times
+00:11:33.860517 /PDM/CritSects/xHCIIntr#1/ContentionRZUnlock        0 times
+00:11:33.860520 /PDM/CritSects/xHCIIntr#1/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860523 /PDM/CritSects/xHCIIntr#2/ContentionR3        0 times
+00:11:33.860525 /PDM/CritSects/xHCIIntr#2/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860528 /PDM/CritSects/xHCIIntr#2/ContentionRZLock        0 times
+00:11:33.860531 /PDM/CritSects/xHCIIntr#2/ContentionRZLockBusy        0 times
+00:11:33.860534 /PDM/CritSects/xHCIIntr#2/ContentionRZUnlock        0 times
+00:11:33.860536 /PDM/CritSects/xHCIIntr#2/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860540 /PDM/CritSects/xHCIIntr#3/ContentionR3        0 times
+00:11:33.860542 /PDM/CritSects/xHCIIntr#3/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860545 /PDM/CritSects/xHCIIntr#3/ContentionRZLock        0 times
+00:11:33.860548 /PDM/CritSects/xHCIIntr#3/ContentionRZLockBusy        0 times
+00:11:33.860551 /PDM/CritSects/xHCIIntr#3/ContentionRZUnlock        0 times
+00:11:33.860553 /PDM/CritSects/xHCIIntr#3/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860557 /PDM/CritSects/xHCIIntr#4/ContentionR3        0 times
+00:11:33.860559 /PDM/CritSects/xHCIIntr#4/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860562 /PDM/CritSects/xHCIIntr#4/ContentionRZLock        0 times
+00:11:33.860565 /PDM/CritSects/xHCIIntr#4/ContentionRZLockBusy        0 times
+00:11:33.860568 /PDM/CritSects/xHCIIntr#4/ContentionRZUnlock        0 times
+00:11:33.860570 /PDM/CritSects/xHCIIntr#4/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860574 /PDM/CritSects/xHCIIntr#5/ContentionR3        0 times
+00:11:33.860578 /PDM/CritSects/xHCIIntr#5/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860581 /PDM/CritSects/xHCIIntr#5/ContentionRZLock        0 times
+00:11:33.860583 /PDM/CritSects/xHCIIntr#5/ContentionRZLockBusy        0 times
+00:11:33.860586 /PDM/CritSects/xHCIIntr#5/ContentionRZUnlock        0 times
+00:11:33.860588 /PDM/CritSects/xHCIIntr#5/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860592 /PDM/CritSects/xHCIIntr#6/ContentionR3        0 times
+00:11:33.860594 /PDM/CritSects/xHCIIntr#6/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860598 /PDM/CritSects/xHCIIntr#6/ContentionRZLock        0 times
+00:11:33.860600 /PDM/CritSects/xHCIIntr#6/ContentionRZLockBusy        0 times
+00:11:33.860603 /PDM/CritSects/xHCIIntr#6/ContentionRZUnlock        0 times
+00:11:33.860606 /PDM/CritSects/xHCIIntr#6/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860609 /PDM/CritSects/xHCIIntr#7/ContentionR3        0 times
+00:11:33.860611 /PDM/CritSects/xHCIIntr#7/ContentionR3Wait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860614 /PDM/CritSects/xHCIIntr#7/ContentionRZLock        0 times
+00:11:33.860617 /PDM/CritSects/xHCIIntr#7/ContentionRZLockBusy        0 times
+00:11:33.860620 /PDM/CritSects/xHCIIntr#7/ContentionRZUnlock        0 times
+00:11:33.860622 /PDM/CritSects/xHCIIntr#7/ContentionRZWait        0 ticks/time (           0 ticks,       0 times, max         0, min      -1)
+00:11:33.860625 /PDM/CritSectsRw/00-EnterSharedWhileAborting        0 times
+00:11:33.860628 /PDM/CritSectsRw/00-Excl-Non-interruptible-Waits-VINF_SUCCESS        0 times
+00:11:33.860631 /PDM/CritSectsRw/00-Excl-VERR_INTERRUPTED        0 times
+00:11:33.860634 /PDM/CritSectsRw/00-Excl-VERR_TIMEOUT        0 times
+00:11:33.860636 /PDM/CritSectsRw/00-Shared-Non-interruptible-Waits-VINF_SUCCESS        0 times
+00:11:33.860639 /PDM/CritSectsRw/00-Shared-VERR_INTERRUPTED        0 times
+00:11:33.860642 /PDM/CritSectsRw/00-Shared-VERR_TIMEOUT        0 times
+00:11:33.860645 /PDM/CritSectsRw/IOM Lock/ContentionR3EnterExcl        1 times
+00:11:33.860648 /PDM/CritSectsRw/IOM Lock/ContentionR3EnterShared        0 times
+00:11:33.860651 /PDM/CritSectsRw/IOM Lock/ContentionR3LeaveExcl        4 times
+00:11:33.860653 /PDM/CritSectsRw/IOM Lock/ContentionRZEnterExcl        0 times
+00:11:33.860656 /PDM/CritSectsRw/IOM Lock/ContentionRZEnterShared        0 times
+00:11:33.860658 /PDM/CritSectsRw/IOM Lock/ContentionRZLeaveExcl        0 times
+00:11:33.860661 /PDM/CritSectsRw/IOM Lock/ContentionRZLeaveShared        1 times
+00:11:33.860664 /PDM/CritSectsRw/IOM Lock/R3EnterExcl      127 times
+00:11:33.860667 /PDM/CritSectsRw/IOM Lock/R3EnterShared    24522 times
+00:11:33.860670 /PDM/CritSectsRw/IOM Lock/RZEnterExcl        0 times
+00:11:33.860673 /PDM/CritSectsRw/IOM Lock/RZEnterShared  7141050 times
+00:11:33.860676 /PDM/CritSectsRw/TM real queue alloc lock/ContentionR3EnterExcl        0 times
+00:11:33.860679 /PDM/CritSectsRw/TM real queue alloc lock/ContentionR3EnterShared        0 times
+00:11:33.860681 /PDM/CritSectsRw/TM real queue alloc lock/ContentionR3LeaveExcl        0 times
+00:11:33.860684 /PDM/CritSectsRw/TM real queue alloc lock/ContentionRZEnterExcl        0 times
+00:11:33.860687 /PDM/CritSectsRw/TM real queue alloc lock/ContentionRZEnterShared        0 times
+00:11:33.860690 /PDM/CritSectsRw/TM real queue alloc lock/ContentionRZLeaveExcl        0 times
+00:11:33.860692 /PDM/CritSectsRw/TM real queue alloc lock/ContentionRZLeaveShared        0 times
+00:11:33.860695 /PDM/CritSectsRw/TM real queue alloc lock/R3EnterExcl        8 times
+00:11:33.860698 /PDM/CritSectsRw/TM real queue alloc lock/R3EnterShared        1 times
+00:11:33.860701 /PDM/CritSectsRw/TM real queue alloc lock/RZEnterExcl        0 times
+00:11:33.860705 /PDM/CritSectsRw/TM real queue alloc lock/RZEnterShared        0 times
+00:11:33.860708 /PDM/CritSectsRw/TM tsc queue alloc lock/ContentionR3EnterExcl        0 times
+00:11:33.860710 /PDM/CritSectsRw/TM tsc queue alloc lock/ContentionR3EnterShared        0 times
+00:11:33.860713 /PDM/CritSectsRw/TM tsc queue alloc lock/ContentionR3LeaveExcl        0 times
+00:11:33.860716 /PDM/CritSectsRw/TM tsc queue alloc lock/ContentionRZEnterExcl        0 times
+00:11:33.860719 /PDM/CritSectsRw/TM tsc queue alloc lock/ContentionRZEnterShared        0 times
+00:11:33.860722 /PDM/CritSectsRw/TM tsc queue alloc lock/ContentionRZLeaveExcl        0 times
+00:11:33.860725 /PDM/CritSectsRw/TM tsc queue alloc lock/ContentionRZLeaveShared        0 times
+00:11:33.860728 /PDM/CritSectsRw/TM tsc queue alloc lock/R3EnterExcl        0 times
+00:11:33.860730 /PDM/CritSectsRw/TM tsc queue alloc lock/R3EnterShared        1 times
+00:11:33.860733 /PDM/CritSectsRw/TM tsc queue alloc lock/RZEnterExcl        0 times
+00:11:33.860736 /PDM/CritSectsRw/TM tsc queue alloc lock/RZEnterShared        0 times
+00:11:33.860739 /PDM/CritSectsRw/TM virtual queue alloc lock/ContentionR3EnterExcl        0 times
+00:11:33.860742 /PDM/CritSectsRw/TM virtual queue alloc lock/ContentionR3EnterShared        0 times
+00:11:33.860744 /PDM/CritSectsRw/TM virtual queue alloc lock/ContentionR3LeaveExcl        0 times
+00:11:33.860748 /PDM/CritSectsRw/TM virtual queue alloc lock/ContentionRZEnterExcl        0 times
+00:11:33.860750 /PDM/CritSectsRw/TM virtual queue alloc lock/ContentionRZEnterShared        0 times
+00:11:33.860753 /PDM/CritSectsRw/TM virtual queue alloc lock/ContentionRZLeaveExcl        0 times
+00:11:33.860756 /PDM/CritSectsRw/TM virtual queue alloc lock/ContentionRZLeaveShared        0 times
+00:11:33.860758 /PDM/CritSectsRw/TM virtual queue alloc lock/R3EnterExcl       12 times
+00:11:33.860761 /PDM/CritSectsRw/TM virtual queue alloc lock/R3EnterShared        1 times
+00:11:33.860764 /PDM/CritSectsRw/TM virtual queue alloc lock/RZEnterExcl        0 times
+00:11:33.860767 /PDM/CritSectsRw/TM virtual queue alloc lock/RZEnterShared        0 times
+00:11:33.860770 /PDM/CritSectsRw/TM virtual_sync queue alloc lock/ContentionR3EnterExcl        0 times
+00:11:33.860773 /PDM/CritSectsRw/TM virtual_sync queue alloc lock/ContentionR3EnterShared        0 times
+00:11:33.860775 /PDM/CritSectsRw/TM virtual_sync queue alloc lock/ContentionR3LeaveExcl        0 times
+00:11:33.860778 /PDM/CritSectsRw/TM virtual_sync queue alloc lock/ContentionRZEnterExcl        0 times
+00:11:33.860781 /PDM/CritSectsRw/TM virtual_sync queue alloc lock/ContentionRZEnterShared        0 times
+00:11:33.860783 /PDM/CritSectsRw/TM virtual_sync queue alloc lock/ContentionRZLeaveExcl        0 times
+00:11:33.860786 /PDM/CritSectsRw/TM virtual_sync queue alloc lock/ContentionRZLeaveShared        0 times
+00:11:33.860789 /PDM/CritSectsRw/TM virtual_sync queue alloc lock/R3EnterExcl       15 times
+00:11:33.860792 /PDM/CritSectsRw/TM virtual_sync queue alloc lock/R3EnterShared        1 times
+00:11:33.860795 /PDM/CritSectsRw/TM virtual_sync queue alloc lock/RZEnterExcl        0 times
+00:11:33.860797 /PDM/CritSectsRw/TM virtual_sync queue alloc lock/RZEnterShared        0 times
+00:11:33.860800 /PDM/Queue/DevHlp/AllocFailures         0 times
+00:11:33.860803 /PDM/Queue/DevHlp/Flush                 0 calls
+00:11:33.860806 /PDM/Queue/DevHlp/FlushLeftovers        0 times
+00:11:33.860809 /PDM/Queue/DevHlp/Insert                0 calls
+00:11:33.860812 /PDM/Queue/DevHlp/cItems               16 count
+00:11:33.860815 /PDM/Queue/DevHlp/cbItem               56 bytes
+00:11:33.860818 /PDM/Queue/DevHlp/rcOkay                0 
+00:11:33.860821 /PDM/Queue/Keyboard/AllocFailures        0 times
+00:11:33.860823 /PDM/Queue/Keyboard/Flush               0 calls
+00:11:33.860826 /PDM/Queue/Keyboard/FlushLeftovers        0 times
+00:11:33.860829 /PDM/Queue/Keyboard/Insert             87 calls
+00:11:33.860833 /PDM/Queue/Keyboard/cItems             64 count
+00:11:33.860837 /PDM/Queue/Keyboard/cbItem             16 bytes
+00:11:33.860840 /PDM/Queue/Keyboard/rcOkay              0 
+00:11:33.860843 /PDM/Queue/Mouse/AllocFailures          0 times
+00:11:33.860845 /PDM/Queue/Mouse/Flush                  0 calls
+00:11:33.860848 /PDM/Queue/Mouse/FlushLeftovers         0 times
+00:11:33.860851 /PDM/Queue/Mouse/Insert                41 calls
+00:11:33.860854 /PDM/Queue/Mouse/cItems               128 count
+00:11:33.860857 /PDM/Queue/Mouse/cbItem                32 bytes
+00:11:33.860860 /PDM/Queue/Mouse/rcOkay                 0 
+00:11:33.860876 /PDM/Queue/Mouse_1/AllocFailures        0 times
+00:11:33.860878 /PDM/Queue/Mouse_1/Flush                0 calls
+00:11:33.860881 /PDM/Queue/Mouse_1/FlushLeftovers        0 times
+00:11:33.860884 /PDM/Queue/Mouse_1/Insert               0 calls
+00:11:33.860886 /PDM/Queue/Mouse_1/cItems             128 count
+00:11:33.860889 /PDM/Queue/Mouse_1/cbItem              32 bytes
+00:11:33.860892 /PDM/Queue/Mouse_1/rcOkay               0 
+00:11:33.860895 /PDM/Queue/SCSI-Eject/AllocFailures        0 times
+00:11:33.860898 /PDM/Queue/SCSI-Eject/Flush             0 calls
+00:11:33.860900 /PDM/Queue/SCSI-Eject/FlushLeftovers        0 times
+00:11:33.860918 /PDM/Queue/SCSI-Eject/Insert            0 calls
+00:11:33.860921 /PDM/Queue/SCSI-Eject/cItems            1 count
+00:11:33.860923 /PDM/Queue/SCSI-Eject/cbItem           24 bytes
+00:11:33.860926 /PDM/Queue/SCSI-Eject/rcOkay            0 
+00:11:33.860929 /PDM/Tasks/000-E1000-Xmit-retriggered        9 times
+00:11:33.860932 /PDM/Tasks/000-E1000-Xmit-runs        260 times
+00:11:33.860935 /PDM/Tasks/001-HDA CORB DMA-retriggered       90 times
+00:11:33.860938 /PDM/Tasks/001-HDA CORB DMA-runs      744 times
+00:11:33.860942 /PGM/CPU0/cA20Changes                   2 times
+00:11:33.860945 /PGM/CPU0/cGuestModeChanges         30374 times
+00:11:33.860948 /PGM/CPU1/cA20Changes                   0 times
+00:11:33.860951 /PGM/CPU1/cGuestModeChanges             3 times
+00:11:33.860954 /PGM/ChunkR3Map/Mapped                892 count
+00:11:33.860957 /PGM/ChunkR3Map/Unmapped                0 count
+00:11:33.860960 /PGM/ChunkR3Map/c                     892 count
+00:11:33.860963 /PGM/ChunkR3Map/cMax             4294967295 count
+00:11:33.860966 /PGM/LargePage/Alloc                35815 ns/call (    73278859 ns,    2046 calls, max    158558, min       1)
+00:11:33.860970 /PGM/LargePage/AllocFailed              0 times
+00:11:33.860973 /PGM/LargePage/Overflow                 0 times
+00:11:33.860976 /PGM/LargePage/Recheck                  0 times
+00:11:33.860979 /PGM/LargePage/Refused                  2 times
+00:11:33.860982 /PGM/LargePage/Reused                1812 times
+00:11:33.860985 /PGM/LargePage/TlbFlush                 0 times
+00:11:33.860988 /PGM/LargePage/ZeroEvict                0 times
+00:11:33.860992 /PGM/Mmio2QueryAndResetDirtyBitmap        0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.860995 /PGM/Page/cAllPages               1082949 count
+00:11:33.860998 /PGM/Page/cBalloonedPages               0 count
+00:11:33.861001 /PGM/Page/cHandyPages                 128 count
+00:11:33.861004 /PGM/Page/cLargePages                2046 count
+00:11:33.861007 /PGM/Page/cLargePagesDisabled           0 count
+00:11:33.861009 /PGM/Page/cMonitoredPages               0 count
+00:11:33.861012 /PGM/Page/cPrivatePages           1082859 count
+00:11:33.861015 /PGM/Page/cPureMmioPages               88 count
+00:11:33.861018 /PGM/Page/cReadLockedPages              0 count
+00:11:33.861021 /PGM/Page/cReusedSharedPages            0 count
+00:11:33.861023 /PGM/Page/cSharedPages                  0 count
+00:11:33.861026 /PGM/Page/cWriteLockedPages             0 count
+00:11:33.861029 /PGM/Page/cWrittenToPages               0 count
+00:11:33.861045 /PGM/Page/cZeroPages                    2 count
+00:11:33.861047 /PGM/PhysHandlerTree/ErrorsAllocatorR3        0 times
+00:11:33.861050 /PGM/PhysHandlerTree/ErrorsTree         0 times
+00:11:33.861054 /PGM/PhysHandlerTree/Inserts           27 times
+00:11:33.861073 /PGM/PhysHandlerTree/MaxHandlers     6144 times
+00:11:33.861076 /PGM/PhysHandlerTree/RebalancingOperations       13 times
+00:11:33.861079 /PGM/PhysHandlerTree/Removals          14 times
+00:11:33.861082 /PGM/Pool/Grow                   16777292 ticks/call (    16777292 ticks,       1 calls, max  16777292, min 16777292)
+00:11:33.861086 /PGM/ShMod/Check                        0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.861090 /PROF/CPU0/EM/Capped                    0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.861093 /PROF/CPU0/EM/ForcedActions        354851 times
+00:11:33.861096 /PROF/CPU0/EM/HMExec              3336635 ticks/call (2254348000466 ticks,  675635 calls, max 2656278878, min   10642)
+00:11:33.861100 /PROF/CPU0/EM/HMExecuteCalled       19446 times
+00:11:33.861103 /PROF/CPU0/EM/Halted                19445 times
+00:11:33.861106 /PROF/CPU0/EM/NEMExec                   0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.861109 /PROF/CPU0/EM/NEMExecuteCalled          0 times
+00:11:33.861112 /PROF/CPU0/EM/RAWTotal                  0 times
+00:11:33.861115 /PROF/CPU0/EM/REMTotal                  0 times
+00:11:33.861118 /PROF/CPU0/EM/RecordedExits       9742308 times
+00:11:33.861121 /PROF/CPU0/EM/Total              2278475741826 ticks/call (2278475741826 ticks,       1 calls, max 2278475741826, min 2278475741826)
+00:11:33.861125 /PROF/CPU0/VM/Halt/Block           297352 ns/call (  4716902309 ns,   15863 calls, max  14327140, min       1)
+00:11:33.861129 /PROF/CPU0/VM/Halt/BlockInsomnia   297352 ns/call (  4716902309 ns,   15863 calls, max  14327140, min       1)
+00:11:33.861133 /PROF/CPU0/VM/Halt/BlockOnTime          0 ns/call (           0 ns,       0 calls, max         0, min      -1)
+00:11:33.861136 /PROF/CPU0/VM/Halt/BlockOverslept        0 ns/call (           0 ns,       0 calls, max         0, min      -1)
+00:11:33.861139 /PROF/CPU0/VM/Halt/R0HaltBlock     793374 ns/call (575195441907 ns,  724999 calls, max 439550616, min       2)
+00:11:33.861143 /PROF/CPU0/VM/Halt/R0HaltBlockInsomnia   793374 ns/call (575195441907 ns,  724999 calls, max 439550616, min       2)
+00:11:33.861147 /PROF/CPU0/VM/Halt/R0HaltBlockOnTime        0 ns/call (           0 ns,       0 calls, max         0, min      -1)
+00:11:33.861150 /PROF/CPU0/VM/Halt/R0HaltBlockOverslept        0 ns/call (           0 ns,       0 calls, max         0, min      -1)
+00:11:33.861154 /PROF/CPU0/VM/Halt/R0HaltExec      751022 times
+00:11:33.861157 /PROF/CPU0/VM/Halt/R0HaltExec/FromBlock   723829 times
+00:11:33.861160 /PROF/CPU0/VM/Halt/R0HaltExec/FromSpin    21660 times
+00:11:33.861163 /PROF/CPU0/VM/Halt/R0HaltHistoryCounter   770467 times
+00:11:33.861166 /PROF/CPU0/VM/Halt/R0HaltHistorySucceeded      166 times
+00:11:33.861170 /PROF/CPU0/VM/Halt/R0HaltHistoryToRing3        0 times
+00:11:33.861172 /PROF/CPU0/VM/Halt/R0HaltToR3       19445 times
+00:11:33.861175 /PROF/CPU0/VM/Halt/R0HaltToR3/FromSpin      105 times
+00:11:33.861178 /PROF/CPU0/VM/Halt/R0HaltToR3/Other        0 times
+00:11:33.861180 /PROF/CPU0/VM/Halt/R0HaltToR3/PendingFF    18170 times
+00:11:33.861183 /PROF/CPU0/VM/Halt/R0HaltToR3/PostWaitNoInt      213 times
+00:11:33.861186 /PROF/CPU0/VM/Halt/R0HaltToR3/PostWaitPendingFF      957 times
+00:11:33.861189 /PROF/CPU0/VM/Halt/R0HaltToR3/SmallDelta        0 times
+00:11:33.861191 /PROF/CPU0/VM/Halt/Timers             452 ns/call (    14470226 ns,   31949 calls, max    190606, min       1)
+00:11:33.861195 /PROF/CPU0/VM/Halt/Yield                0 ns/call (           0 ns,       0 calls, max         0, min      -1)
+00:11:33.861199 /PROF/CPU1/EM/Capped                    0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.861202 /PROF/CPU1/EM/ForcedActions        428608 times
+00:11:33.861205 /PROF/CPU1/EM/HMExec               223593 ticks/call (166527400788 ticks,  744776 calls, max  37776857, min   10384)
+00:11:33.861210 /PROF/CPU1/EM/HMExecuteCalled       88239 times
+00:11:33.861215 /PROF/CPU1/EM/Halted                93179 times
+00:11:33.861218 /PROF/CPU1/EM/NEMExec                   0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.861221 /PROF/CPU1/EM/NEMExecuteCalled          0 times
+00:11:33.861224 /PROF/CPU1/EM/RAWTotal                  0 times
+00:11:33.861227 /PROF/CPU1/EM/REMTotal                  0 times
+00:11:33.861230 /PROF/CPU1/EM/RecordedExits       1040875 times
+00:11:33.861233 /PROF/CPU1/EM/Total              2278537955866 ticks/call (2278537955866 ticks,       1 calls, max 2278537955866, min 2278537955866)
+00:11:33.861238 /PROF/CPU1/VM/Halt/Block           853627 ns/call (616179917157 ns,  721837 calls, max  55669985, min       1)
+00:11:33.861241 /PROF/CPU1/VM/Halt/BlockInsomnia   166529 ns/call ( 12524376368 ns,   75208 calls, max  54634383, min       1)
+00:11:33.861245 /PROF/CPU1/VM/Halt/BlockOnTime     406844 ns/call (  4922003114 ns,   12098 calls, max  54862547, min   10902)
+00:11:33.861249 /PROF/CPU1/VM/Halt/BlockOverslept   572567 ns/call (363311531655 ns,  634531 calls, max  12497662, min   50016)
+00:11:33.861254 /PROF/CPU1/VM/Halt/R0HaltBlock     245475 ns/call (  8309831366 ns,   33852 calls, max   7267308, min       3)
+00:11:33.861257 /PROF/CPU1/VM/Halt/R0HaltBlockInsomnia    61267 ns/call (  1121130402 ns,   18299 calls, max   4027736, min       3)
+00:11:33.861261 /PROF/CPU1/VM/Halt/R0HaltBlockOnTime   148769 ns/call (   654586274 ns,    4400 calls, max    515406, min     755)
+00:11:33.861264 /PROF/CPU1/VM/Halt/R0HaltBlockOverslept   401476 ns/call (  4477665554 ns,   11153 calls, max   1131636, min   50048)
+00:11:33.861268 /PROF/CPU1/VM/Halt/R0HaltExec       21975 times
+00:11:33.861271 /PROF/CPU1/VM/Halt/R0HaltExec/FromBlock    18413 times
+00:11:33.861274 /PROF/CPU1/VM/Halt/R0HaltExec/FromSpin     1877 times
+00:11:33.861277 /PROF/CPU1/VM/Halt/R0HaltHistoryCounter   110213 times
+00:11:33.861280 /PROF/CPU1/VM/Halt/R0HaltHistorySucceeded       89 times
+00:11:33.861283 /PROF/CPU1/VM/Halt/R0HaltHistoryToRing3       47 times
+00:11:33.861285 /PROF/CPU1/VM/Halt/R0HaltToR3       88238 times
+00:11:33.861288 /PROF/CPU1/VM/Halt/R0HaltToR3/FromSpin        0 times
+00:11:33.861291 /PROF/CPU1/VM/Halt/R0HaltToR3/Other        0 times
+00:11:33.861294 /PROF/CPU1/VM/Halt/R0HaltToR3/PendingFF    67234 times
+00:11:33.861297 /PROF/CPU1/VM/Halt/R0HaltToR3/PostWaitNoInt     9861 times
+00:11:33.861300 /PROF/CPU1/VM/Halt/R0HaltToR3/PostWaitPendingFF     5578 times
+00:11:33.861303 /PROF/CPU1/VM/Halt/R0HaltToR3/SmallDelta     5565 times
+00:11:33.861305 /PROF/CPU1/VM/Halt/Timers           21290 ns/call ( 17334947566 ns,  814219 calls, max   2453736, min       2)
+00:11:33.861309 /PROF/CPU1/VM/Halt/Yield             4165 ns/call (      749816 ns,     180 calls, max     29332, min       1)
+00:11:33.861313 /Public/NetAdapter/0/BytesReceived    67935 bytes
+00:11:33.861316 /Public/NetAdapter/0/BytesTransmitted    65321 bytes
+00:11:33.861319 /Public/NetAdapter/0/e1000              0 
+00:11:33.861322 /Public/Storage/AHCI0/Port0/BytesRead 1148699136 bytes
+00:11:33.861338 /Public/Storage/AHCI0/Port0/BytesWritten 89028608 bytes
+00:11:33.861341 /Public/Storage/AHCI0/Port0/QueryBufAttempts        0 count
+00:11:33.861343 /Public/Storage/AHCI0/Port0/QueryBufSuccess        0 count
+00:11:33.861346 /Public/Storage/AHCI0/Port0/ReqsFlush      476 count
+00:11:33.861349 /Public/Storage/AHCI0/Port0/ReqsRead    29746 count
+00:11:33.861352 /Public/Storage/AHCI0/Port0/ReqsSubmitted    35931 count
+00:11:33.861369 /Public/Storage/AHCI0/Port0/ReqsSucceeded    35931 count
+00:11:33.861372 /Public/Storage/AHCI0/Port0/ReqsWrite     5709 count
+00:11:33.861375 /Public/Storage/AHCI0/Port1/QueryBufAttempts        0 count
+00:11:33.861378 /Public/Storage/AHCI0/Port1/QueryBufSuccess        0 count
+00:11:33.861381 /SELM/LoadHidSel/GstReadErrors          0 times
+00:11:33.861384 /SELM/LoadHidSel/NoGoodGuest            0 times
+00:11:33.861387 /TM/CPU/00/cNsExecuting          49119638582 ns
+00:11:33.861392 /TM/CPU/00/cNsHalted             4760366880 ns
+00:11:33.861396 /TM/CPU/00/cNsOther              634064975313 ns
+00:11:33.861399 /TM/CPU/00/cNsTotal              687944980775 ns
+00:11:33.861402 /TM/CPU/00/cPeriodsExecuting      9742308 count
+00:11:33.861405 /TM/CPU/00/cPeriodsHalted           16086 count
+00:11:33.861408 /TM/CPU/00/pctExecuting                11 %
+00:11:33.861412 /TM/CPU/00/pctHalted                    1 %
+00:11:33.861414 /TM/CPU/00/pctOther                    87 %
+00:11:33.861418 /TM/CPU/01/cNsExecuting          32119098292 ns
+00:11:33.861421 /TM/CPU/01/cNsHalted             634979532649 ns
+00:11:33.861424 /TM/CPU/01/cNsOther              20865140572 ns
+00:11:33.861427 /TM/CPU/01/cNsTotal              687963771513 ns
+00:11:33.861430 /TM/CPU/01/cPeriodsExecuting      1040875 count
+00:11:33.861433 /TM/CPU/01/cPeriodsHalted           89103 count
+00:11:33.861436 /TM/CPU/01/pctExecuting                 4 %
+00:11:33.861439 /TM/CPU/01/pctHalted                   76 %
+00:11:33.861443 /TM/CPU/01/pctOther                    18 %
+00:11:33.861446 /TM/CPU/pctExecuting                    7 %
+00:11:33.861449 /TM/CPU/pctHalted                      39 %
+00:11:33.861452 /TM/CPU/pctOther                       52 %
+00:11:33.861456 /TM/MaxHzHint                           0 Hz
+00:11:33.861472 /TM/MaxHzHint/real                      0 Hz
+00:11:33.861475 /TM/MaxHzHint/tsc                       0 Hz
+00:11:33.861478 /TM/MaxHzHint/virtual                   0 Hz
+00:11:33.861481 /TM/MaxHzHint/virtual_sync              0 Hz
+00:11:33.861484 /TM/PIT/Handler                         0 ticks/call (           0 ticks,       0 calls, max         0, min      -1)
+00:11:33.861488 /TM/PIT/Irq                             0 times
+00:11:33.861491 /TM/R3/1nsSteps                     26416 times
+00:11:33.861493 /TM/TSC/offCPU0                  7746121159119 ticks
+00:11:33.861496 /TM/TSC/offCPU1                  7746121159119 ticks
+00:11:33.861499 /TM/VirtualSync/CurrentOffset      684581 ns
+00:11:33.861518 /TRPM/ForwardRaw/IRQ/2F             70686 times
+00:11:33.861524 /TRPM/ForwardRaw/IRQ/50              1151 times
+00:11:33.861528 /TRPM/ForwardRaw/IRQ/60               428 times
+00:11:33.861531 /TRPM/ForwardRaw/IRQ/70              2357 times
+00:11:33.861535 /TRPM/ForwardRaw/IRQ/80             28667 times
+00:11:33.861539 /TRPM/ForwardRaw/IRQ/90                74 times
+00:11:33.861554 /TRPM/ForwardRaw/IRQ/A0                99 times
+00:11:33.861559 /TRPM/ForwardRaw/IRQ/D1             73071 times
+00:11:33.861562 /TRPM/ForwardRaw/IRQ/D2             50986 times
+00:11:33.861565 /TRPM/ForwardRaw/IRQ/E1             37619 times
+00:11:33.861569 /TRPM/ForwardRaw/TRAP/08                6 times
+00:11:33.861572 /TRPM/ForwardRaw/TRAP/1F               70 times
+00:11:33.861575 /VMM/EmtHashCollisions/Emt00            0 times
+00:11:33.861577 /VMM/EmtHashCollisions/Emt01            0 times
+00:11:33.861580 /VMM/LogFlush/00-Flushes                0 times
+00:11:33.861583 /VMM/LogFlush/00-NoWakups               0 times
+00:11:33.861586 /VMM/LogFlush/CPU0/Rel/cbBuf         4096 bytes
+00:11:33.861589 /VMM/LogFlush/CPU1/Rel/cbBuf         4096 bytes
+00:11:33.861593 /VUSB/0/cUrbsInPool                     0 count
+00:11:33.861595 /VUSB/1/cUrbsInPool                     0 count
+00:11:33.861599 ********************* End of statistics **********************
+00:11:33.861671 VUSB: Detached 'HidMouse' from port 1 on RootHub#1
+00:11:33.879990 E1000#0: Interrupt attempts: 859
+00:11:33.880013 E1000#0: Interrupts raised : 509
+00:11:33.880027 E1000#0: Interrupts lowered: 6
+00:11:33.880034 E1000#0: ICR outside ISR   : 28
+00:11:33.880037 E1000#0: IMS raised ints   : 23
+00:11:33.880040 E1000#0: Interrupts skipped: 263
+00:11:33.880043 E1000#0: Masked interrupts : 87
+00:11:33.880045 E1000#0: Early interrupts  : 0
+00:11:33.880048 E1000#0: Late interrupts   : 19
+00:11:33.880050 E1000#0: Lost interrupts   : 0
+00:11:33.880053 E1000#0: Interrupts by RX  : 293
+00:11:33.880056 E1000#0: Interrupts by TX  : 268
+00:11:33.880114 E1000#0: Interrupts by ICS : 18
+00:11:33.880119 E1000#0: Interrupts by RDTR: 0
+00:11:33.880121 E1000#0: Interrupts by RDMT: 0
+00:11:33.880124 E1000#0: Interrupts by TXQE: 0
+00:11:33.880126 E1000#0: TX int delay asked: 0
+00:11:33.880129 E1000#0: TX delayed:         0
+00:11:33.880132 E1000#0: TX delay expired:   0
+00:11:33.880135 E1000#0: TX no report asked: 38
+00:11:33.880137 E1000#0: TX abs timer expd : 0
+00:11:33.880140 E1000#0: TX int timer expd : 0
+00:11:33.880142 E1000#0: RX abs timer expd : 0
+00:11:33.880145 E1000#0: RX int timer expd : 0
+00:11:33.880148 E1000#0: TX CTX descriptors: 25
+00:11:33.880150 E1000#0: TX DAT descriptors: 292
+00:11:33.880153 E1000#0: TX LEG descriptors: 60
+00:11:33.880156 E1000#0: Received frames   : 293
+00:11:33.880158 E1000#0: Transmitted frames: 268
+00:11:33.880161 E1000#0: TX frames up to 1514: 262
+00:11:33.880163 E1000#0: TX frames up to 2962: 4
+00:11:33.880166 E1000#0: TX frames up to 4410: 1
+00:11:33.880169 E1000#0: TX frames up to 5858: 0
+00:11:33.880171 E1000#0: TX frames up to 7306: 0
+00:11:33.880174 E1000#0: TX frames up to 8754: 1
+00:11:33.880176 E1000#0: TX frames up to 16384: 0
+00:11:33.880179 E1000#0: TX frames up to 32768: 0
+00:11:33.880181 E1000#0: Larger TX frames    : 0
+00:11:33.880185 E1000#0: Max TX Delay        : 0
+00:11:33.881538 GIM: HyperV: Resetting MMIO2 regions and MSRs
+00:11:33.884181 vmmR3LogFlusher: Terminating (VERR_OBJECT_DESTROYED)
+00:11:33.884246 Changing the VM state from 'DESTROYING' to 'TERMINATED'
+00:11:33.885724 Console: Machine state changed to 'PoweredOff'
+00:11:33.885889 GUI: Request to close Runtime UI because VM is powered off already.
+00:11:33.885898 GUI: Passing request to close Runtime UI from UI session to UI machine.
+00:11:33.896343 GUI: UICommon: Handling aboutToQuit request..
+00:11:35.389030 End of log file - Log started 2025-02-04T07:45:00.685758700Z
