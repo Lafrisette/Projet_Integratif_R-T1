@@ -1,0 +1,16 @@
+!
+frr version 10.2.1
+frr defaults traditional
+hostname router
+log syslog informational
+no ipv6 forwarding
+service integrated-vtysh-config
+!
+ip route 10.51.9.0/24 192.168.99.51
+ip route 10.51.10.0/24 192.168.99.51
+!
+interface eth1
+ ip address 192.168.99.254/24
+exit
+!
+end
